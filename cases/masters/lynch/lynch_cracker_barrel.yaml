@@ -1,0 +1,137 @@
+case_id: lynch_cracker_barrel
+title: 彼得·林奇 × Cracker Barrel（1980s）：州际公路旁的"乡土餐厅"连锁复制术
+investor: peter_lynch
+asset:
+  name: Cracker Barrel（裂纹桶餐厅，当时独立上市）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦连锁消费组合
+  scope_note: 入库自 林奇/11-林奇-CrackerBarrel.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1981–1983（估算，公司1981年前后上市）
+  macro_regime:
+    status: partial
+    summary: 1980年代的美国，郊区化持续推进，州际公路网络日趋完善，自驾出行成为家庭生活方式的主流。这催生了对"公路旁、家庭友好、有家乡味道"的餐厅的旺盛需求。家庭餐厅连锁的行业渗透率处于加速期，兼具快餐的标准化与正餐的体验感。竞争格局上，西式快餐巨头林立，但主打"怀旧乡土+带伴手礼小卖部"的差异化定位仍属空白。高利率、高通胀的宏观环境让市场追逐确定性资产，而这类"抗周期、复购稳"的家庭餐饮连锁，恰恰在无人关注中完成了从区域到全国的复制。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 可选消费 / 餐饮连锁（乡村风格家庭餐厅） — Cracker Barrel的护城河是**独特定位+选址壁垒**：乡村怀旧的装修、家常菜、门口的礼品小卖部，构成难以被快餐巨头简单复制的体验；门店多选在州际公路出口旁，占据自驾家庭的必经场景。这种差异化带来高翻台与稳定客单价，营收与利润增速约20%–25%、净利率约6%–7%、ROE约15%–18%（均为估算），现金流健康、支撑自建店扩张。门店从东南部数十家向全国上百家铺开（估算）。核心矛盾在于：这样一家"看着土气"的餐厅，被市场归入…
+  forced_sellers: 1980年代的美国，郊区化持续推进，州际公路网络日趋完善，自驾出行成为家庭生活方式的主流。这催生了对"公路旁、家庭友好、有家乡味道"的餐厅的旺盛需求。家庭餐厅连锁的行业渗透率处于加速期，兼具快餐的标准化与正餐的体验感。竞争格局上，西式快餐巨头林立，但主打"怀旧乡土+带伴手礼小卖部"的差异化定位仍属空白。高利率、高通胀的宏观环境让市场追逐确定性资产，而这类"…
+  micro_facts:
+    entry_window_overview:
+      value: 约1981–1983（估算，公司1981年前后上市）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 11-林奇-CrackerBarrel.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 餐饮连锁（乡村风格家庭餐厅）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: Cracker Barrel的护城河是**独特定位+选址壁垒**：乡村怀旧的装修、家常菜、门口的礼品小卖部，构成难以被快餐巨头简单复制的体验；门店多选在州际公路出口旁，占据自驾家庭的必经场景。这种差异化带来高翻台与稳定客单价，营收与利润增速约20%–25%、净利率约6%–7%、ROE约15%–18%（均为估算），现金流健康、支撑自建店扩张。门店从东南部数十…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为家庭餐厅同质化、增长有限，且"公路餐厅"听起来像一锤子买卖，给予低估值与低关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了差异化定位带来的高复购与异地复制的确定性。 - **久期预期差**：市场按成熟餐饮定价，林奇按郊区化长周期下的全国化空间定价。
+    - **证伪/反转预期差**：家庭刚需消费在经济波动中韧性足，防御属性被市场忽视。
+  ground_truth_check: 是否有差异化体验构成难以复制的护城河（而非纯价格战）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——在州际公路旁反复见到同一家店、且家家生意红火，就是最好的调研；差异化定位+可复制模型，是典型的"逛街选股"。安全边际来自稳健现金流与选址稀缺性。林奇在约15–18倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店异地扩张成功与同店增长（估算约20%）。1987年股灾中股价随大盘回调，但林奇判断基本面未变——"投资你了解的东西"在此体现为对体验型消费韧性的信心，而非恐慌抛售。 **卖出退出**：约1989年前后，当估值已充分反映成长、市场开始认同其逻辑时分批兑现（估算…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为家庭餐厅同质化、增长有限，且"公路餐厅"听起来像一锤子买卖，给予低估值与低关注。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了差异化定位带来的高复购与异地复制的确定性。 - **久期预期差**：市场按成熟餐饮定价，林奇按郊区化长周期下的全国化空间定价。
+    - **证伪/…'
+  position_sizing:
+    value: 未详，属麦哲伦连锁消费组合
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 11-林奇-CrackerBarrel.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1981–1983（估算，公司1981年前后上市） | 退出: 约1980s末至1990初（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1989年前后，当估值已充分反映成长、市场开始认同其逻辑时分批兑现（估算）。卖后逻辑被市场广泛接受，属于"逻辑兑现型"退出，而非基本面恶化。
+  return_summary:
+    value: 持有期内股价约数倍（估算），具体倍数口径不一
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 11-林奇-CrackerBarrel.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_cracker_barrel_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - 郊区化受益
+  - peter_lynch
+  audit_question: 是否有差异化体验构成难以复制的护城河（而非纯价格战）？
+  falsification_signal: 对照检验不满足：是否有差异化体验构成难以复制的护城河（而非纯价格战）？
+- id: lynch_cracker_barrel_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - 郊区化受益
+  - peter_lynch
+  audit_question: 是否占据稀缺场景（如必经路网、高频触点）且单店模型可异地复制？
+  falsification_signal: 对照检验不满足：是否占据稀缺场景（如必经路网、高频触点）且单店模型可异地复制？
+- id: lynch_cracker_barrel_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - 郊区化受益
+  - peter_lynch
+  audit_question: 是否有郊区化/消费升级等长期宏观趋势作为顺风？
+  falsification_signal: 对照检验不满足：是否有郊区化/消费升级等长期宏观趋势作为顺风？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：持有期内股价约数倍（估算），具体倍数口径不一
+blind_prompt_hint: 【所属行业：可选消费 / 餐饮连锁（乡村风格家庭餐厅）】背景：1980年代的美国，郊区化持续推进，州际公路网络日趋完善，自驾出行成为家庭生活方式的主流。这催生了对"公路旁、家庭友好、有家乡味道"的餐厅的旺盛需求。家庭餐厅连锁的行业渗透率处于加速期，兼具快餐的标准化与正餐的体验感。竞争格局上，西式快餐巨头林立，但主打"怀旧乡土+带伴手礼小卖部"的差异化定位仍属空白。高利率、高通胀的宏观环境让市场追逐确定性资产，而这类"…
+  市场当时共识：**当时市场预期（Consensus）**：主流认为家庭餐厅同质化、增长有限，且"公路餐厅"听起来像一锤子买卖，给予低估值与低关注。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 餐饮连锁（乡村风格家庭餐厅）
+raw_tags_zh:
+- 连锁经营成长
+- 护城河消费
+- 郊区化受益
+mindset_summary: '**思维模型提炼**：差异化定位（别人无法简单抄作业）+ 稀缺场景（必经之路）+ 可复制单店模型，是体验型连锁成长股的三件套。郊区化等宏观趋势是最强顺风，而"逛街时反复见到同一家火爆门店"是最朴素也最可靠的验证。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 传统餐厅/周期消费
+  master_anchor: 体验型连锁成长股
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看当期利润
+  master_anchor: 选址稀缺性×复制空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店营收
+  master_anchor: 差异化定位×可开店数
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/11-林奇-CrackerBarrel.md

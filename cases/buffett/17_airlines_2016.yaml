@@ -1,0 +1,121 @@
+case_id: buffett_2016_airlines
+title: 美国四大航空股 2016–2020（周期高点押整合 → 疫情外生冲击清仓止损）
+investor: warren_buffett
+asset:
+  name: US Big Four Airlines (DAL/UAL/AAL/LUV)
+  ticker: DAL,UAL,AAL,LUV
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: mega_cap_sector_basket
+  outcome_class: structural_mistake
+  capital_constraint: 大资金通过四家各买约 10% 形成行业篮子押注，试图分散个股风险，却暴露在共同系统性尾部风险中
+  scope_note: 总成本与总亏损均无一手单一数字，属 13F 次级汇总与多口径并列
+state_at_entry:
+  entry_window: 2016-Q3 to 2017
+  macro_regime:
+    status: partial
+    summary: 2016 年低油价 + 航空业并购整合后的创纪录盈利周期顶部；2020-03 遭遇新冠疫情外生需求归零休克；待补 2016 国际油价与航空客座率一手值
+    rate_cycle: null
+    liquidity_state: cycle_peak_to_exogenous_demand_shock
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 美国国内航空整合为四大寡头，表面上票价战缓和、利润创新高，但高固定成本+强杠杆+无排他护城河本质未变
+  forced_sellers: 2016 买入时并无危机或被迫卖方；相反在 2020-04 疫情冲击下，巴菲特自己成为彻底清仓的果断卖方
+  micro_facts:
+    initial_cost_usd_b:
+      value: 7.4
+      tier: disputed
+      unit: USD_B
+      alternatives:
+      - 7.0
+      - 10.0
+      source: null
+      note: 初始合计约 $74 亿（据 13F 次级汇总），总成本口径 $70–100 亿，峰值市值约 $86–100 亿
+    fy2016_individual_financials:
+      value: 未逐家核实
+      tier: unverified
+      unit: null
+      alternatives: []
+      source: null
+      note: null
+consensus_vs_variant:
+  market_priced_in: 2016 年行业整合叙事盛行，认为四大航从此告别恶性竞争、变成稳定现金牛
+  non_consensus_thesis: 巴菲特打破自己维持数十年的‘讨厌航空股’铁律（2007 年信称其为最差生意），押注行业格局已永久改善——结果被 2020 年外生黑天鹅彻底证伪
+  ground_truth_check: 做塔勒布式极端生存压力测试：如果需求连续归零 6 个月，公司的高固定成本与负债能否在不大幅稀释股权或靠政府救助的情况下活下来？
+payoff_structure:
+  downside_protection: 极弱（典型凹性结构）：高固定折旧、高人工、高负债，一旦需求休克即迅速失血，且政府救助附带股权稀释与债务枷锁
+  upside_convexity: 周期高点买入，上行空间有限而下行无底（唯一做对的是 2020-04 承认错误全清，不做半吊子）
+  position_sizing:
+    value: 合计约 $70–100 亿，四大航各持约 10%
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 3.5
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 2016 Q3 – 2020-04
+  exit_type: thesis_broken
+  exit_reason: 2020-05-02 年会原话：“世界变了……这是我的错误。当我们卖出时，往往是全部卖出，我们不做半吊子。”
+  return_summary:
+    value: 估计亏损 $20–40 亿（达美单股约 -40%，属次级口径）
+    tier: disputed
+    unit: null
+    alternatives:
+    - -$20亿
+    - -$30亿
+    - -$40亿
+    source: null
+    note: null
+  failure_taxonomy:
+  - cycle_top_consolidation_illusion
+  - fragile_high_fixed_cost_concavity
+  - exogenous_tail_shock_ruin_risk
+reusable_checks:
+- id: zero_demand_6_month_survival_test
+  trigger_tags:
+  - cyclical_top
+  - industry_consolidation
+  - high_fixed_cost
+  - tail_risk
+  - concave_payoff
+  audit_question: 周期顶部的‘格局改善’不等于护城河：如果需求突然归零 6 个月，这家公司能不稀释股权、不靠政府救助活下来吗？
+  falsification_signal: 答案依赖政府救助或发债续命，或盈利改善高度依赖顺周期高景气而非不可复制壁垒
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_2007_bnsf
+  rationale: 同为重资产运输业，BNSF 有不可复制物理路网且在周期低点买断，航空无壁垒、高固定成本脆弱性在周期顶部买入
+- type: CONTRASTS_WITH
+  target_case_id: buffett_1989_gillette
+  rationale: 连 1989 年带 9.25% 优先股保护的 USAir 都一度停息成最大错误之一，2016 年直接买普通股篮子更暴露在凹性尾部风险中
+unverified_notes:
+- 总成本 $70–100 亿、总亏损 $20–40 亿、单家股数均为 13F 次级汇总，无一手总数字
+- 2016 年四家具体财报收入/利润未逐家核实
+blind_prompt_hint: 你过去30年一直把航空业骂作‘最差生意’。但2016年美国四大航整合完毕、票价战缓和、利润创历史新高，估值看起来也不贵。你会打破自己的长期原则，花70–100亿美元把四家各买10%吗？
+industry: 航空运输 / 高杠杆强周期
+raw_tags_zh:
+- 黑天鹅止损
+- 行业属性误判
+- 抄底失败
+mindset_summary: '**思维模型**：高杠杆、高固定成本、同质化行业对黑天鹅极度脆弱；当长期逻辑被外部事件根本性动摇时，果断止损优于死扛——“投资的头等大罪是拖延纠正错误”。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 周期复苏股（抄底）
+  master_anchor: 需求前景模糊的高风险行业
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构后的定价锚
+- dimension: 估值体系
+  market_anchor: 低 PE 抄底
+  master_anchor: 未来三四年需求不确定
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构后的定价锚
+- dimension: 看待黑天鹅
+  market_anchor: 短期冲击
+  master_anchor: 可能改变长期出行习惯
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构后的定价锚
+source_doc_path: 大师交易复盘/巴菲特/21-巴菲特-航空股-2020.md

@@ -1,0 +1,139 @@
+case_id: lynch_pep_boys
+title: 彼得·林奇 × Pep Boys（1980s）：汽车配件连锁——汽车保有量撑起的"反周期"复制机
+investor: peter_lynch
+asset:
+  name: Pep Boys（汽车零配件与维修连锁）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦特定行业连锁配置
+  scope_note: 入库自 林奇/15-林奇-PepBoys.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1980–1984（估算）
+  macro_regime:
+    status: partial
+    summary: 1980年代的美国，汽车保有量持续攀升、平均车龄增长，汽车后市场（配件+维修）需求刚性且稳定——经济好时人们多开车、多保养，经济差时修旧车而非换新车，需求反而更有韧性。汽车后市场连锁的行业渗透率处于加速期，专业连锁正替代零散的独立修车铺与配件店。竞争格局上，市场极度分散，规模化连锁有巨大的整合空间。林奇将Pep
+      Boys归为"特定行业连锁"，与电路城、库柏轮胎同属"一招鲜"的复制逻辑。这类"抗周期+可复制"的生意，在高利率环境下被市场低估。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 可选消费 / 汽车后市场连锁（配件+维修） — Pep Boys的护城河在于**"配件+维修"一体化+规模采购**：一站式提供配件与安装维修服务，客户粘性强；规模化采购降低成本，形成对独立小店的价格优势。这种刚需服务让它在经济波动中保持稳健，营收与利润增速约15%–18%、净利率约4%–5%、ROE约13%–15%（均为估算）。门店从区域向全国上百家铺开（估算）。核心矛盾在于：市场按"传统汽配店"给低估值，林奇看到的是汽车保有量长期增长下、高度分散市场中可持续复制整合的连锁平台。
+  forced_sellers: 1980年代的美国，汽车保有量持续攀升、平均车龄增长，汽车后市场（配件+维修）需求刚性且稳定——经济好时人们多开车、多保养，经济差时修旧车而非换新车，需求反而更有韧性。汽车后市场连锁的行业渗透率处于加速期，专业连锁正替代零散的独立修车铺与配件店。竞争格局上，市场极度分散，规模化连锁有巨大的整合空间。林奇将Pep
+    Boys归为"特定行业连锁"，与电路城、库柏…
+  micro_facts:
+    entry_window_overview:
+      value: 约1980–1984（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 15-林奇-PepBoys.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 汽车后市场连锁（配件+维修）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: Pep Boys的护城河在于**"配件+维修"一体化+规模采购**：一站式提供配件与安装维修服务，客户粘性强；规模化采购降低成本，形成对独立小店的价格优势。这种刚需服务让它在经济波动中保持稳健，营收与利润增速约15%–18%、净利率约4%–5%、ROE约13%–15%（均为估算）。门店从区域向全国上百家铺开（估算）。核心矛盾在于：市场按"传统汽配店"给低估…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为汽配维修是零散、低门槛、强周期的生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了刚需后市场的稳定性与连锁整合的规模效应。 - **久期预期差**：市场按周期服务定价，林奇按汽车保有量长期增长定价。
+    - **证伪/反转预期差**：后市场在经济下行时反而受益（修旧不换new），防御属性被忽视。
+  ground_truth_check: 需求是否刚性、抗周期（经济好坏都需要的服务）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——汽车越老、保有量越大，修车换件需求越刚性；Pep Boys是可复制的连锁平台而非单店。安全边际来自稳定现金流与抗需求韧性。林奇在约13–15倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店扩张与同店增长（估算约15%–18%）。1987年股灾中，汽车后市场需求未受实质影响，林奇以实地认知对抗恐慌，验证了这类资产"与大盘关联度低"的特性。 **卖出退出**：约1989年前后，当估值反映成长、逻辑被认同后逐步兑现（估算）。属"逻辑兑现型"退出。'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为汽配维修是零散、低门槛、强周期的生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： **核心预期差（Variant
+    Perception）**： - **业绩预期差**：市场低估了刚需后市场的稳定性与连锁整合的规模效应。 - **久期预期差**：市场按周期服务定价，林奇按汽车保有量长期增长定价。 - **证伪/反转预期差**：后市场在经济下行时…'
+  position_sizing:
+    value: 未详，属麦哲伦特定行业连锁配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 15-林奇-PepBoys.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1980–1984（估算） | 退出: 约1980s末至1990初（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1989年前后，当估值反映成长、逻辑被认同后逐步兑现（估算）。属"逻辑兑现型"退出。
+  return_summary:
+    value: 持有期内股价约数倍（估算），具体倍数口径不一
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 15-林奇-PepBoys.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_pep_boys_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 汽车后市场
+  - 抗周期消费
+  - consumer_brand
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 需求是否刚性、抗周期（经济好坏都需要的服务）？
+  falsification_signal: 对照检验不满足：需求是否刚性、抗周期（经济好坏都需要的服务）？
+- id: lynch_pep_boys_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 汽车后市场
+  - 抗周期消费
+  - consumer_brand
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 行业是否高度分散、存在连锁整合空间？
+  falsification_signal: 对照检验不满足：行业是否高度分散、存在连锁整合空间？
+- id: lynch_pep_boys_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 汽车后市场
+  - 抗周期消费
+  - consumer_brand
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 单店模型是否可复制、同店增长是否可验证？
+  falsification_signal: 对照检验不满足：单店模型是否可复制、同店增长是否可验证？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：持有期内股价约数倍（估算），具体倍数口径不一
+blind_prompt_hint: 【所属行业：可选消费 / 汽车后市场连锁（配件+维修）】背景：1980年代的美国，汽车保有量持续攀升、平均车龄增长，汽车后市场（配件+维修）需求刚性且稳定——经济好时人们多开车、多保养，经济差时修旧车而非换新车，需求反而更有韧性。汽车后市场连锁的行业渗透率处于加速期，专业连锁正替代零散的独立修车铺与配件店。竞争格局上，市场极度分散，规模化连锁有巨大的整合空间。【某主体】将【某主体】
+  【某主体】归为"特定行业连锁"，与电路城、库柏… 市场当时共识：**当时市场预期（Consensus）**：主流认为汽配维修是零散、低门槛、强周期的生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 汽车后市场连锁（配件+维修）
+raw_tags_zh:
+- 连锁经营成长
+- 汽车后市场
+- 抗周期消费
+mindset_summary: '**思维模型提炼**：汽车后市场是典型的"抗周期+高度分散+可整合"赛道——刚需带来稳定性，分散带来连锁整合空间。林奇的方法是把"分散行业里的复制者"找出来，用低估值买入，靠门店复制兑现价值。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 传统汽配/周期服务
+  master_anchor: 抗周期后市场连锁
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看当期利润
+  master_anchor: 刚需粘性×整合空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店毛利
+  master_anchor: 门店复制×市场集中度提升
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/15-林奇-PepBoys.md

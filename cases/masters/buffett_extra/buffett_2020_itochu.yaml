@@ -1,0 +1,146 @@
+case_id: buffett_2020_itochu
+title: 巴菲特 × 伊藤忠商事（2020）：用 1% 的日元，买入 4% 股息与五十年的复利
+investor: warren_buffett
+asset:
+  name: 伊藤忠商事（ITOCHU Corporation，8001.T）
+  ticker: null
+  market: JP
+  instrument: quant_stat_arb
+meta:
+  era_stage: 估值范式切换
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：约占公司股本 8%–9%（五家商社合计成本约 138 亿美元）
+  scope_note: 入库自 巴菲特/11-巴菲特-伊藤忠-2020.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2019-07（2020-08 首次公开披露约 5%）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：日本央行长期维持超低利率乃至负利率，2019 年前后日元融资成本约 1% 甚至更低，而五大商社股息率约 4%，形成约 3 个百分点的稳定利差。这是巴菲特自 1998 年就发现、却苦等二十余年才等到匹配标的的结构性机会。
+      **渗透率与空间**：本案例不适用传统行业渗透率。更贴切的框架是日本股市的“估值压制期”——五大商社长期以约 5–9 倍 PE、不足 1 倍 PB 交易，处于估值修复 S 曲线的导入期（<10% 重估完成度），空间巨大。
+      **竞争格局**：日本综合商社长期呈寡头格局，三菱商事、伊藤忠、三井物产、住友商事、丸红五强并立。交叉持股、终身雇佣、优先利益相关者而非股东的文化，导致大量日本企业 ROE 仅 4%–6%；伊藤忠是少数 ROE
+      率先站上两位数、资本配置向股东友好的例外。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 综合商社 / 多元贸易控股（食品、纤维、能源、金属、通信） — **行业地位**：伊藤忠是日本商社中经营质量最高的代表之一，纤维与食品贸易见长，利润规模长期居五大商社前列。与同业相比，其管理层更激进地压缩交叉持股、提升股东回报。
+      **商业模式与护城河**：综合商社的本质是“贸易+投资+资产管理”的多元控股平台。伊藤忠的护城河来自全球采购网络、客户转换成本与信息不对称，以及在食品、纤维等细分领域的长期深耕。 **当时财务剖析**：建仓前 3
+      年（2017-2019），营收约 11–12 万亿日元，净…
+  forced_sellers: '**宏观环境**：日本央行长期维持超低利率乃至负利率，2019 年前后日元融资成本约 1% 甚至更低，而五大商社股息率约 4%，形成约 3 个百分点的稳定利差。这是巴菲特自 1998 年就发现、却苦等二十余年才等到匹配标的的结构性机会。
+    **渗透率与空间**：本案例不适用传统行业渗透率。更贴切的框架是日本股市的“估值压制期”——五大商社长期以约 5–9 倍…'
+  micro_facts:
+    entry_window_overview:
+      value: 2019-07（2020-08 首次公开披露约 5%）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 11-巴菲特-伊藤忠-2020.md
+      note: null
+    industry_and_position_t0:
+      value: 综合商社 / 多元贸易控股（食品、纤维、能源、金属、通信）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：伊藤忠是日本商社中经营质量最高的代表之一，纤维与食品贸易见长，利润规模长期居五大商社前列。与同业相比，其管理层更激进地压缩交叉持股、提升股东回报。 **商业模式与护城河**：综合商社的本质是“贸易+投资+资产管理”的多元控股平台。伊藤忠的护城河来自全球采购网络、客户转换成本与信息不对称，以及在食品、纤维等细分领域的长期深耕。
+        **当时财务…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流机构认为商社是粗放型贸易中间商，利润随大宗商品周期大起大落，缺乏护城河，日本公司治理改革遥遥无期，估值长期承压。 **定价逻辑对比**：'
+  non_consensus_thesis: '**：①业绩差——市场低估了伊藤忠净利润从 4,000 亿迈向 8,000 亿日元级别的韧性；②久期差——市场按周期股给短久期折价，巴菲特按永久持有的现金流折现给长久期溢价；③证伪差——市场认定日本公司治理无法改变，而伊藤忠恰好是率先提升
+    ROE、增加分红与回购的样板。'
+  ground_truth_check: 融资成本是否显著低于标的股息率（利差 > 2 个百分点）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“以约 1% 的日元负债，买入约 4% 股息率、ROE 改善中的优质商社”，安全边际来自不足 1 倍 PB 与稳定分红。2019 年 7 月起左侧分批建仓，2020
+    年 8 月披露约 5%，后逐步增持至约 8%–9%。 **持有期跟踪**：2020 年疫情导致利润下滑、股价承压，是最大心理考验，但巴菲特看的是十年现金流而非季度波动。2022 年净利润创纪录约 8,400 亿日元，逻辑得到验证；2024
+    年后获得董事会支持，估值修复加速。 **卖出退出**：无退出计划。2025 年 5…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流机构认为商社是粗放型贸易中间商，利润随大宗商品周期大起大落，缺乏护城河，日本公司治理改革遥遥无期，估值长期承压。 **定价逻辑对比**：
+    **核心预期差**：①业绩差——市场低估了伊藤忠净利润从 4,000 亿迈向 8,000 亿日元级别的韧性；②久期差——市场按周期股给短久期折价，巴菲特按永久持有的现金流折现给长久期溢价；③证伪差——市场认定日本公司治理无法改变，而伊藤忠恰好是率先提升…'
+  position_sizing:
+    value: 约占公司股本 8%–9%（五家商社合计成本约 138 亿美元）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 11-巴菲特-伊藤忠-2020.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6 年（2019 至今，持续持有中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2019-07（2020-08 首次公开披露约 5%） | 退出: 至今持有（未退出；巴菲特称“未来 50 年都不会考虑出售”）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：无退出计划。2025 年 5 月股东大会上，巴菲特明确表示“未来 50 年都不会考虑出售”，并将此定义为“超长期”持有。这标志着从一笔套利交易升格为永久性资本配置。
+  return_summary:
+    value: 组合市值约 410 亿美元 vs 成本约 138 亿，浮盈近 200 亿（约/估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 11-巴菲特-伊藤忠-2020.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: buffett_2020_itochu_chk_1
+  trigger_tags:
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - warren_buffett
+  audit_question: 融资成本是否显著低于标的股息率（利差 > 2 个百分点）？
+  falsification_signal: 对照检验不满足：融资成本是否显著低于标的股息率（利差 > 2 个百分点）？
+- id: buffett_2020_itochu_chk_2
+  trigger_tags:
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - warren_buffett
+  audit_question: 标的是否已出现 ROE 触底回升、分红/回购增加等资本配置改善信号？
+  falsification_signal: 对照检验不满足：标的是否已出现 ROE 触底回升、分红/回购增加等资本配置改善信号？
+- id: buffett_2020_itochu_chk_3
+  trigger_tags:
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - warren_buffett
+  audit_question: 估值是否处于历史极低分位（如 PB < 1、PE < 10）且市场叙事极度悲观？
+  falsification_signal: 对照检验不满足：估值是否处于历史极低分位（如 PB < 1、PE < 10）且市场叙事极度悲观？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_2020_mitsubishi_corp
+  rationale: 日本五大商社一揽子结构化打法：借超低息日元债对冲汇率风险，买入高股息、低估值且持续回购的综合商社
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：综合商社 / 多元贸易控股（食品、纤维、能源、金属、通信）】背景：**宏观环境**：日本央行长期维持超低利率乃至负利率，2019 年前后日元融资成本约 1% 甚至更低，而五大商社股息率约
+  4%，形成约 3 个百分点的稳定利差。这是【某主体】自 1998 年就发现、却苦等二十余年才等到匹配标的的结构性机会。 **渗透率与空间**：本案例不适用传统行业渗透率。更贴切的框架是日本股市的“估值压制期”——五大商社长期以约
+  5–9 倍… 市场当时共识：**当时市场预期（Consensus）**：主流机构认为商社是粗放型贸易中间商，利润随大宗商品周期大起大落，缺乏护城河，日本公司治理改革遥遥无期，估值长期承压。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 综合商社 / 多元贸易控股（食品、纤维、能源、金属、通信）
+raw_tags_zh:
+- 估值范式切换
+- 利差套利
+- 护城河成长
+mindset_summary: '**思维模型**：低融资成本 + 高股东回报资产 + 估值压制，三者叠加时，时间站在投资者一边。真正的超额收益来自“别人不愿等”的耐心，而非复杂的预测。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 强周期贸易股（低 PE、看 PB）
+  master_anchor: 类伯克希尔的多元控股平台（看 DCF + 分红回购）
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 5–9 倍 PE，不足 1 倍 PB
+  master_anchor: 以低融资成本捕获利差 + 内在价值重估
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待日元债
+  market_anchor: 负债风险
+  master_anchor: 低成本资金杠杆，近似货币中性
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/11-巴菲特-伊藤忠-2020.md

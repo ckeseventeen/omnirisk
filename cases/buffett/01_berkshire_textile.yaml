@@ -1,0 +1,146 @@
+case_id: buffett_1962_berkshire_textile
+title: 伯克希尔纺织（1962–1965 夺权，1985 关闭）
+investor: warren_buffett
+asset:
+  name: Berkshire Hathaway (Textile Business)
+  ticker: BRK
+  market: US
+  instrument: control_buyout
+meta:
+  era_stage: cigar_butt_net_net
+  outcome_class: structural_mistake
+  capital_constraint: 合伙人资金规模小，单笔可集中超过四分之一；允许买入小市值烟蒂股
+  scope_note: 数据整理自伯克希尔 1965/1985/2010 年股东信及次级汇总，截止 2024 年底
+state_at_entry:
+  entry_window: 1962-11 to 1965-05
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：1960 年代美国纺织业正处于结构性转移的前夜——南方各州电力与人工成本仅为新英格兰的数分之一，行业整体向南迁移。 **行业渗透率与空间**：不适用渗透率框架；本质是一个存量衰退行业，需求稳定但产能持续向低成本地区转移，属于“输家的游戏”。
+      **竞争格局**：新英格兰老旧纺织厂成本高企，设备老化，面对南方现代化工厂毫无价格优势；关闭一家工厂、用所得回购股票曾是巴菲特看中的“烟蒂”信号。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: structural_decline
+    note: 美国本土纺织业产能过剩、商品化严重、资本密集且长期亏损，毫无定价权
+  forced_sellers: 公司频繁关闭工厂并用现金回购要约，短期套利资金与原股东在要约价附近博弈
+  micro_facts:
+    initial_buy_price:
+      value: 7.6
+      tier: disputed
+      unit: USD/share
+      alternatives:
+      - 7.5
+      source: 1965年合伙人信口径为 $7.60
+      note: 存在 $7.50 与 $7.60 两口径冲突，以 1965 年合伙人信为准
+    avg_cost_price:
+      value: 14.86
+      tier: primary
+      unit: USD/share
+      alternatives: []
+      source: 伯克希尔股东信
+      note: null
+    total_cost_usd_m:
+      value: 14.0
+      tier: secondary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 总成本约 $1400 万仅次级汇总，未核实
+    net_working_capital_per_share:
+      value: 19.0
+      tier: primary
+      unit: USD/share
+      alternatives: []
+      source: null
+      note: 1965 年底净营运资本（未计厂房设备），相对起买价有折价
+    book_equity_decline:
+      value: 55M -> 22M USD (7 years)
+      tier: primary
+      unit: null
+      alternatives: []
+      source: null
+      note: 合并后 7 年净值由 $5500 万降至 1964 财年末 $2200 万；此前 9 年累计亏损 $1000 万
+    factory_headcount_shrink:
+      value: 14 factories / 10000 workers -> 2 factories / 2300 workers
+      tier: primary
+      unit: null
+      alternatives: []
+      source: null
+      note: null
+consensus_vs_variant:
+  market_priced_in: 衰退纺织资产只值清算折价，且每次关厂回购后继续萎缩
+  non_consensus_thesis: 原计划为经典烟蒂套利（买入等下一次要约卖出），但因口头价 $11.50 与书面要约 $11.375 差 12.5 美分引发情绪化夺权，被迫接盘整门烂生意
+  ground_truth_check: 若不依赖下一次要约接盘，直接测算每台织机在行业衰退中的真实重置与二手变现价值（1981 年 $5000/台买进，1986 年仅 $26/台当废品卖）
+payoff_structure:
+  downside_protection: 名义上依赖净营运资本折价保护，但实际运营中衰退业务持续吞噬资本与机会成本（仅靠 1967 年转向保险业务救活母体）
+  upside_convexity: 几乎无内生复利凸性，属典型凹性烂生意陷阱
+  position_sizing:
+    value: 超过合伙人资金 25%，持股约 38.6%（夺权控股）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 20
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1965–1985 年
+  exit_type: thesis_broken
+  exit_reason: 1985 年决定关闭纺织业务：管理层再出色也敌不过糟糕基本面的生意；1986 年原值约 $1300 万设备拍卖仅收 $163,122
+  return_summary:
+    value: 纺织业务本身失败关闭；机会成本估算约 $2000 亿（巴菲特反事实估算）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: $2000 亿为巴菲特本人估算的机会成本（若直接用保险主平台），非现金亏损
+  failure_taxonomy:
+  - cigar_butt_declining_industry
+  - ego_sunk_cost_trap
+  - value_trap_book_discount
+reusable_checks:
+- id: own_for_20_years_test
+  trigger_tags:
+  - net_net
+  - book_discount
+  - value_trap
+  - declining_industry
+  - ego_trade
+  audit_question: 如果买入后不能卖给下家（没有要约或反弹），我愿意独自拥有这门生意 20 年吗？是否存在因不服气/较劲引发的情绪加仓？
+  falsification_signal: 行业连续多年产能过剩与累计亏损，净资产与产能持续萎缩，盈利改善只能靠缩表或幻想别人接盘
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_1973_washington_post
+  rationale: 同样相对内在/账面价值大幅折价，华盛顿邮报是折价买特许经营权，伯克希尔纺织是折价买结构衰落的烂生意
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_1972_sees_candies
+  rationale: 推动巴菲特彻底反思便宜烂生意的高昂机会成本，转向为高资本回报好生意付合理价
+unverified_notes:
+- 总成本约 $1400 万仅次级汇总，未核实
+- 首价 $7.50 vs $7.60 冲突，以 1965 年合伙人信 $7.60 为准
+blind_prompt_hint: 一家百年传统制造业合并体，9年累计亏损1000万美元、工厂从14家关到2家，但每股净营运资本$19远高于股价$7.60。公司原口头答应$11.50回购却发出$11.375书面要约。你会为了教训管理层或吃折价而花超过25%仓位夺权控股吗？
+industry: 纺织制造 / 结构性衰退行业
+raw_tags_zh:
+- 烟蒂股陷阱
+- 结构性衰退
+- 能力圈教训
+mindset_summary: '**思维模型**：“以合理价格买伟大公司，远胜于以伟大价格买平庸公司。”结构性衰退的行业，在任何价格都不是机会；时间对烟蒂股是敌人而非朋友。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 衰退行业清算资产
+  master_anchor: 可用低价捡漏的烟蒂
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低 PB 反映低回报
+  master_anchor: 账面折价=安全边际
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待关厂回购
+  market_anchor: 衰退信号
+  master_anchor: 变相股东回报
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/16-巴菲特-纺织厂-1965.md

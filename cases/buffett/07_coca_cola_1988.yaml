@@ -1,0 +1,106 @@
+case_id: buffett_1988_coca_cola
+title: "可口可乐 1988–1989（1987 股灾后重仓，36 年未卖一股）"
+investor: warren_buffett
+asset:
+  name: "The Coca-Cola Company"
+  ticker: "KO"
+  market: "US"
+  instrument: "common_equity"
+
+meta:
+  era_stage: "franchise_moat"
+  outcome_class: "big_winner"
+  capital_constraint: "伯克希尔规模已进入十亿美元级，只能布局流动性充足、可容纳 $10 亿+ 资金的全球大盘消费特许经营权"
+  scope_note: "1988 年报财务数字为一手；P/E 与年化总回报为次级口径/估算"
+
+state_at_entry:
+  entry_window: "1988-summer to 1989 (add 1994)"
+  macro_regime:
+    status: "partial"
+    summary: "1987 年 10 月黑色星期一股灾后市场风险偏好低迷，全球化浪潮前夜；待补 1988 年 10Y 美债利率与标普 PE 一手值"
+    liquidity_state: "post_crash_recovery"
+  industry_penetration:
+    stage: "expanding"
+    note: "美国本土成熟，但海外全球人均消费量仍处于极低基数，国际扩张空间巨大"
+  forced_sellers: "1987 股灾余波叠加 1985 ‘新可乐’危机后的市场偏见，机构不愿给传统消费股高溢价"
+  micro_facts:
+    total_cost_usd_b:
+      value: 1.299
+      unit: "USD_B"
+      tier: "primary"
+      source: "伯克希尔股东信"
+      note: "1988 底 $5.92 亿、1989 底 $10.2 亿、1994 补仓约 $2.75 亿，拆股后 4 亿股均价约 $3.25/股"
+    revenue_1988_usd_b:
+      value: 8.338
+      unit: "USD_B"
+      tier: "primary"
+      source: "Coca-Cola 1988 年报"
+      note: "同比 +8.9%，十年收入由 1979 年 $38.95 亿翻倍以上"
+    operating_income_1988_usd_b:
+      value: 1.598
+      unit: "USD_B"
+      tier: "primary"
+      source: "Coca-Cola 1988 年报"
+      note: "同比 +20.7%"
+    net_income_1988_usd_b:
+      value: 1.045
+      unit: "USD_B"
+      tier: "primary"
+      source: "Coca-Cola 1988 年报"
+      note: "同比 +14.0%，净利率 12.4%，稀释 EPS $2.85"
+    roe_1988_pct:
+      value: 33.3
+      unit: "%"
+      tier: "primary"
+      source: "Coca-Cola 1988 年报"
+      note: "1987 年为 27.5%"
+    pe_at_entry:
+      value: "14-19"
+      unit: "x"
+      tier: "secondary"
+      note: "1988 年末股价 $44.63，P/E 属次级口径"
+
+consensus_vs_variant:
+  market_priced_in: "百事可乐竞争激烈、美国市场已饱和，给 14–19 倍中庸估值"
+  non_consensus_thesis: "浓缩液轻资产模式 + 全球分销网络 + Goizueta 重组聚焦核心品牌与回购，海外人均消费渗透率提升将带来几十年低资本高 ROE 复利"
+  ground_truth_check: "直接看 1988 年报 ROE（33.3%）、营业利润增速（+20.7%）高于收入增速的经营杠杆，以及海外市场渗透率与持续回购"
+
+payoff_structure:
+  downside_protection: "合理估值（约 14–19x PE）买入 ROE > 30% 的全球刚需轻资产特许经营权"
+  upside_convexity: "长期持有不动 + 回购使持股比由 7% 被动升至 9.3% + 2024 年单年股息 $7.76 亿（成本股息率 60–65%）"
+  position_sizing:
+    value: "累计成本 $12.99 亿（占公司 7% → 9.3%）"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 36
+    unit: "years"
+    tier: "primary"
+    note: "1988 年至今从未卖出一股"
+  exit_type: "permanent_hold"
+  exit_reason: "永久持有（尽管 1998 年泡沫高点未减持曾被巴菲特事后反思）"
+  return_summary:
+    value: "成本 $13 亿 → 2024 底市值约 $250–280 亿（仅股价约 20–27 倍，未含巨额股息；2024 预计年股息 $7.76 亿）"
+    tier: "secondary"
+    note: "年化约 9–10%（不含股息，属估算）"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "30_year_compounder_trifecta"
+    trigger_tags: ["high_roe", "asset_light", "global_penetration", "share_buyback", "post_crash_entry"]
+    audit_question: "‘买入并持有’的前提是买入时就选对能拿 30 年的生意：ROE > 30%、轻资产、海外渗透率仍有空间、管理层持续回购——这四条同时成立吗？"
+    falsification_signal: "高 ROE 靠高杠杆或削减品牌投入堆砌，而非浓缩液/网络型轻资产自然产出"
+
+relations:
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_1966_disney"
+    rationale: "吸取过早卖出迪士尼教训，对全球级品牌特许经营权执行 36 年零卖出"
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_2016_apple"
+    rationale: "巴菲特称苹果为‘比可口可乐更好的消费特许经营权’，两者共享高 ROE + 生态/品牌 + 持续回购逻辑"
+
+unverified_notes:
+  - "建仓期 P/E 约 14–19 倍及股价年化约 9–10% 属次级口径/估算"
+
+blind_prompt_hint: "1987年股灾余波未平，一家百年饮料巨头刚经历产品改版风波后完成管理层重组：收入83亿美元(+8.9%)、营业利润+20.7%、ROE达33.3%，但市盈率15-19倍在当时不算‘烟蒂便宜’。你愿意把超过10亿美元重仓押在它身上吗？"

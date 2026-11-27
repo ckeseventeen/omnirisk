@@ -1,0 +1,139 @@
+case_id: lynch_dunkin_donuts
+title: 彼得·林奇 × Dunkin' Donuts（1970s末–1980s）：甜甜圈连锁的"日常复购"与错过星巴克的另一面
+investor: peter_lynch
+asset:
+  name: Dunkin' Donuts（唐恩都乐，当时独立上市）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦连锁消费配置中的一员
+  scope_note: 入库自 林奇/10-林奇-DunkinDonuts.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1979–1982（估算）
+  macro_regime:
+    status: partial
+    summary: 1970年代末至1980年代，美国婴儿潮一代进入消费高峰，咖啡与烘焙甜点成为工作日高频刚需，快餐连锁从"偶尔享受"转向"日常习惯"。餐饮连锁的行业渗透率处于加速期（10%–30%），特许加盟模式让门店资本开支由加盟商承担，品牌方以轻资产方式快速铺开。竞争格局上，区域品牌林立、全国龙头稀缺，谁能在占据高频场景（早餐、通勤咖啡）后完成异地复制，谁就占据S曲线最陡的一段。高利率环境下市场偏好确定性，反而低估了这种"抗周期的必需品消费"连锁的长期价值。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 可选消费 / 餐饮连锁（甜甜圈+咖啡） — Dunkin' Donuts以"甜甜圈+咖啡"的高频组合切入早餐与下午茶场景，护城河在于**高频复购+加盟轻资产扩张**：消费者每日到店、单店模型稳定，加盟模式使门店数得以数百家级向全国铺开（估算）。财务上营收与利润增速约15%–20%、净利率约6%–7%、ROE约14%–16%（均为估算），现金流健康、持续再投入开店。它在东北部新英格兰地区根基深厚，正向全国扩张。核心矛盾与市场分歧在于：这样一家"卖甜甜圈"的公司，被华尔街视作低成长…
+  forced_sellers: 1970年代末至1980年代，美国婴儿潮一代进入消费高峰，咖啡与烘焙甜点成为工作日高频刚需，快餐连锁从"偶尔享受"转向"日常习惯"。餐饮连锁的行业渗透率处于加速期（10%–30%），特许加盟模式让门店资本开支由加盟商承担，品牌方以轻资产方式快速铺开。竞争格局上，区域品牌林立、全国龙头稀缺，谁能在占据高频场景（早餐、通勤咖啡）后完成异地复制，谁就占据S曲线最…
+  micro_facts:
+    entry_window_overview:
+      value: 约1979–1982（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 10-林奇-DunkinDonuts.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 餐饮连锁（甜甜圈+咖啡）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: Dunkin' Donuts以"甜甜圈+咖啡"的高频组合切入早餐与下午茶场景，护城河在于**高频复购+加盟轻资产扩张**：消费者每日到店、单店模型稳定，加盟模式使门店数得以数百家级向全国铺开（估算）。财务上营收与利润增速约15%–20%、净利率约6%–7%、ROE约14%–16%（均为估算），现金流健康、持续再投入开店。它在东北部新英格兰地区根基深厚，正向…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流把甜甜圈视作同质化、易复制的小生意，认为增长天花板低、护城河浅，给低估值；对加盟扩张的质量也存疑。 **定价逻辑对比（Valuation
+    Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了每日复购带来的收入稳定性与加盟扩张的乘数效应。 - **久期预期差**：市场按成熟餐饮定价，林奇按"早餐刚需全国化"的长期空间定价。
+    - **证伪/反转预期差**：高频必需消费在经济波动中更抗跌，市场对其防御属性认知不足。
+  ground_truth_check: 产品是否嵌入消费者的每日/每周高频场景（复购可验证）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——"早餐+咖啡"是每天发生的高频刚需，加盟模式让复制轻资产化，而市场只按一家甜甜圈店估值。安全边际来自稳定现金流与品牌区域壁垒。林奇在约15–18倍PE区间建仓（估算），分批布局。
+    **持有期跟踪**：持有期内的验证来自门店数与同店增长（估算约15%），估值随之从约15倍上移至约20倍。最大心理考验是"平凡生意"的标签始终挥之不去，但低相关性恰恰是优质消费连锁的特征。 **卖出退出**：约1987年前后逐步兑现（估算）。真正值得复盘的是另一面——林奇坦言"我一直想知道究竟是怎么错过了星…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流把甜甜圈视作同质化、易复制的小生意，认为增长天花板低、护城河浅，给低估值；对加盟扩张的质量也存疑。 **定价逻辑对比（Valuation
+    Framework）**： **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了每日复购带来的收入稳定性与加盟扩张的乘数效应。 - **久期预期差**：市场按成熟餐饮定价，林奇按"早餐刚需全国化"的长期空间定…'
+  position_sizing:
+    value: 未详，属麦哲伦连锁消费配置中的一员
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 10-林奇-DunkinDonuts.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1979–1982（估算） | 退出: 约1980s中后期（估算，部分仓位可能延续至收购前）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1987年前后逐步兑现（估算）。真正值得复盘的是另一面——林奇坦言"我一直想知道究竟是怎么错过了星巴克"，当时他手里拿着的是唐恩都乐。这提醒我们：即便买对了赛道，若固守旧龙头，也会与新十年的赢家擦肩而过。
+  return_summary:
+    value: 区间内股价约数倍（估算），具体倍数因口径差异不作精确断言
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 10-林奇-DunkinDonuts.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_dunkin_donuts_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常复购
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 产品是否嵌入消费者的每日/每周高频场景（复购可验证）？
+  falsification_signal: 对照检验不满足：产品是否嵌入消费者的每日/每周高频场景（复购可验证）？
+- id: lynch_dunkin_donuts_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常复购
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 加盟/直营的扩张是否轻资本且单店模型可异地复制？
+  falsification_signal: 对照检验不满足：加盟/直营的扩张是否轻资本且单店模型可异地复制？
+- id: lynch_dunkin_donuts_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常复购
+  - 护城河消费
+  - franchise_moat
+  - consumer_brand
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 是否存在被忽视的新业态正在同一场景崛起，需重新评估持仓？
+  falsification_signal: 对照检验不满足：是否存在被忽视的新业态正在同一场景崛起，需重新评估持仓？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：可选消费 / 餐饮连锁（甜甜圈+咖啡）】背景：1970年代末至1980年代，美国婴儿潮一代进入消费高峰，咖啡与烘焙甜点成为工作日高频刚需，快餐连锁从"偶尔享受"转向"日常习惯"。餐饮连锁的行业渗透率处于加速期（10%–30%），特许加盟模式让门店资本开支由加盟商承担，品牌方以轻资产方式快速铺开。竞争格局上，区域品牌林立、全国龙头稀缺，谁能在占据高频场景（早餐、通勤咖啡）后完成异地复制，谁就占据S曲线最…
+  市场当时共识：**当时市场预期（Consensus）**：主流把甜甜圈视作同质化、易复制的小生意，认为增长天花板低、护城河浅，给低估值；对加盟扩张的质量也存疑。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 餐饮连锁（甜甜圈+咖啡）
+raw_tags_zh:
+- 连锁经营成长
+- 日常复购
+- 护城河消费
+mindset_summary: '**思维模型提炼**：高频日常消费是最容易被"逛街选股"发现、又最容易被机构忽视的黄金赛道；但"持有旧龙头"与"错过新业态"往往同时发生。真正的风险不是买错，而是拒绝更新观察。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 传统餐饮/周期消费
+  master_anchor: 高频刚需的连锁消费
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看单店
+  master_anchor: 门店复制×品牌粘性定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 当期利润
+  master_anchor: 复购频次×开店空间
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/10-林奇-DunkinDonuts.md

@@ -1,0 +1,131 @@
+case_id: lynch_toys_r_us
+title: 彼得·林奇 × 玩具反斗城（1978–1985）：从1美元到25美元的十倍股，为何只赚了5倍
+investor: peter_lynch
+asset:
+  name: Toys "R" Us（玩具反斗城，1978年从州际百货分拆独立）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦成长股配置
+  scope_note: 入库自 林奇/13-林奇-玩具反斗城.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1978-03（经朋友推荐后调研建仓）
+  macro_regime:
+    status: partial
+    summary: 1970年代末，美国婴儿潮父母进入育儿高峰，玩具与婴幼儿用品需求旺盛；"一站式玩具大卖场"这一新业态，正替代传统百货的玩具柜台。玩具零售连锁的行业渗透率处于导入期向加速期过渡，空间巨大。竞争格局上，传统玩具销售分散、体验差，玩具反斗城以超大店面、丰富SKU、低价与专业服务形成降维打击，并通过快速复制（反斗城+宝宝反斗城+海外特许）铺开。1978年母公司州际百货破产，玩具反斗城被分拆独立、股价仅约1美元——一个"好生意被坏母公司拖累"的典型定价错配。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 可选消费 / 玩具与婴幼儿用品零售连锁 — 玩具反斗城的护城河是**业态创新+规模效应+一站式体验**：奇特的大卖场体验、专业服务让家长一进店就容易被"孩子哭闹也要买"的场景转化，复购与客单价高；快速开店复制同一套盈利模式，形成规模壁垒。财务上营收与利润增速约25%、净利率约5%、ROE约18%–20%（均为估算），是典型的高成长零售体。林奇召集人对全美大中小城市全面调研后判断——"极为出色的快速增长型公司，盈利能力很强，估值极低"。核心矛盾在于：市场尚未给"玩具大卖场"这一新…
+  forced_sellers: 1970年代末，美国婴儿潮父母进入育儿高峰，玩具与婴幼儿用品需求旺盛；"一站式玩具大卖场"这一新业态，正替代传统百货的玩具柜台。玩具零售连锁的行业渗透率处于导入期向加速期过渡，空间巨大。竞争格局上，传统玩具销售分散、体验差，玩具反斗城以超大店面、丰富SKU、低价与专业服务形成降维打击，并通过快速复制（反斗城+宝宝反斗城+海外特许）铺开。1978年母公司州际…
+  micro_facts:
+    entry_window_overview:
+      value: 1978-03（经朋友推荐后调研建仓）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 13-林奇-玩具反斗城.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 玩具与婴幼儿用品零售连锁
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 玩具反斗城的护城河是**业态创新+规模效应+一站式体验**：奇特的大卖场体验、专业服务让家长一进店就容易被"孩子哭闹也要买"的场景转化，复购与客单价高；快速开店复制同一套盈利模式，形成规模壁垒。财务上营收与利润增速约25%、净利率约5%、ROE约18%–20%（均为估算），是典型的高成长零售体。林奇召集人对全美大中小城市全面调研后判断——"极为出色的快速增…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场因母公司破产与分拆抛售，把玩具反斗城当作"甩卖资产"，低估其独立后的成长能力。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了一站式大卖场对传统柜台的替代速度与盈利能力。 - **久期预期差**：市场按清仓定价，林奇按全国乃至全球复制的长期空间定价。
+    - **证伪/反转预期差**：分拆抛压是一次性技术性冲击，与公司质地无关。
+  ground_truth_check: 卖出理由是否来自公司基本面恶化/估值透支，而非他人的买卖动作？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——经过全面调研确认"极为出色的快速增长型公司+极低估值"。安全边际来自分拆后的低股价与强劲的盈利复制能力。林奇1978年3月经朋友提示后大量买进。
+    **持有期跟踪与卖出**：问题出在卖出。零售泰斗米尔顿·皮特里买入约20%股份推动股价上涨，林奇据此推断"皮特里停手后股价会大跌"，于是在其停止买入、股价约5美元时全部抛出，仅得约5倍。**他把别人的买卖当成了自己的退出信号**，而非回到公司基本面。结果股价继续涨到1985年的约25美元，坚持持有的推荐者获得约25倍。林奇自评这种"拔掉鲜花…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场因母公司破产与分拆抛售，把玩具反斗城当作"甩卖资产"，低估其独立后的成长能力。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了一站式大卖场对传统柜台的替代速度与盈利能力。 - **久期预期差**：市场按清仓定价，林奇按全国乃至全球复制的长期空间定价。
+    - **证伪/反转预期…'
+  position_sizing:
+    value: 未详，属麦哲伦成长股配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 13-林奇-玩具反斗城.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约1–3年（显著短于其后续成长周期）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1978-03（经朋友推荐后调研建仓） | 退出: 约1980初（股价约5美元时卖出）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 。零售泰斗米尔顿·皮特里买入约20%股份推动股价上涨，林奇据此推断"皮特里停手后股价会大跌"，于是在其停止买入、股价约5美元时全部抛出，仅得约5倍。**他把别人的买卖当成了自己的退出信号**，而非回到公司基本面。结果股价继续涨到1985年的约25美元，坚持持有的推荐者获得约25倍。林奇自评这种"拔掉鲜花浇灌杂草"的行为"简直是一种耻辱"。
+  return_summary:
+    value: 林奇约5倍；坚持持有的推荐者约25倍（1→25美元）；另有25美分→36美元/144倍口径
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 13-林奇-玩具反斗城.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_toys_r_us_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 经典"卖飞"案例
+  - peter_lynch
+  audit_question: 卖出理由是否来自公司基本面恶化/估值透支，而非他人的买卖动作？
+  falsification_signal: 对照检验不满足：卖出理由是否来自公司基本面恶化/估值透支，而非他人的买卖动作？
+- id: lynch_toys_r_us_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 经典"卖飞"案例
+  - peter_lynch
+  audit_question: 成长业态的渗透率与复制空间是否仍未见顶（tenbagger是否还在）？
+  falsification_signal: 对照检验不满足：成长业态的渗透率与复制空间是否仍未见顶（tenbagger是否还在）？
+- id: lynch_toys_r_us_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 经典"卖飞"案例
+  - peter_lynch
+  audit_question: 是否把"大资金停手"误当作基本面拐点，从而过早兑现？
+  falsification_signal: 对照检验不满足：是否把"大资金停手"误当作基本面拐点，从而过早兑现？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：林奇约5倍；坚持持有的推荐者约25倍（1→25美元）；另有25美分→36美元/144倍口径
+blind_prompt_hint: 【所属行业：可选消费 / 玩具与婴幼儿用品零售连锁】背景：1970年代末，美国婴儿潮父母进入育儿高峰，玩具与婴幼儿用品需求旺盛；"一站式玩具大卖场"这一新业态，正替代传统百货的玩具柜台。玩具零售连锁的行业渗透率处于导入期向加速期过渡，空间巨大。竞争格局上，传统玩具销售分散、体验差，【某主体】以超大店面、丰富SKU、低价与专业服务形成降维打击，并通过快速复制（反斗城+宝宝反斗城+海外特许）铺开。1978年母公司州际…
+  市场当时共识：**当时市场预期（Consensus）**：市场因母公司破产与分拆抛售，把【某主体】当作"甩卖资产"，低估其独立后的成长能力。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 玩具与婴幼儿用品零售连锁
+raw_tags_zh:
+- 连锁经营成长
+- 逛街选股
+- 经典"卖飞"案例
+mindset_summary: '**思维模型提炼**：这是"卖飞"的教科书案例——选股完全正确，退出逻辑却建立在他人行为而非公司质地上。林奇由此提炼："在股票上涨时卖出是自我欺骗，如同拔掉鲜花去浇灌野草。"只要胜算的牌还在手里，就该紧握。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 破产分拆的零售资产
+  master_anchor: 新业态成长连锁
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 清仓折价
+  master_anchor: 业态渗透率×复制空间
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 母公司信用
+  master_anchor: 单店模型×开店数
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/13-林奇-玩具反斗城.md

@@ -1,0 +1,151 @@
+case_id: taleb_2011_eurozone_tail
+title: 塔勒布 × 欧债危机（2011）：标普下调美国评级之际，尾部对冲组合回报 10%–30%
+investor: nassim_taleb
+asset:
+  name: 尾部风险对冲组合（股指看跌期权、CDS、大宗商品看涨期权等）
+  ticker: CDS
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 尾部对冲
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：约 1%–3.3% 成本配置尾部保险（不同口径，需核实）
+  scope_note: 入库自 塔勒布/04-塔勒布-欧债危机-2011.md（统一复盘模板）
+state_at_entry:
+  entry_window: 常态滚动布局（2011 年上半年低波动期持续买入）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2011 年欧元区主权债务危机从希腊蔓延至爱尔兰、葡萄牙，市场担忧意大利、西班牙；美国债务上限谈判僵持，标普于 2011-08-05 史上首次下调美国主权信用评级从 AAA 至
+      AA+，引发全球市场剧烈动荡。标普 500 从 7 月底到 8 月初跌约 13%，VIX 飙升。 **渗透率与工具空间**：到 2011 年，尾部风险保险已从 2008 年前的边缘策略成长为机构配置——摩根大通研究显示，购买尾部保险的资金从雷曼倒闭前不足
+      5 亿美元增至 2011 年约 380 亿美元资产。黑天鹅基金（Universa、Pimco 等）在危机中"大放异彩"，成为对冲基金行业焦点。 **竞争格局与情绪**：2011 年全球对冲基金年内平均亏损约 5%，即便"沽神"保尔森旗下基金也巨亏
+      47%；而黑天鹅基…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险 — 本案例为对冲基金策略，"地利"体现为组合设计： - **工具本质**：买入远价外股指看跌期权、信用违约掉期（CDS）、大宗商品看涨期权，押注"政治与经济突发灾难"。这些衍生品在平静期便宜、在恐慌期暴涨。
+      - **结构优势**：Universa 是"第一个将尾部风险策略体系化的机构"，塔勒布作为顾问提供了理论背书；Pimco 的 Vineer Bhansali 等也推出同类产品。 - **当时财务剖析**：投资者常态需忍受每年约
+      4%…
+  forced_sellers: '**宏观环境**：2011 年欧元区主权债务危机从希腊蔓延至爱尔兰、葡萄牙，市场担忧意大利、西班牙；美国债务上限谈判僵持，标普于 2011-08-05 史上首次下调美国主权信用评级从 AAA
+    至 AA+，引发全球市场剧烈动荡。标普 500 从 7 月底到 8 月初跌约 13%，VIX 飙升。 **渗透率与工具空间**：到 2011 年，尾部风险保险已从 2…'
+  micro_facts:
+    entry_window_overview:
+      value: 常态滚动布局（2011 年上半年低波动期持续买入）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 04-塔勒布-欧债危机-2011.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为对冲基金策略，"地利"体现为组合设计： - **工具本质**：买入远价外股指看跌期权、信用违约掉期（CDS）、大宗商品看涨期权，押注"政治与经济突发灾难"。这些衍生品在平静期便宜、在恐慌期暴涨。
+        - **结构优势**：Universa 是"第一个将尾部风险策略体系化的机构"，塔勒布作为顾问提供了理论背书；Pimco 的 Vineer Bhansal…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2011 年主流认为欧债危机可控、美国债务上限终将解决；标普下调美国评级被许多人视为"象征意义大于实质"，多数机构未做极端下跌保护。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：2011 年主流认为欧债危机可控、美国债务上限终将解决；标普下调美国评级被许多人视为"象征意义大于实质"，多数机构未做极端下跌保护。
+    **定价逻辑对比**： **三大核心预期差**： 1. **业绩预期差**：市场看常态年份 -4% 的"亏损"，忽视双事件叠加时 10%–30%（甚至更高口径）的回报。 2. **久期预期差**：市场按季度考核，尾部策略按"多年一遇"的事件久期布局。
+    3. **证伪/反转预期差**：评级下调 + 欧债恶化证伪"尾部事件低发"的共识，让争相购买保险的投资者推高衍生品价格。'
+  ground_truth_check: 多个可量化尾部：是否能同时识别多个可量化、彼此不完全相关的极端风险（股指、信用、评级）？（本例三重尾部叠加）
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：不预测是欧债还是评级下调引爆危机，只持续做多"市场极端下跌"这一可量化尾部，等待任一事件兑现。
+    - **安全边际测算**：成本仅占组合小比例，损失封顶；多尾部押注提高命中概率，上行在事件中开放。 - **建仓节奏与仓位逻辑**：平静期持续买入廉价期权与 CDS，把"付保费"当常态。 ### 6.2 持有期跟踪（如何拿得住）
+    - **最大回撤与心理考验**：2010 年约 -4% 的亏损与"是否值得付费"的持续质疑是主要…'
+  upside_convexity: '**当时市场预期（Consensus）**：2011 年主流认为欧债危机可控、美国债务上限终将解决；标普下调美国评级被许多人视为"象征意义大于实质"，多数机构未做极端下跌保护。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场看常态年份 -4% 的"亏损"，忽视双事件叠加时 10%–30%（甚至更高口径）的回报。 2. **久期预期差**：市场按季度考核，尾部策略按"多年一遇"的事件久期布局。
+    3. *…'
+  position_sizing:
+    value: 约 1%–3.3% 成本配置尾部保险（不同口径，需核实）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 04-塔勒布-欧债危机-2011.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 事件驱动，跨年滚动持有
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 常态滚动布局（2011 年上半年低波动期持续买入） | 退出: 2011 年事件兑现后部分了结（组合长期滚动）'
+  exit_type: permanent_hold
+  exit_reason: 退出（如何落袋为安） - **退出触发条件**：波动率飙升、衍生品暴涨的事件高峰是部分兑现窗口；组合保持滚动。 - **卖后复盘**：2011 年回报 10%–30%（区间），验证了"双黑天鹅叠加"下尾部对冲的价值；但需诚实承认——不同来源对具体数字分歧极大（FT
+    约 23%、央视约 9 倍、明报 8 月逾 25%），不宜把单一数字当精确事实。
+  return_summary:
+    value: 回报 10%–30%（区间口径；FT 称截至 8 月约 23%；央视称 8 月 8 日前黑天鹅账户约 9 倍回报，口径分歧大）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 04-塔勒布-欧债危机-2011.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: taleb_2011_eurozone_tail_chk_1
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 多个可量化尾部：是否能同时识别多个可量化、彼此不完全相关的极端风险（股指、信用、评级）？（本例三重尾部叠加）
+  falsification_signal: 对照检验不满足：多个可量化尾部：是否能同时识别多个可量化、彼此不完全相关的极端风险（股指、信用、评级）？（本例三重尾部叠加）
+- id: taleb_2011_eurozone_tail_chk_2
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 保险是否便宜：平静期期权/CDS 是否因低波动而廉价？（本例 2011 上半年）
+  falsification_signal: 对照检验不满足：保险是否便宜：平静期期权/CDS 是否因低波动而廉价？（本例 2011 上半年）
+- id: taleb_2011_eurozone_tail_chk_3
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 成本可承受性：是否能承受每年约 4% 的"固定损失"而不中途放弃？（本例 2010 年 -4%）
+  falsification_signal: 对照检验不满足：成本可承受性：是否能承受每年约 4% 的"固定损失"而不中途放弃？（本例 2010 年 -4%）
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险】背景：**宏观环境**：2011 年欧元区主权债务危机从希腊蔓延至爱尔兰、葡萄牙，市场担忧意大利、西班牙；美国债务上限谈判僵持，标普于 2011-08-05
+  史上首次下调美国主权信用评级从 AAA 至 AA+，引发全球市场剧烈动荡。标普 500 从 7 月底到 8 月初跌约 13%，VIX 飙升。 **渗透率与工具空间**：到 2011 年，尾部风险保险已从 2… 市场当时共识：**当时市场预期（Consensus）**：2011
+  年主流认为欧债危机可控、美国债务上限终将解决；标普下调美国评级被许多人视为"象征意义大于实质"，多数机构未做极端下跌保护。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险
+raw_tags_zh:
+- 尾部对冲
+- 危机 alpha
+- 正凸性
+mindset_summary: '**思维模型提炼**：本笔交易的核心是**多尾部分散押注 + 接受高昂持有成本**。关键洞察是：具体触发事件不可预测（欧债？评级？），但可以同时对多个可量化尾部（股指、信用、商品）下小注，提高"命中任一"的概率。代价是常态年份约
+  4% 的固定损耗，以及市场对策略价值的持续质疑。这不是"预测的艺术"，而是"暴露管理的工程"。 ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 尾部保险=浪费钱
+  master_anchor: 组合的必要保险
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 估值方法
+  market_anchor: 现金替代 + 低波动假设
+  master_anchor: 肥尾 + 极端事件频率
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 关键变量
+  market_anchor: 政策能否救市
+  master_anchor: 系统性脆弱性与相关性
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 结论
+  market_anchor: 不必付费对冲
+  master_anchor: 多事件叠加时许下厚报
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/04-塔勒布-欧债危机-2011.md

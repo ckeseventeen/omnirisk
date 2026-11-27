@@ -1,0 +1,132 @@
+case_id: buffett_1989_wells_fargo
+title: 富国银行 1989–1990（储贷危机 5x PE 买入 → 假账户丑闻后清仓）
+investor: warren_buffett
+asset:
+  name: Wells Fargo & Company
+  ticker: WFC
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: franchise_moat
+  outcome_class: mixed
+  capital_constraint: 受美联储持股 10% 监管上限约束；大盘银行可承接大资金
+  scope_note: 1990 年建仓数字来自 1990 年信一手；全程总成本、退出总收益及 CEO 聘任因果仅次级
+state_at_entry:
+  entry_window: 1989 to 1990
+  macro_regime:
+    status: partial
+    summary: 美国储贷危机（S&L Crisis）+ 加州房地产低迷，市场恐慌银行商业地产坏账与加州大地震风险；待补 1990 年联邦基金利率与银行信用利差一手值
+    rate_cycle: null
+    liquidity_state: sector_credit_crunch
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 美国区域/全国商业银行，核心竞争力为低成本存款基础、严格风控与高经营效率
+  forced_sellers: 1990 年信称‘得益于银行股的混乱市场……在它们的逃离帮助下买入’，机构与空头（含知名空头）疯狂抛售加州银行股
+  micro_facts:
+    initial_cost_1990_usd_m:
+      value: 290.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: 1990 年股东信
+      note: 以 $2.90 亿买下 10% 权益
+    valuation_at_entry:
+      value: <5x after-tax earnings, <3x pre-tax earnings
+      tier: primary
+      unit: null
+      alternatives: []
+      source: 1990 年股东信
+      note: null
+    total_assets_1990_usd_b:
+      value: 56.0
+      tier: primary
+      unit: USD_B
+      alternatives: []
+      source: 1990 年股东信
+      note: null
+    roe_1990_pct:
+      value: 20.0
+      tier: primary
+      unit: '%'
+      alternatives: []
+      source: 1990 年股东信
+      note: ROE > 20%，ROA 1.25%
+    cumulative_total_cost_usd_b:
+      value: 2.9
+      tier: secondary
+      unit: USD_B
+      alternatives: []
+      source: null
+      note: 全程总成本约 $29 亿属次级汇总
+consensus_vs_variant:
+  market_priced_in: 加州房地产崩盘将导致富国银行巨额核销乃至资本金危机
+  non_consensus_thesis: 不到 3 倍税前盈利的价格已极度透支坏账悲观预期，只要资产质量承受住冲击，高 ROA/ROE 的低成本存款机器将大幅修复
+  ground_truth_check: 测算坏账损失压力测试相对于拨备前盈利的覆盖倍数；但后期教训表明银行还须监控治理与文化指标（开户数、投诉率、监管处罚）
+payoff_structure:
+  downside_protection: 极低买入倍数（<3x 税前盈利）+ 强劲拨备前盈利缓冲
+  upside_convexity: 危机过去后 30 年银行复利增长（但高杠杆行业一旦治理腐败，监管天花板与声誉损害会永久压制估值）
+  position_sizing:
+    value: 初始 $2.9 亿占 10%（监管红线），全程约 $29 亿，长期为最大持仓之一
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 33
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1989–2022 年
+  exit_type: thesis_broken
+  exit_reason: 2016 年曝光约 200 万未经授权假账户丑闻，声誉与美联储资产上限监管重压；巴菲特 2017 年公开批评并减持，2020 大减，2022 完全清仓
+  return_summary:
+    value: 总体盈利（无单一一手全程总回报数字）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+  failure_taxonomy:
+  - governance_and_incentive_decay
+  - lagging_financial_ratios_blindspot
+reusable_checks:
+- id: bank_culture_and_incentive_audit
+  trigger_tags:
+  - banking_crisis
+  - governance_decay
+  - incentive_distortion
+  - high_roe_bank
+  audit_question: 财务比率滞后于激励扭曲：当一家金融机构靠激进‘交叉销售’保持高 ROE 时，每员工开户数、客户投诉率与监管处罚是否已出现异常？
+  falsification_signal: 曝光系统性欺诈/激励扭曲、管理层隐瞒而非第一时间止血、或触发严厉监管资产增长上限
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: buffett_1964_amex_salad_oil
+  rationale: 运通 1964 丑闻未伤及内部客户文化，富国假账户丑闻则证明激励机制已腐化、护城河遭内部侵蚀
+unverified_notes:
+- 全程总成本约 $29 亿、退出总收益、以及董事会未采纳 CEO 人选建议与卖出的因果关系均仅次级
+blind_prompt_hint: 1990年地产低迷与储贷危机中，一家资产560亿美元、ROE超20%、ROA达1.25%的大银行跌到不到3倍税前盈利，市场都在逃离。而26年后它虽财务仍漂亮，却曝出为完成交叉销售指标伪造200万客户账户。两个时点你分别怎么判断？
+industry: 金融 / 银行（加州商业与地产贷款）
+raw_tags_zh:
+- 危机折价
+- 管理层质量
+- 高杠杆行业逆向
+mindset_summary: '**思维模型**：在高杠杆行业，管理层质量就是最重要的资产。20:1 的杠杆会把优秀与平庸的差距放大到生死层面——买入前应优先评估“人”而非“数”。同时，行业性悲观往往创造个股错杀机会，但前提是你能证明标的与同业不同。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 高杠杆、地产敞口过大的危险银行股
+  master_anchor: 拥有顶级管理团队的优质银行
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 按坏账 worst-case 与账面价值折价
+  master_anchor: 看长期 ROE、存款成本与管理层素养
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: 地产坏账规模、监管接管风险
+  master_anchor: 管理层放贷纪律、成本效率
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/09-巴菲特-富国银行-1990.md

@@ -1,0 +1,136 @@
+case_id: lynch_1985_applied_materials
+title: 彼得·林奇 × 应用材料（1985）：同一场寒冬，4倍回报——低负债如何活到黎明
+investor: peter_lynch
+asset:
+  name: 应用材料（Applied Materials，AMAT，半导体设备龙头）
+  ticker: AMAT
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 困境反转
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详
+  scope_note: 入库自 林奇/22-林奇-应用材料-1985.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1985下半年行业寒冬期（股价约8美元，估算）
+  macro_regime:
+    status: partial
+    summary: 1985年，半导体设备行业深陷寒冬，GCA与应用材料股价双双暴跌——GCA从约20美元跌至约12美元，应用材料从约16美元腰斩至约8美元，后者"表现更差"。表面看，两家都是行业寒冬的受害者，似乎终将一起复苏。但林奇的对比分析揭示了决定性差异：行业复苏只是"天时"，是必要条件；真正的分野在于公司自身的资产负债表。宏观上，1980年代中后期美国半导体产业正酝酿下一轮大爆发，device制造对设备的需求终将回归——问题只在于，谁能撑到那一天。应用材料用健康的财务结构证明了自己就是那个"能活到黎明"的企业。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 信息技术 / 半导体设备 — 林奇在对比中给出的数据清晰有力：当GCA负债约1.14亿美元（几乎全是银行贷款）、现金仅约300万美元时，应用材料的负债只有约1700万美元，而现金却高达约3600万美元——**净现金状态**，完全有能力
+      self-fund 熬过寒冬。这意味着：债权人无法逼债，公司不必在行业最低谷贱卖资产，反而能在竞争对手（如GCA）因财务困境退缩时趁势扩大份额。作为行业龙头，应用材料的技术与客户关系本就领先，叠加健康的资产负债表，使其在复苏来临时第…
+  forced_sellers: 1985年，半导体设备行业深陷寒冬，GCA与应用材料股价双双暴跌——GCA从约20美元跌至约12美元，应用材料从约16美元腰斩至约8美元，后者"表现更差"。表面看，两家都是行业寒冬的受害者，似乎终将一起复苏。但林奇的对比分析揭示了决定性差异：行业复苏只是"天时"，是必要条件；真正的分野在于公司自身的资产负债表。宏观上，1980年代中后期美国半导体产业正酝酿…
+  micro_facts:
+    entry_window_overview:
+      value: 1985下半年行业寒冬期（股价约8美元，估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 22-林奇-应用材料-1985.md
+      note: null
+    industry_and_position_t0:
+      value: 信息技术 / 半导体设备
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 林奇在对比中给出的数据清晰有力：当GCA负债约1.14亿美元（几乎全是银行贷款）、现金仅约300万美元时，应用材料的负债只有约1700万美元，而现金却高达约3600万美元——**净现金状态**，完全有能力
+        self-fund 熬过寒冬。这意味着：债权人无法逼债，公司不必在行业最低谷贱卖资产，反而能在竞争对手（如GCA）因财务困境退缩时趁势扩大份额。作为行业…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场把应用材料与GCA alike视为"寒冬受害者"，按股价跌幅笼统判断"都便宜、都会复苏"，低估了两者财务安全的巨大鸿沟。 **定价逻辑对比（Valuation
+    Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了应用材料在复苏中的盈利弹性与份额扩张。 - **久期预期差**：与GCA不同，应用材料的现金让它拥有"等待复苏"的久期——这是最稀缺的资源。
+    - **证伪/反转预期差**：净现金（3600万现金 vs 1700万负债）是"能活到黎明"的硬证据，也是最强的反转催化。
+  ground_truth_check: 公司是否处于净现金状态（现金>负债），能 self-fund 熬过寒冬？
+payoff_structure:
+  downside_protection: '**买入执行**：一句话核心逻辑——同样是寒冬，应用材料有净现金、低负债，能活到行业复苏并趁机扩大份额，而GCA不能。安全边际来自约3600万美元现金（超过约1700万负债）形成的"财务护城河"。林奇在约8美元的低谷期关注并布局（估算）。
+    **持有期跟踪**：关键验证是行业回暖与订单恢复（1986年起），股价随之从底部上涨。持有期最大的考验同样是"寒冬何时结束"的不确定性，但健康的资产负债表让持有者没有必要在底部恐慌——这是"能拿得住"的底气来源。 **卖出退出**：约1987年股价升至约36美元、上涨约4倍后退…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场把应用材料与GCA alike视为"寒冬受害者"，按股价跌幅笼统判断"都便宜、都会复苏"，低估了两者财务安全的巨大鸿沟。 **定价逻辑对比（Valuation
+    Framework）**： **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了应用材料在复苏中的盈利弹性与份额扩张。 - **久期预期差**：与GCA不同，应用材料的现金让它拥有"等待…'
+  position_sizing:
+    value: 未详
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 22-林奇-应用材料-1985.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约1–2年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1985下半年行业寒冬期（股价约8美元，估算） | 退出: 约1986–1987复苏兑现阶段（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1987年股价升至约36美元、上涨约4倍后退出（估算）。应用材料此后成为半导体设备长牛的起点，林奇赚取的是"从寒冬低谷到复苏兑现"这一段最确定的收益。
+  return_summary:
+    value: 股价约8美元→约36美元，上涨约4倍
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 22-林奇-应用材料-1985.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_1985_applied_materials_chk_1
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 低负债生存者
+  - 周期拐点（与GCA对比案例）
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 公司是否处于净现金状态（现金>负债），能 self-fund 熬过寒冬？
+  falsification_signal: 对照检验不满足：公司是否处于净现金状态（现金>负债），能 self-fund 熬过寒冬？
+- id: lynch_1985_applied_materials_chk_2
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 低负债生存者
+  - 周期拐点（与GCA对比案例）
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 与同赛道对手相比，负债结构是否显著更健康（尤其短期负债占比）？
+  falsification_signal: 对照检验不满足：与同赛道对手相比，负债结构是否显著更健康（尤其短期负债占比）？
+- id: lynch_1985_applied_materials_chk_3
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 低负债生存者
+  - 周期拐点（与GCA对比案例）
+  - commodity_cycle
+  - peter_lynch
+  audit_question: 行业是否处于周期谷底、复苏只是时间问题（确保"活到黎明"后有弹性）？
+  falsification_signal: 对照检验不满足：行业是否处于周期谷底、复苏只是时间问题（确保"活到黎明"后有弹性）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：信息技术 / 半导体设备】背景：1985年，半导体设备行业深陷寒冬，GCA与【某主体】股价双双暴跌——GCA从约20美元跌至约12美元，【某主体】从约16美元腰斩至约8美元，后者"表现更差"。表面看，两家都是行业寒冬的受害者，似乎终将一起复苏。但【某主体】的对比分析揭示了决定性差异：行业复苏只是"天时"，是必要条件；真正的分野在于公司自身的资产负债表。宏观上，1980年代中后期美国半导体产业正酝酿…
+  市场当时共识：**当时市场预期（Consensus）**：市场把【某主体】与GCA alike视为"寒冬受害者"，按股价跌幅笼统判断"都便宜、都会复苏"，低估了两者财务安全的巨大鸿沟。 **定价逻辑对比（Valuation
+  Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 信息技术 / 半导体设备
+raw_tags_zh:
+- 困境反转
+- 低负债生存者
+- 周期拐点（与GCA对比案例）
+mindset_summary: '**思维模型提炼**：这是林奇困境反转方法论最精炼的对照实验——同一赛道、同一时点、同样的行业寒冬，GCA因1.14亿负债+300万现金破产（10美分被收购），应用材料因1700万负债+3600万现金而上涨4倍。**负债结构决定了谁能活到黎明。**
+  "现金是企业的盔甲，债务是时间的倒计时"——这是本案例最值得内化的一句话。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 困境设备股
+  master_anchor: 低负债的生存者/份额赢家
+  headers: 维度 | 市场对应用材料的定价 | 林奇的重构
+- dimension: 关注变量
+  market_anchor: 股价跌幅
+  master_anchor: 净现金、低负债、抗寒冬能力
+  headers: 维度 | 市场对应用材料的定价 | 林奇的重构
+- dimension: 估值体系
+  market_anchor: 看行业β
+  master_anchor: 看alive优势与复苏弹性
+  headers: 维度 | 市场对应用材料的定价 | 林奇的重构
+source_doc_path: 大师交易复盘/林奇/22-林奇-应用材料-1985.md

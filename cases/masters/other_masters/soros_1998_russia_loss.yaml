@@ -1,0 +1,140 @@
+case_id: soros_1998_russia_loss
+title: 索罗斯 × 俄罗斯国债（1998）：押注改革国运的一次重大亏损
+investor: george_soros
+asset:
+  name: 俄罗斯短期国债（GKO）及卢布资产
+  ticker: GKO
+  market: EM
+  instrument: common_equity
+meta:
+  era_stage: 主权信用
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：未公开（为量子基金重要敞口之一）
+  scope_note: 入库自 其他大师/04-索罗斯-俄债-1998.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1997 年（押注俄罗斯改革与宏观稳定）
+  macro_regime:
+    status: partial
+    summary: 1990 年代中后期，俄罗斯在苏联解体后推进"休克疗法"与私有化，西方倾注大量援助，IMF 提供贷款，俄罗斯被列入 G7 对话框架（"G7+1"），改革叙事盛极一时。索罗斯本人长期支持俄罗斯的开放社会理念，并曾设立基金会资助俄罗斯教育与学术，其对俄罗斯的押注兼具投资与理念色彩。
+      然而，1997 年亚洲金融危机改变了外部环境：油价下跌、外资撤离新兴市场、卢布面临的压力骤增。俄罗斯财政高度依赖短期国债（GKO）滚动融资，当外资停止续作，庞氏式的融资链条便难以为继，违约只是时间问题。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 主权债券 / 新兴市场宏观 — - **制度地位与话语权**：GKO 是俄罗斯政府融资的核心工具，收益率极高（一度 40%~60%），对外资有强吸引力，但期限短、滚续风险大。 - **经济基本面**：俄罗斯经济转型衰退、税收征管混乱、财政赤字高企、外债集中到期，基本面远不足以支撑高息承诺。
+      - **外储弹药**：外汇储备约 200 亿美元级（估算），面对巨额到期债务与资本外流杯水车薪。 - **核心矛盾 / 危机**：改革派政府更迭频繁、政治不稳，政策连续性差；当改…
+  forced_sellers: 1990 年代中后期，俄罗斯在苏联解体后推进"休克疗法"与私有化，西方倾注大量援助，IMF 提供贷款，俄罗斯被列入 G7 对话框架（"G7+1"），改革叙事盛极一时。索罗斯本人长期支持俄罗斯的开放社会理念，并曾设立基金会资助俄罗斯教育与学术，其对俄罗斯的押注兼具投资与理念色彩。
+    然而，1997 年亚洲金融危机改变了外部环境：油价下跌、外资撤离新兴市场、卢布…
+  micro_facts:
+    entry_window_overview:
+      value: 1997 年（押注俄罗斯改革与宏观稳定）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 04-索罗斯-俄债-1998.md
+      note: null
+    industry_and_position_t0:
+      value: 主权债券 / 新兴市场宏观
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **制度地位与话语权**：GKO 是俄罗斯政府融资的核心工具，收益率极高（一度 40%~60%），对外资有强吸引力，但期限短、滚续风险大。 - **经济基本面**：俄罗斯经济转型衰退、税收征管混乱、财政赤字高企、外债集中到期，基本面远不足以支撑高息承诺。
+        - **外储弹药**：外汇储备约 200 亿美元级（估算），面对巨额到期债务与资本外流杯水车薪。…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流仍相信"俄罗斯太大而不能倒"，认为西方与 IMF 会出手救助，GKO 的高息足以补偿风险。这是典型的"主权信仰"定价。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场（及索罗斯本人）低估了俄罗斯财政对短期外资滚续的依赖，高估了改革成效。 2. **久期预期差**：GKO
+    期限极短，一旦外资不续作，流动性瞬间枯竭，久期风险极高。 3. **证伪/反转预期差（反向教训）**：索罗斯这次站在了"证伪失败"的一方——当改革叙事被现实击碎，他押注国运的方向成了亏损来源。
+  ground_truth_check: 融资结构可量化：短期外债/国债占比过高、依赖外资滚续的比例越大，风险越高。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"俄罗斯改革成功 + 宏观稳定 + 高息收益"。这一判断带有理念色彩，安全边际被认为来自高息与西方救助预期。索罗斯买入 GKO，押注国家信用不会崩塌。
+    **持有期跟踪**：1997 年亚洲危机后外资开始撤离，1998 年上半年俄央行加息至约 150%、卢布承压，风险信号密集出现，但索罗斯未能及时减仓，反而可能加仓摊平。 **卖出退出**：1998 年 8 月 17
+    日俄罗斯宣布债务违约、卢布大幅贬值并暂停外汇交易，GKO 价值崩溃。索罗斯在 8 月单月亏损近 20 亿美…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流仍相信"俄罗斯太大而不能倒"，认为西方与 IMF 会出手救助，GKO 的高息足以补偿风险。这是典型的"主权信仰"定价。 **定价逻辑对比**：
+    **核心预期差（Variant Perception）**： 1. **业绩/基本面预期差**：市场（及索罗斯本人）低估了俄罗斯财政对短期外资滚续的依赖，高估了改革成效。 2. **久期预期差**：GKO 期限极短，一旦外资不续作，流动性瞬间枯竭…'
+  position_sizing:
+    value: 未公开（为量子基金重要敞口之一）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 04-索罗斯-俄债-1998.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 1 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1997 年（押注俄罗斯改革与宏观稳定） | 退出: 1998-08（俄债务违约、卢布暴跌后被动止损）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：1998 年 8 月 17 日俄罗斯宣布债务违约、卢布大幅贬值并暂停外汇交易，GKO 价值崩溃。索罗斯在 8 月单月亏损近 20 亿美元，成为其职业生涯中最惨重的单月损失之一，也暴露了宏观交易中"押注国家改革"的巨大不确定性。
+  return_summary:
+    value: 1998 年 8 月单月亏损近 20 亿美元（另有口径为全年回吐）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 04-索罗斯-俄债-1998.md
+    note: null
+  failure_taxonomy:
+  - thesis_or_timing_error
+reusable_checks:
+- id: soros_1998_russia_loss_chk_1
+  trigger_tags:
+  - 主权信用
+  - 宏观误判
+  - 黑天鹅亏损
+  - tail_risk
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 融资结构可量化：短期外债/国债占比过高、依赖外资滚续的比例越大，风险越高。
+  falsification_signal: 对照检验不满足：融资结构可量化：短期外债/国债占比过高、依赖外资滚续的比例越大，风险越高。
+- id: soros_1998_russia_loss_chk_2
+  trigger_tags:
+  - 主权信用
+  - 宏观误判
+  - 黑天鹅亏损
+  - tail_risk
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 外储覆盖度：外汇储备对到期外债的覆盖倍数低于警戒线时，违约概率显著上升。
+  falsification_signal: 对照检验不满足：外储覆盖度：外汇储备对到期外债的覆盖倍数低于警戒线时，违约概率显著上升。
+- id: soros_1998_russia_loss_chk_3
+  trigger_tags:
+  - 主权信用
+  - 宏观误判
+  - 黑天鹅亏损
+  - tail_risk
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 叙事与现实背离：当"改革叙事"与财政赤字、油价、政治稳定性持续背离时，须警惕信仰定价的崩塌。
+  falsification_signal: 对照检验不满足：叙事与现实背离：当"改革叙事"与财政赤字、油价、政治稳定性持续背离时，须警惕信仰定价的崩塌。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：1998 年 8 月单月亏损近 20 亿美元（另有口径为全年回吐）
+blind_prompt_hint: 【所属行业：主权债券 / 新兴市场宏观】背景：1990 年代中后期，俄罗斯在苏联解体后推进"休克疗法"与私有化，西方倾注大量援助，IMF 提供贷款，俄罗斯被列入 G7 对话框架（"G7+1"），改革叙事盛极一时。【某主体】本人长期支持俄罗斯的开放社会理念，并曾设立基金会资助俄罗斯教育与学术，其对俄罗斯的押注兼具投资与理念色彩。
+  然而，1997 年亚洲金融危机改变了外部环境：油价下跌、外资撤离新兴市场、卢布… 市场当时共识：**当时市场预期（Consensus）**：主流仍相信"俄罗斯太大而不能倒"，认为西方与 IMF 会出手救助，【某主体】 的高息足以补偿风险。这是典型的"主权信仰"定价。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 主权债券 / 新兴市场宏观
+raw_tags_zh:
+- 主权信用
+- 宏观误判
+- 黑天鹅亏损
+mindset_summary: '**思维模型**：这是"理念与仓位混同"的反面教材。当投资逻辑掺杂意识形态偏好（押注某国改革成功），容易导致确认偏误与止损延迟。主权信用投资的核心不是叙事，而是财政可持续性与融资结构的硬约束。
+  **可复用'
+pricing_anchor_table:
+- dimension: 俄债属性
+  market_anchor: 有西方背书、不会违约的主权信用
+  master_anchor: 高息本身即隐含极高风险，需按信用风险定价
+  headers: 维度 | 市场当时的定价锚 | 索罗斯（事后看）的盲点
+- dimension: 估值方法
+  market_anchor: 高息覆盖风险 + 改革叙事溢价
+  master_anchor: 应看财政可持续性与外资滚续比例
+  headers: 维度 | 市场当时的定价锚 | 索罗斯（事后看）的盲点
+- dimension: 国家风险
+  market_anchor: '"太大不能倒"的政治信仰'
+  master_anchor: 油价、外储与政治稳定性的硬约束
+  headers: 维度 | 市场当时的定价锚 | 索罗斯（事后看）的盲点
+source_doc_path: 大师交易复盘/其他大师/04-索罗斯-俄债-1998.md

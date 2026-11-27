@@ -1,0 +1,135 @@
+case_id: duan_2025_popmart
+title: 段永平 × 泡泡玛特（2025）：从"不理解"到连续加仓——IP 潮玩的持续性待验证
+investor: duan_yongping
+asset:
+  name: 泡泡玛特 09992.HK
+  ticker: 09992.HK
+  market: HK
+  instrument: common_equity
+meta:
+  era_stage: 争议持仓
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：未披露（近期加仓力度较大，仍未验证）
+  scope_note: 入库自 段永平/08-段永平-泡泡玛特-2025.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2025-05
+  macro_regime:
+    status: partial
+    summary: 潮玩行业在 2024-2025 年迎来爆发，盲盒与 IP 授权从小众爱好走向大众消费，LABUBU 等 IP 火爆出圈，泡泡玛特业绩高速增长并进入《财富》中国 500 强（该榜单为 2026 年数据，需核实）。消费降级下的"情绪价值消费"成为结构性亮点。
+      行业渗透率处于加速期，泡泡玛特作为龙头，凭借 IP 孵化、渠道与会员体系占据领先。但潮玩的核心风险在于"流行能否持续"——IP 生命周期短、消费者偏好易变，这是市场争议与段永平最初"不理解"的根源。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 潮玩 / IP 授权与零售 — 泡泡玛特的护城河在于 IP 孵化能力、渠道网络与会员复购，商业模式兼具高毛利与轻资产特征。创始人王宁对产品与 IP 的把握，被段永平类比为当年的黄峥——"对企业家的判断，很多人还是信服的"。
+      段永平的认知转变过程极具戏剧性：2025 年 1 月还说"不理解，万一过两年大家都不要了呢"；3 月看完业绩、读了王宁访谈、又跑去门店看了看，随后收回"不投资泡泡玛特"的说法；5 月正式建仓并连续加仓，甚至把中国神华换成了泡泡玛特。这延续了苹果式…
+  forced_sellers: 潮玩行业在 2024-2025 年迎来爆发，盲盒与 IP 授权从小众爱好走向大众消费，LABUBU 等 IP 火爆出圈，泡泡玛特业绩高速增长并进入《财富》中国 500 强（该榜单为 2026
+    年数据，需核实）。消费降级下的"情绪价值消费"成为结构性亮点。 行业渗透率处于加速期，泡泡玛特作为龙头，凭借 IP 孵化、渠道与会员体系占据领先。但潮玩的核心风险在于…
+  micro_facts:
+    entry_window_overview:
+      value: 2025-05
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 08-段永平-泡泡玛特-2025.md
+      note: null
+    industry_and_position_t0:
+      value: 潮玩 / IP 授权与零售
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 泡泡玛特的护城河在于 IP 孵化能力、渠道网络与会员复购，商业模式兼具高毛利与轻资产特征。创始人王宁对产品与 IP 的把握，被段永平类比为当年的黄峥——"对企业家的判断，很多人还是信服的"。 段永平的认知转变过程极具戏剧性：2025
+        年 1 月还说"不理解，万一过两年大家都不要了呢"；3 月看完业绩、读了王宁访谈、又跑去门店看了看，随后收回"不投资泡泡玛特…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：潮玩被部分人视为"泡沫"，担忧 IP 热度退去后业绩坍塌；也有人视之为"情绪消费"新范式。分歧极大。'
+  non_consensus_thesis: '**：①业绩预期差——市场怀疑高增长可持续，段永平用业绩与门店调研验证；②久期预期差——市场看 IP 热度周期，段永平看平台化能力；③证伪预期差——"潮玩是泡沫"的判断尚未被证伪，这正是本案例最大的不确定性。'
+  ground_truth_check: 我是否完成了从"不理解"到"理解"的可验证闭环（而非仅凭情绪转多）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"看懂之后再买"——通过看业绩、读访谈、跑门店完成认知迭代，再重仓介入。安全边际在此更多来自"理解"与创始人判断，而非净现金，故需承认其风险属性。
+    **持有期跟踪**：最大考验是 IP 热度波动与"追热点"的批评。段永平的应对是用实地调研代替道听途说，这与茅台"送检"一脉相承。 **卖出退出**：未退出，仍在连续加仓。IP 潮玩的持续性待验证，市场对其"买晚了/追热点"有争议——答案不会立刻揭晓。'
+  upside_convexity: '**当时市场预期**：潮玩被部分人视为"泡沫"，担忧 IP 热度退去后业绩坍塌；也有人视之为"情绪消费"新范式。分歧极大。 **核心预期差**：①业绩预期差——市场怀疑高增长可持续，段永平用业绩与门店调研验证；②久期预期差——市场看
+    IP 热度周期，段永平看平台化能力；③证伪预期差——"潮玩是泡沫"的判断尚未被证伪，这正是本案例最大的不确定性。'
+  position_sizing:
+    value: 未披露（近期加仓力度较大，仍未验证）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 08-段永平-泡泡玛特-2025.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 不足两年（仍在持有）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2025-05 | 退出: 未退出（连续加仓中，持续性待验证）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：未退出，仍在连续加仓。IP 潮玩的持续性待验证，市场对其"买晚了/追热点"有争议——答案不会立刻揭晓。
+  return_summary:
+    value: 未披露（近期交易，仍未验证）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 08-段永平-泡泡玛特-2025.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2025_popmart_chk_1
+  trigger_tags:
+  - 争议持仓
+  - 认知迭代
+  - 消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 我是否完成了从"不理解"到"理解"的可验证闭环（而非仅凭情绪转多）？
+  falsification_signal: 对照检验不满足：我是否完成了从"不理解"到"理解"的可验证闭环（而非仅凭情绪转多）？
+- id: duan_2025_popmart_chk_2
+  trigger_tags:
+  - 争议持仓
+  - 认知迭代
+  - 消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 公司的护城河是"单一 IP 热度"还是"平台化孵化能力"？
+  falsification_signal: 对照检验不满足：公司的护城河是"单一 IP 热度"还是"平台化孵化能力"？
+- id: duan_2025_popmart_chk_3
+  trigger_tags:
+  - 争议持仓
+  - 认知迭代
+  - 消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 近期持仓与业绩是否有公开一手披露佐证（仍未验证的数据需打折）？
+  falsification_signal: 对照检验不满足：近期持仓与业绩是否有公开一手披露佐证（仍未验证的数据需打折）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：潮玩 / IP 授权与零售】背景：潮玩行业在 2024-2025 年迎来爆发，盲盒与 IP 授权从小众爱好走向大众消费，LABUBU 等 IP 火爆出圈，【某主体】业绩高速增长并进入《财富》中国
+  500 强（该榜单为 2026 年数据，需核实）。消费降级下的"情绪价值消费"成为结构性亮点。 行业渗透率处于加速期，【某主体】作为龙头，凭借 IP 孵化、渠道与会员体系占据领先。但潮玩的核心风险在于… 市场当时共识：**当时市场预期**：潮玩被部分人视为"泡沫"，担忧
+  IP 热度退去后业绩坍塌；也有人视之为"情绪消费"新范式。分歧极大。 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 潮玩 / IP 授权与零售
+raw_tags_zh:
+- 争议持仓
+- 认知迭代
+- 消费成长
+mindset_summary: '**思维模型**：认知可以迭代——"不懂不投"不等于"永远不投"；关键是建立可验证的理解路径（业绩、访谈、门店），而非跟风追热点。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 潮玩零售/周期消费
+  master_anchor: IP 生态型消费公司
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 按单品热度给周期 PE
+  master_anchor: 平台化 IP 变现长期折现
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单一 IP 热度
+  master_anchor: 创始人能力 + 平台孵化机制
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/08-段永平-泡泡玛特-2025.md

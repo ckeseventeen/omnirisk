@@ -1,0 +1,119 @@
+case_id: ashare_2019_2021_catl_ev_scurve
+title: A股景气周期 × 宁德时代（2019–2021）：渗透率从 5% 冲向 20%+，高 PE 如何靠盈利加速走出主升浪
+investor: ashare_cycle_case
+asset:
+  name: 宁德时代（CATL，300750.SZ）
+  ticker: 300750.SZ
+  market: CN
+  instrument: common_equity
+meta:
+  era_stage: A 股产业 S 曲线主升浪（正面标杆）
+  outcome_class: big_winner
+  capital_constraint: 适用于 A 股公募/个人成长仓位配置（须配合等风险仓位上限与景气跟踪）
+  scope_note: 基于宁德时代 2019–2022 年度报告及中汽协公开新能源车渗透率数据整理
+state_at_entry:
+  entry_window: 2019 下半年 – 2020 上半年（中国新能源车补贴退坡阵痛尾声 → 渗透率奇点前夜）
+  macro_regime:
+    status: verified
+    summary: 2019 年中国新能源汽车补贴大幅退坡引发行业短期阵痛，全年渗透率仅约 4.7%；2020 年初疫情冲击更令汽车消费短暂冰冻。但欧洲碳排放政策加码、特斯拉上海工厂放量与全球电动化浪潮已不可逆转，2020 年下半年流动性充裕叠加全球电动车爆款涌现，产业正式从政策驱动切换到市场需求驱动。
+    rate_cycle: 2020 年全球低利率宽松周期，成长资产贴现率下行
+    liquidity_state: 2020–2021 A 股公募基金发行大年，景气赛道资金充沛
+    priced_in_frontrun: 2019–2020 年初市场担忧补贴退坡与静态 40–50 倍 PE 偏贵，低估了渗透率跨过 10% 后的指数级放量速度
+  industry_penetration:
+    stage: early_s_curve
+    note: 中国新能源车渗透率 2019 年约 4.7% → 2020 年约 5.4% → 2021 年跃升至约 13.4% → 2022 年达约 25.6%，正处 S 曲线最陡峭加速段
+  forced_sellers: 2019 补贴退坡与 2020Q1 疫情期间保守价值资金因“PE 过高+短期销量低迷”回避或减持
+  micro_facts:
+    rev_and_profit_2019:
+      value: 2019 年营收 457.88 亿元（+54.60%），归母净利 45.60 亿元（+34.64%）
+      tier: primary
+      source: 宁德时代 2019 年年度报告
+    rev_and_profit_2020:
+      value: 2020 年营收 503.19 亿元（+9.90%），归母净利 55.83 亿元（+22.43%）
+      tier: primary
+      source: 宁德时代 2020 年年度报告
+    rev_and_profit_2021:
+      value: 2021 年营收 1,303.56 亿元（+159.06%），归母净利 159.31 亿元（+185.34%）
+      tier: primary
+      source: 宁德时代 2021 年年度报告
+    rev_and_profit_2022:
+      value: 2022 年营收 3,285.94 亿元（+152.07%），归母净利 307.29 亿元（+92.89%）
+      tier: primary
+      source: 宁德时代 2022 年年度报告
+    china_ev_penetration:
+      value: 中国新能源车渗透率由 2019 年约 4.7% → 2020 年 5.4% → 2021 年 13.4% → 2022 年 25.6%
+      tier: primary
+      source: 中国汽车工业协会公开产销口径
+consensus_vs_variant:
+  market_priced_in: 若用巴菲特 10 倍 PE 深价值标尺，2019–2020 年宁德时代 40 倍以上 PE、重资产扩产、下游整车厂压价，看似完全没有安全边际。
+  non_consensus_thesis: 在产业渗透率跨越 5%→15% 奇点时，全球绝对技术与规模龙头会同时享受“行业销量翻倍 + 全球份额提升 + 规模效应降本”三重非线性增长，用未来 2 年的爆炸性盈利去消化当下静态 PE。
+  ground_truth_check: 每月追踪中汽协/乘联会新能源车渗透率、动力电池装机量全球市占率、以及单季度归母净利同比增速是否持续加速。
+payoff_structure:
+  downside_protection: A 股高估值成长股本身波动剧烈，下行保护来自【等风险轻仓纪律】+【紧盯渗透率与季报盈利加速】，一旦 2021 末估值透支至百倍 PE 且全行业扩产加速即分批降仓。
+  upside_convexity: 2019–2021 完整吃到 A 股最典型的“业绩 3 倍爆发 + 估值扩张”戴维斯双击主升浪。
+  position_sizing:
+    value: 按 OmniRisk 等风险原则控制单标的 5%–10% 起手，随渗透率与季报超预期动态管理
+    tier: secondary
+    source: 景气成长配置方法论
+outcome_and_failure:
+  holding_years:
+    value: 约 2–2.5 年主升段（2019 下半年 → 2021 年底）
+    tier: primary
+    note: 2021 年底市值见阶段性历史高峰后，2022–2023 虽业绩继续增长但估值大幅消化回撤
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 当渗透率突破 25%–30%、全产业链疯狂扩产引发未来产能过剩担忧、且静态估值透支至极高分位时，景气成长主升段结束，必须从“成长动量”切换为兑现/防御。
+  return_summary:
+    value: 2019–2021 归母净利由 45.6 亿增至 159.3 亿（2022 达 307.3 亿），股价走出数倍至近十倍级别主升浪；但 2022–2023 亦经历深度估值回归
+    tier: primary
+    source: 公司历年年报及 A 股公开复权行情
+  failure_taxonomy: []
+reusable_checks:
+- id: ashare_catl_scurve_chk_1
+  trigger_tags:
+  - growth_momentum
+  - s_curve_penetration
+  - earnings_acceleration
+  - high_pe_leader
+  - ashare_cycle_case
+  audit_question: 目标行业是否真正处在渗透率 5%→20% 的加速奇点，且公司是技术/份额无可争议的龙头（而非蹭概念的二三线）？
+  falsification_signal: 行业渗透率停滞不前，或龙头份额被竞争对手蚕食、毛利率持续恶化
+- id: ashare_catl_scurve_chk_2
+  trigger_tags:
+  - growth_momentum
+  - s_curve_penetration
+  - overcapacity_reversal
+  - ashare_cycle_case
+  audit_question: 你现在买的是“渗透率刚起爆、业绩加速”的前半段（2019–2021），还是“全行业疯狂扩产、估值百倍透支”的后半段（2021 年底）？
+  falsification_signal: 全行业在建工程与产能规划远超未来 2 年需求增速，且二级市场预期高度一致拥挤
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: ashare_2021_2023_longi_pv_overcapacity
+  rationale: A 股碳中和主线的正反照妖镜：买在 S 曲线起爆加速期是戴维斯双击，买在全行业资本开支过剩顶点是戴维斯双杀
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: oneil_1963_syntex_canslim
+  rationale: 同款景气成长主升模板：拒绝用 10 倍 PE 静态尺子一票否决，以渗透率奇点 + 季度利润大加速作为核心定价锚
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2008_byd
+  rationale: 同一条电动车 S 曲线的两种玩法：巴菲特 2008 用极小仓位期权式买早期低估值比亚迪，A 股 2019–2021 用景气成长法做渗透率主升段
+unverified_notes:
+- 股价倍数随起算时点与复权口径略有差异，正文以经审计年报营收/净利及中汽协渗透率一手数字为准
+blind_prompt_hint: 【所属行业：A 股新能源动力电池龙头】背景：行业补贴刚大幅退坡、短期销量平淡，某制造业龙头静态 PE 高达 40 倍以上，价值派普遍认为太贵。但全球主流车企新品周期开启，行业终端渗透率刚站上 5% 临界点，公司研发与装机份额绝对领先。站在 T0 盲态，你会因“PE 太贵”放弃，还是按景气成长规则跟踪月度渗透率与季度利润加速？
+industry: A股新能源 / 动力电池制造龙头
+game_modes:
+- growth_momentum
+raw_tags_zh:
+- A股景气主升
+- S曲线渗透率奇点
+- 盈利大加速消化高PE
+- 制造业龙头
+mindset_summary: A 股并非没有值得参与的成长股——宁德时代证明只要满足“渗透率刚跨奇点 + 龙头壁垒 + 季报盈利连续大加速”，高静态 PE 可以被爆发式业绩迅速消化。真正的陷阱是买在尾声或买无业绩的伪成长。
+pricing_anchor_table:
+- dimension: 估值标尺
+  market_anchor: 制造业 40–50 倍静态 PE 太贵，对比传统汽车零部件无安全边际
+  master_anchor: 渗透率 5%→20% 奇点期看未来 2 年业绩增速（净利 45 亿→159 亿→307 亿）与全球份额
+  headers: 维度 | 传统深价值视角 | 景气成长视角
+- dimension: 退出预警
+  market_anchor: 涨到最高点反而坚信“永远成长”
+  master_anchor: 盯紧全行业资本开支增速与渗透率斜率放缓，主升末段主动降仓
+  headers: 维度 | 传统深价值视角 | 景气成长视角
+source_doc_path: null

@@ -1,0 +1,108 @@
+case_id: oneil_1963_syntex_canslim
+title: 威廉·欧奈尔 × Syntex（1963）：破除“高 PE 恐高症”，业绩爆发 + 新产品突破的 CAN SLIM 封神之战
+investor: william_oneil
+asset:
+  name: Syntex Corp.（口服避孕药核心原料先驱）
+  ticker: SYN
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: CAN SLIM 超级成长龙头突破
+  outcome_class: big_winner
+  capital_constraint: 个人极小初始本金（约 $5,000）配合集中仓位与盈利金字塔加码
+  scope_note: 基于威廉·欧奈尔《笑傲股市》（How to Make Money in Stocks）及公开传记资料整理
+state_at_entry:
+  entry_window: 1962–1963 年（Syntex 新产品放量与季度 EPS 爆发期）
+  macro_regime:
+    status: verified
+    summary: 1962 年美股经历古巴导弹危机与“肯尼迪滑坡”深幅熊市后重回牛市轨道。在宏观回暖背景下，具备颠覆性新产品与爆炸性季度盈利增速的新兴成长股成为资金最集中的主升浪载体。
+    rate_cycle: 1960 年代初低通胀、温和利率环境
+    liquidity_state: 1962 年熊市出清后增量资金重返成长股
+    priced_in_frontrun: 主流华尔街机构嫌其静态 PE 过高、股价已创历史新高而不敢下手
+  industry_penetration:
+    stage: early_s_curve
+    note: 医药创新 / 第一代口服避孕药核心化合物处于爆发式渗透起点，形成极强新产品护城河与营收利润跃升
+  forced_sellers: 非危机错杀盘，而是传统“低 PE 价值教条”让大多数机构错失高估值创新高龙头
+  micro_facts:
+    capital_growth_campaign:
+      value: 1962–1963 连续交易（核心战役为 Syntex）将约 $5,000 初始资金滚至超 $200,000
+      tier: secondary
+      source: 威廉·欧奈尔公开传记与《笑傲股市》复盘（含多笔衔接与杠杆金字塔加码）
+    pe_paradox:
+      value: 建仓时静态 PE 显著高于大盘均值，但随后季度 EPS 呈现爆发式同比加速
+      tier: primary
+      source: 《笑傲股市》（How to Make Money in Stocks）CAN SLIM 核心实证
+    milestone:
+      value: 1963 年凭此役收益在 30 岁买下纽交所席位并创立 William O'Neil + Co.
+      tier: primary
+      source: 公开工商与传记史料
+consensus_vs_variant:
+  market_priced_in: 传统机构认为“股价已经翻倍且 PE 远超市场平均，太贵了，等回调便宜了再买”。
+  non_consensus_thesis: 欧奈尔统计历史数十年超级大牛股后发现：真正的十倍大牛股在起涨主升期几乎都是高 PE 且不断创历史新高的——高 PE 不是缺点，而是市场对爆炸性季度 EPS 加速（C/A）与颠覆性新产品（N）的正常定价。
+  ground_truth_check: 核查当季 EPS 与营收同比是否出现 25%–50%+ 的实质性加速、是否有不可替代的新产品放量、以及机构资金是否在放量突破关键形态。
+payoff_structure:
+  downside_protection: 绝不靠“低 PE 幻想安全垫”，而是靠【精准突破买点 + 买入价下方 7%–8% 无条件硬止损】把单笔最大亏损锁死在极小范围内。
+  upside_convexity: 看对后绝不因赚了 20% 就急着卖，而是顺着趋势与季报超预期做金字塔式小幅加仓，吃足几倍主升浪。
+  position_sizing:
+    value: 小本金高集中度 + 盈利后金字塔加码（配合严格 7%–8% 止损保护本金）
+    tier: secondary
+    source: 《笑傲股市》及公开传记
+outcome_and_failure:
+  holding_years:
+    value: 约 6–12 个月主升浪（1963 核心战役）
+    tier: secondary
+    note: 随趋势走完与见顶信号落袋，转为创业资本
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 在主升浪加速末段按趋势见顶与成交量异常信号兑现利润，实现阶层跨越并沉淀为 CAN SLIM 系统。
+  return_summary:
+    value: 1962–1963 战役将约 $5,000 滚至超 $200,000（约 40 倍量级，含连续衔接与金字塔加码）
+    tier: secondary
+    source: 公开传记与《笑傲股市》
+  failure_taxonomy: []
+reusable_checks:
+- id: oneil_1963_syntex_chk_1
+  trigger_tags:
+  - growth_momentum
+  - earnings_acceleration
+  - high_pe_leader
+  - s_curve_penetration
+  - william_oneil
+  audit_question: 你嫌这只成长股“静态 PE 太贵、股价在相对高位”，但它的近两季 EPS/净利润增速是不是正在 25%–50%+ 爆发式加速？
+  falsification_signal: 只有高 PE 和好故事，但近两季归母净利与营收同比减速甚至转负
+- id: oneil_1963_syntex_chk_2
+  trigger_tags:
+  - growth_momentum
+  - high_pe_leader
+  - stop_loss_discipline
+  - william_oneil
+  audit_question: 如果你要参与高 PE 景气成长龙头，你的买入位置是否贴近健康整理后的突破点，且止损线/证伪线已经白纸黑字写死？
+  falsification_signal: 在远离支撑位的抛物线暴涨中追高，且没有硬止损或仓位控制计划
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: buffett_1973_washington_post
+  rationale: 投资世界两套完全不同的赢家规则：巴菲特赚“低估值极度悲观的均值回归”，欧奈尔赚“高 PE 业绩爆发与新产品的景气主升浪”
+- type: CONTRASTS_WITH
+  target_case_id: oneil_growth_stop_loss_discipline
+  rationale: CAN SLIM 成长动量的正反一体：Syntex 展示“敢买高 PE 龙头吃足右尾”，止损铁律展示“看错立刻切掉 7%–8% 绝不把动量股扛成价值股”
+unverified_notes:
+- $5,000 滚至超 $200,000 系 1962–1963 连续战役（含 Syntex 核心重仓与杠杆金字塔加码）的传记公开口径，非单一无杠杆买持收益
+blind_prompt_hint: 【所属行业：创新医药 / 高成长龙头】背景：熊市刚结束，某医药公司推出划时代新产品，最新季度盈利同比暴增，股价已经创出历史新高且静态 PE 远高于大盘。几乎所有保守派都在说“涨太多了、PE 太贵”。站在 T0 盲态，你会直接用“高 PE”否决它，还是用“业绩加速 + 轻仓/精准买点 + 硬止损”去评估这笔景气成长交易？
+industry: 医药创新 / 超级成长股
+game_modes:
+- growth_momentum
+raw_tags_zh:
+- CAN_SLIM
+- 破除高PE恐高症
+- 季度EPS大加速
+- 新产品突破
+mindset_summary: 买成长股最致命的认知错位，就是拿“10 倍 PE 深价值尺子”去量一只渗透率刚起爆、业绩加速的成长龙头。高 PE 不致命，没有业绩加速和不设止损才致命。
+pricing_anchor_table:
+- dimension: 估值认知锚
+  market_anchor: PE 比大盘高一倍就是泡沫，等跌便宜了再买
+  master_anchor: 超级牛股往往高 PE 起涨，核心看季度 EPS 同比加速与新产品（C/A/N）
+  headers: 维度 | 传统低PE共识 | 欧奈尔 CAN SLIM 锚
+- dimension: 安全垫来源
+  market_anchor: 靠“低 PE 跌不动”幻想保底
+  master_anchor: 靠精准买点 + 买入价下方 7%–8% 机械止损保底
+  headers: 维度 | 传统低PE共识 | 欧奈尔 CAN SLIM 锚
+source_doc_path: null

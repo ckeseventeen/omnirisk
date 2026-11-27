@@ -1,0 +1,136 @@
+case_id: dalio_1987_black_monday
+title: 达利欧 × 黑色星期一（1987）：债务周期模型的高光验证
+investor: ray_dalio
+asset:
+  name: 美股（标普 500 指数期货）、美债等宏观资产组合
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 宏观对冲
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：建仓规模较小（桥水早期，具体未公开）
+  scope_note: 入库自 其他大师/06-达利欧-黑色星期一-1987.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1987-09（基于债务周期模型预警布局空头）
+  macro_regime:
+    status: partial
+    summary: 1980 年代中期，美国经历里根经济学带来的减税与放松管制，经济扩张、股市连年上涨。到 1987 年，市场估值升至历史高位，保证金债务（杠杆）创新高，程序化交易与投资组合保险盛行，市场结构脆弱。通胀回升与利率上行预期成为压垮泡沫的潜在催化剂。
+      年仅二十多岁的达利欧当时已创立桥水多年，但他并不满足于传统预测，而是试图构建一套"经济机器"的因果模型。通过对债务周期、通胀与央行政策的研究，他判断美国正走向类似 1929 年的泡沫破裂。这一判断在 1987 年得到戏剧性验证。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 宏观对冲 / 系统化配置 — - **市场地位与话语权**：美股是全球资本市场的核心，标普 500 与道指是风险偏好的风向标，杠杆资金与程序化交易放大波动。 - **商业模式与结构**：投资组合保险等机制在下跌时触发机械抛售，形成"下跌→抛售→再下跌"的反身性螺旋。
+      - **当时财务与估值**：估值高企、盈利增长难以匹配股价，泡沫特征明显。 - **核心矛盾 / 危机**：高杠杆 + 高估值 + 紧缩预期，一旦信心逆转便引发踩踏。
+  forced_sellers: 1980 年代中期，美国经历里根经济学带来的减税与放松管制，经济扩张、股市连年上涨。到 1987 年，市场估值升至历史高位，保证金债务（杠杆）创新高，程序化交易与投资组合保险盛行，市场结构脆弱。通胀回升与利率上行预期成为压垮泡沫的潜在催化剂。
+    年仅二十多岁的达利欧当时已创立桥水多年，但他并不满足于传统预测，而是试图构建一套"经济机器"的因果模型。通过对债务…
+  micro_facts:
+    entry_window_overview:
+      value: 1987-09（基于债务周期模型预警布局空头）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 06-达利欧-黑色星期一-1987.md
+      note: null
+    industry_and_position_t0:
+      value: 宏观对冲 / 系统化配置
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：美股是全球资本市场的核心，标普 500 与道指是风险偏好的风向标，杠杆资金与程序化交易放大波动。 - **商业模式与结构**：投资组合保险等机制在下跌时触发机械抛售，形成"下跌→抛售→再下跌"的反身性螺旋。
+        - **当时财务与估值**：估值高企、盈利增长难以匹配股价，泡沫特征明显。 - **核心矛盾 / 危机**：高杠杆 +…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流沉浸在牛市思维中，认为"逢低买入"永远有效，投资组合保险提供了下跌保护。这种一致乐观本身构成了脆弱性。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场低估杠杆与估值背离的脆弱性，高估盈利对高估值的支撑。 2. **久期预期差**：程序化交易与组合保险在下跌中放大波动，使崩盘速度远超线性预期。
+    3. **证伪/反转预期差**：达利欧提前识别"泡沫—紧缩—崩盘"的因果链，在无人在意时建立空头，最终被市场验证。
+  ground_truth_check: 杠杆可量化：保证金债务占市值比升至历史高位，且增速远超盈利增速。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"债务周期末端 + 高杠杆 + 紧缩预期 → 崩盘概率上升"。达利欧依据模型信号逐步建立美股空头，并采取分散化的宏观配置。安全边际来自估值极端化后的巨大下行空间。
+    **持有期跟踪**：10 月 13 日市场大跌使空头初现浮盈；10 月 16 日周五回调后，达利欧面临是否止盈的考验——据记载他曾一度平掉部分空头，险些错过最大跌幅，但最终仍把握住了 19 日的崩盘。 **卖出退出**：10
+    月 19 日"黑色星期一"，道指暴跌约 22.6%，创单日历史最大跌幅。达利欧的组合…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流沉浸在牛市思维中，认为"逢低买入"永远有效，投资组合保险提供了下跌保护。这种一致乐观本身构成了脆弱性。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：市场低估杠杆与估值背离的脆弱性，高估盈利对高估值的支撑。 2. **久期预期差**：程序化交易与组合保险在下跌中放大波动，使崩盘速度远超线性预期。 3.
+    **证伪/反…'
+  position_sizing:
+    value: 建仓规模较小（桥水早期，具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-达利欧-黑色星期一-1987.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 1~2 个月
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1987-09（基于债务周期模型预警布局空头） | 退出: 1987-10-19 后（崩盘兑现后止盈）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：10 月 19 日"黑色星期一"，道指暴跌约 22.6%，创单日历史最大跌幅。达利欧的组合全年获得约 +22% 的正收益，与市场形成鲜明反差，桥水一战成名。这次成功也奠定了达利欧"系统化、模型驱动"投资方法的基础。
+  return_summary:
+    value: 1987 年约 +22%（在标普 500 单日暴跌约 20% 的背景下）；桥水声名鹊起
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-达利欧-黑色星期一-1987.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: dalio_1987_black_monday_chk_1
+  trigger_tags:
+  - 宏观对冲
+  - 危机 alpha
+  - crisis_mispricing
+  - 系统化决策
+  - ray_dalio
+  audit_question: 杠杆可量化：保证金债务占市值比升至历史高位，且增速远超盈利增速。
+  falsification_signal: 对照检验不满足：杠杆可量化：保证金债务占市值比升至历史高位，且增速远超盈利增速。
+- id: dalio_1987_black_monday_chk_2
+  trigger_tags:
+  - 宏观对冲
+  - 危机 alpha
+  - crisis_mispricing
+  - 系统化决策
+  - ray_dalio
+  audit_question: 估值可量化：市场 PE 处于历史高分位，与盈利增长严重背离。
+  falsification_signal: 对照检验不满足：估值可量化：市场 PE 处于历史高分位，与盈利增长严重背离。
+- id: dalio_1987_black_monday_chk_3
+  trigger_tags:
+  - 宏观对冲
+  - 危机 alpha
+  - crisis_mispricing
+  - 系统化决策
+  - ray_dalio
+  audit_question: 政策转向信号：央行由宽松转紧缩、通胀回升，是债务周期见顶的关键触发器。
+  falsification_signal: 对照检验不满足：政策转向信号：央行由宽松转紧缩、通胀回升，是债务周期见顶的关键触发器。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：宏观对冲 / 系统化配置】背景：1980 年代中期，美国经历里根经济学带来的减税与放松管制，经济扩张、股市连年上涨。到 1987 年，市场估值升至历史高位，保证金债务（杠杆）创新高，程序化交易与投资组合保险盛行，市场结构脆弱。通胀回升与利率上行预期成为压垮泡沫的潜在催化剂。
+  年仅二十多岁的【某主体】当时已创立桥水多年，但他并不满足于传统预测，而是试图构建一套"经济机器"的因果模型。通过对债务… 市场当时共识：**当时市场预期（Consensus）**：主流沉浸在牛市思维中，认为"逢低买入"永远有效，投资组合保险提供了下跌保护。这种一致乐观本身构成了脆弱性。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 宏观对冲 / 系统化配置
+raw_tags_zh:
+- 宏观对冲
+- 危机 alpha
+- 系统化决策
+mindset_summary: '**思维模型**：达利欧的核心贡献是把投资从"观点"升级为"可验证的因果模型"。债务周期模型让他能在情绪最狂热时逆向布局。同时，这次经历也埋下了他日后追求"系统化、分散化"的种子——因为他也险些因提前平仓而错失行情。
+  **可复用'
+pricing_anchor_table:
+- dimension: 美股属性
+  market_anchor: 持续上涨的财富效应资产
+  master_anchor: 债务周期末端的泡沫化风险资产
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+- dimension: 估值方法
+  market_anchor: 趋势外推 /  momentum
+  master_anchor: 债务周期 + 杠杆 + 央行政策响应
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+- dimension: 下跌看法
+  market_anchor: 回调即买入机会
+  master_anchor: 结构性崩盘的前兆
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/06-达利欧-黑色星期一-1987.md

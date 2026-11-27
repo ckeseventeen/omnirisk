@@ -1,0 +1,130 @@
+case_id: lynch_la_quinta
+title: 彼得·林奇 × La Quinta（1980s）：汽车旅馆连锁——被当成地产的"住宿复制机"
+investor: peter_lynch
+asset:
+  name: La Quinta（拉昆塔汽车旅馆，当时独立上市）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦连锁消费配置
+  scope_note: 入库自 林奇/12-林奇-LaQuinta.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1980–1983（估算）
+  macro_regime:
+    status: partial
+    summary: 1980年代美国郊区化与州际公路网络的成熟，让中端汽车旅馆迎来黄金期：商务出行、家庭自驾、 relocate人群对"干净、便宜、好停车"的住宿需求激增。住宿连锁的行业渗透率处于加速期（10%–30%），标准化酒店模型使异地复制成为可能。竞争格局上，高端酒店与廉价汽车旅店两极分化，中端连锁仍有大量空白市场。高利率环境下，市场把这类公司当作"重资产地产"低估其品牌与复制价值，反而给善于翻石头的林奇留下了定价洼地。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 可选消费 / 住宿连锁（中端汽车旅馆） — La Quinta的护城河在于**标准化中端住宿模型+选址能力**：统一的预订、服务与品质标准，让旅客形成稳定预期；门店多选在公路与商业区交汇处，占据商务与自驾客源。市场常把它当作周期性地产，但林奇看到的核心变量是**入住率×可开店数**——每新增一家成熟门店都在增厚利润。财务上营收与利润增速约18%–20%、净利率约8%–9%、ROE约13%–15%（均为估算），现金流健康、支撑再建店。门店从南部数十家向全国上百家铺开（估算）。核心…
+  forced_sellers: 1980年代美国郊区化与州际公路网络的成熟，让中端汽车旅馆迎来黄金期：商务出行、家庭自驾、 relocate人群对"干净、便宜、好停车"的住宿需求激增。住宿连锁的行业渗透率处于加速期（10%–30%），标准化酒店模型使异地复制成为可能。竞争格局上，高端酒店与廉价汽车旅店两极分化，中端连锁仍有大量空白市场。高利率环境下，市场把这类公司当作"重资产地产"低估其…
+  micro_facts:
+    entry_window_overview:
+      value: 约1980–1983（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 12-林奇-LaQuinta.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 住宿连锁（中端汽车旅馆）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: La Quinta的护城河在于**标准化中端住宿模型+选址能力**：统一的预订、服务与品质标准，让旅客形成稳定预期；门店多选在公路与商业区交汇处，占据商务与自驾客源。市场常把它当作周期性地产，但林奇看到的核心变量是**入住率×可开店数**——每新增一家成熟门店都在增厚利润。财务上营收与利润增速约18%–20%、净利率约8%–9%、ROE约13%–15%（均…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流把汽车旅馆视作重资产、强周期的地产生意，给低估值；对住宿连锁的品牌复制价值认识不足。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了标准化模型带来的异地复制确定性与入住率稳定性。 - **久期预期差**：市场按周期股定价，林奇按郊区化与商务出行长周期定价。
+    - **证伪/反转预期差**：住宿被误判为地产，实则品牌与标准构成轻资产溢价。
+  ground_truth_check: 单店模型是否标准化、可异地复制（入住率/翻台率可验证）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——一家在公路旁反复见到、入住率稳定的连锁旅馆，本质是"住宿复制机"而非地产。安全边际来自稳定现金流与可见的复制空间。林奇在约13–15倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店异地扩张与入住率（估算约18%–20%增长）。1987年股灾中的回调被视为噪声而非基本面恶化，"翻石头"得到的实地认知让他在波动中拿得住。 **卖出退出**：约1988年前后，当估值反映成长、逻辑被市场认可后逐步兑现（估算）。卖后住宿连锁价值被广泛认同，属"逻辑兑现型"退出。'
+  upside_convexity: '**当时市场预期（Consensus）**：主流把汽车旅馆视作重资产、强周期的地产生意，给低估值；对住宿连锁的品牌复制价值认识不足。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了标准化模型带来的异地复制确定性与入住率稳定性。 - **久期预期差**：市场按周期股定价，林奇按郊区化与商务出行长周期定价。
+    - **证伪/反…'
+  position_sizing:
+    value: 未详，属麦哲伦连锁消费配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-林奇-LaQuinta.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–7年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1980–1983（估算） | 退出: 约1980s末（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1988年前后，当估值反映成长、逻辑被市场认可后逐步兑现（估算）。卖后住宿连锁价值被广泛认同，属"逻辑兑现型"退出。
+  return_summary:
+    value: 区间内股价约数倍（估算），倍数因口径差异不作精确断言
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-林奇-LaQuinta.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_la_quinta_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 郊区化受益
+  - 隐蔽复制价值
+  - peter_lynch
+  audit_question: 单店模型是否标准化、可异地复制（入住率/翻台率可验证）？
+  falsification_signal: 对照检验不满足：单店模型是否标准化、可异地复制（入住率/翻台率可验证）？
+- id: lynch_la_quinta_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 郊区化受益
+  - 隐蔽复制价值
+  - peter_lynch
+  audit_question: 是否被市场贴错标签、按错误的估值体系定价？
+  falsification_signal: 对照检验不满足：是否被市场贴错标签、按错误的估值体系定价？
+- id: lynch_la_quinta_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 郊区化受益
+  - 隐蔽复制价值
+  - peter_lynch
+  audit_question: 是否有郊区化/出行增长等长期需求趋势作顺风？
+  falsification_signal: 对照检验不满足：是否有郊区化/出行增长等长期需求趋势作顺风？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：可选消费 / 住宿连锁（中端汽车旅馆）】背景：1980年代美国郊区化与州际公路网络的成熟，让中端汽车旅馆迎来黄金期：商务出行、家庭自驾、 relocate人群对"干净、便宜、好停车"的住宿需求激增。住宿连锁的行业渗透率处于加速期（10%–30%），标准化酒店模型使异地复制成为可能。竞争格局上，高端酒店与廉价汽车旅店两极分化，中端连锁仍有大量空白市场。高利率环境下，市场把这类公司当作"重资产地产"低估其…
+  市场当时共识：**当时市场预期（Consensus）**：主流把汽车旅馆视作重资产、强周期的地产生意，给低估值；对住宿连锁的品牌复制价值认识不足。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 住宿连锁（中端汽车旅馆）
+raw_tags_zh:
+- 连锁经营成长
+- 郊区化受益
+- 隐蔽复制价值
+mindset_summary: '**思维模型提炼**：当市场把一家连锁公司"贴错标签"（如把住宿连锁当地产、把消费品当制造），就产生了定价锚错配的机会。林奇的功课是透过标签看到"标准化模型×复制空间"的本质。入住率、同店增长这些运营数据，比宏观
+  Predicted 更可靠。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 地产/强周期
+  master_anchor: 住宿连锁成长股
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看资产与周期
+  master_anchor: 入住率×复制空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 客房地产价值
+  master_anchor: 标准化模型×可开店数
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/12-林奇-LaQuinta.md

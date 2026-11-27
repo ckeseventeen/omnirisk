@@ -1,0 +1,152 @@
+case_id: munger_1997_costco
+title: 芒格 × 好市多：一生不卖一股的"完美生意"，巴菲特"拍桌子要求买入"的另一次
+investor: charlie_munger
+asset:
+  name: 好市多 Costco Wholesale（COST.O）
+  ticker: COST.O
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 护城河成长
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：个人 + 基金会合计持有超 18.7 万股，价值超 1.1 亿美元（2023 口径）
+  scope_note: 入库自 芒格/06-芒格-好市多.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1993 年（合并前，另口径 1997 入董事会当年买入约 8.39 万股、均价约 31.88 美元）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：1997 年美国零售处于折扣仓储业态扩张期，1993 年 Price Club 与 Costco 合并后形成行业龙头。同期沃尔玛是营收龙一（1997 营收约 1,180 亿美元
+      vs Costco 约 219 亿）。 **渗透率与空间**：仓储会员制零售在 1990 年代处于**加速成长期**——以会员费筛选高消费力客户、以极致性价比提升忠诚度，会员续费率常年稳定在 90% 以上。芒格看到的是"用精选商品和信任赚钱"的新零售范式。
+      **竞争格局与情绪**：零售行业被普遍视为"残酷、低利润、难有护城河"；2010 年代亚马逊崛起，"实体零售必死"成为华尔街共识——但 Costco 凭借会员信任与极致性价比，在大屏电视、高品质牛肉等品类上的议价能力甚至强于亚马逊。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 必需消费 / 仓储会员制零售（会员费 + 低毛利高周转） — **行业地位与话语权**：Costco 是仓储会员制龙头，会员续费率常年 >90%，行政会员（Executive）占比约 45%、销售渗透率约
+      73%——形成高粘性、高复购的稳定现金流。 **商业模式与护城河（"完美生意"）**： 1. **会员飞轮**：成本降→立刻降价→极致性价比→会员忠诚→销量增大→对供应商议价更强→成本再降——竞争对手想抄低价得先有规模，但没低价攒不起规模，形成近乎无解的死循环。
+      2. **类浮存金财务模式**…
+  forced_sellers: '**宏观环境**：1997 年美国零售处于折扣仓储业态扩张期，1993 年 Price Club 与 Costco 合并后形成行业龙头。同期沃尔玛是营收龙一（1997 营收约 1,180
+    亿美元 vs Costco 约 219 亿）。 **渗透率与空间**：仓储会员制零售在 1990 年代处于**加速成长期**——以会员费筛选高消费力客户、以极致性价比提升…'
+  micro_facts:
+    entry_window_overview:
+      value: 1993 年（合并前，另口径 1997 入董事会当年买入约 8.39 万股、均价约 31.88 美元）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 06-芒格-好市多.md
+      note: null
+    industry_and_position_t0:
+      value: 必需消费 / 仓储会员制零售（会员费 + 低毛利高周转）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位与话语权**：Costco 是仓储会员制龙头，会员续费率常年 >90%，行政会员（Executive）占比约 45%、销售渗透率约 73%——形成高粘性、高复购的稳定现金流。 **商业模式与护城河（"完美生意"）**：
+        1. **会员飞轮**：成本降→立刻降价→极致性价比→会员忠诚→销量增大→对供应商议价更强→成本再降——竞争对手想抄低价得先有…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流把 Costco 归为"低毛利零售商"，给 retail 的低估值；亚马逊崛起后，"实体零售必死"成为共识；2020 年巴菲特因近 40
+    倍 PE 清仓。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：主流把 Costco 归为"低毛利零售商"，给 retail 的低估值；亚马逊崛起后，"实体零售必死"成为共识；2020 年巴菲特因近
+    40 倍 PE 清仓。 **定价逻辑对比**： **三大核心预期差**： 1. **业绩预期差**：市场看"低毛利零售"，芒格看"会员费 + 高周转 + 类浮存金"的高质量现金流与飞轮效应。 2. **久期预期差**：市场按"电商是否颠覆实体"的短期视角，芒格按"会员信任几十年复利"的永久视角。
+    3. **证伪/反转预期差**：2020 年巴菲特清仓后 Costco 继续暴涨（错过 200%+ 涨幅），证伪"估值贵…'
+  ground_truth_check: 是否有自我强化的飞轮：成本优势是否能通过"降价→忠诚→规模→更强议价"形成竞争对手抄不动的循环？（本例会员制飞轮）
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：Costco 是一个"把规模效应全部返还消费者、用会员信任赚钱"的完美生意，值得以董事身份长期持有、永不卖出。
+    - **安全边际测算**：对"皇冠上的明珠"级企业，安全边际不来自低 PE，而来自护城河的深度与飞轮的自我强化——这是芒格"品质溢价"框架的核心。 - **建仓节奏与仓位逻辑**：1993 年合并前即投资，1997
+    年入董当年买入约 8.39 万股；此后 26 年一股未卖，个人+基金会持有超 18.7 万股、…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流把 Costco 归为"低毛利零售商"，给 retail 的低估值；亚马逊崛起后，"实体零售必死"成为共识；2020 年巴菲特因近 40
+    倍 PE 清仓。 **定价逻辑对比**： **三大核心预期差**： 1. **业绩预期差**：市场看"低毛利零售"，芒格看"会员费 + 高周转 + 类浮存金"的高质量现金流与飞轮效应。 2. **久期预期差**：市场按"电商是否颠覆实体"的短期视角，芒…'
+  position_sizing:
+    value: 个人 + 基金会合计持有超 18.7 万股，价值超 1.1 亿美元（2023 口径）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-芒格-好市多.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 26–30 年（1993/1997 → 2023）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1993 年（合并前，另口径 1997 入董事会当年买入约 8.39 万股、均价约 31.88 美元） | 退出: 至今未卖出一股（芒格去世前仍持有）'
+  exit_type: permanent_hold
+  exit_reason: '"再次证明：对极少数完美生意，品质比估值更重要。'
+  return_summary:
+    value: 1997 年约 31.88 美元买入，至 2023 年约 592 美元，30 年复合收益超 15%；从未卖出
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 06-芒格-好市多.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: munger_1997_costco_chk_1
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 会员制飞轮
+  - '"完美生意"'
+  - 永久持有
+  - charlie_munger
+  audit_question: 是否有自我强化的飞轮：成本优势是否能通过"降价→忠诚→规模→更强议价"形成竞争对手抄不动的循环？（本例会员制飞轮）
+  falsification_signal: 对照检验不满足：是否有自我强化的飞轮：成本优势是否能通过"降价→忠诚→规模→更强议价"形成竞争对手抄不动的循环？（本例会员制飞轮）
+- id: munger_1997_costco_chk_2
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 会员制飞轮
+  - '"完美生意"'
+  - 永久持有
+  - charlie_munger
+  audit_question: 是否有文化/信任护城河：企业是否有"把利益返还顾客"的信仰，并体现在具体细节上？（本例 1.5 美元热狗数十年不涨价）
+  falsification_signal: 对照检验不满足：是否有文化/信任护城河：企业是否有"把利益返还顾客"的信仰，并体现在具体细节上？（本例 1.5 美元热狗数十年不涨价）
+- id: munger_1997_costco_chk_3
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 会员制飞轮
+  - '"完美生意"'
+  - 永久持有
+  - charlie_munger
+  audit_question: 能否对"完美生意"放弃机械估值纪律：当市场因"PE 太贵"而卖出时，能否识别这是"皇冠上的明珠"并坚持持有？（本例芒格 vs 巴菲特 2020 清仓）
+  falsification_signal: 对照检验不满足：能否对"完美生意"放弃机械估值纪律：当市场因"PE 太贵"而卖出时，能否识别这是"皇冠上的明珠"并坚持持有？（本例芒格 vs 巴菲特 2020 清仓）
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：1997 年约 31.88 美元买入，至 2023 年约 592 美元，30 年复合收益超 15%；从未卖出
+blind_prompt_hint: 【所属行业：必需消费 / 仓储会员制零售（会员费 + 低毛利高周转）】背景：**宏观环境**：1997 年美国零售处于折扣仓储业态扩张期，1993 年 Price Club 与 【某主体】
+  合并后形成行业龙头。同期沃尔玛是营收龙一（1997 营收约 1,180 亿美元 vs 【某主体】 约 219 亿）。 **渗透率与空间**：仓储会员制零售在 1990 年代处于**加速成长期**——以会员费筛选高消费力客户、以极致性价比提升…
+  市场当时共识：**当时市场预期（Consensus）**：主流把 【某主体】 归为"低毛利零售商"，给 retail 的低估值；亚马逊崛起后，"实体零售必死"成为共识；2020 年【某主体】因近 40 倍 PE 清仓。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 必需消费 / 仓储会员制零售（会员费 + 低毛利高周转）
+raw_tags_zh:
+- 护城河成长
+- 会员制飞轮
+- '"完美生意"'
+- 永久持有
+mindset_summary: '**思维模型提炼**：本案例的核心是**"品质溢价"对传统估值框架的胜利**。关键洞察：Costco 的护城河是会员信任、飞轮效应与"返还顾客"的文化，这些是 PE 无法衡量的；对"皇冠上的明珠"级企业，用"估值贵"机械卖出会让你过早下车。芒格用
+  26 年不卖一股证明：真正的长期投资，要给好公司的"质量溢价"留足空间。它与喜诗一脉相承——都是"以合理价买伟大公司"并在数十年复利中兑现。 ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 传统零售商（PE 框架）
+  master_anchor: 会员信任平台 / 完美生意
+  headers: 维度 | 市场/巴菲特的定价锚 | 芒格重构的定价锚
+- dimension: 估值方法
+  market_anchor: PE、当期利润
+  master_anchor: 品质溢价 + 飞轮长期复利
+  headers: 维度 | 市场/巴菲特的定价锚 | 芒格重构的定价锚
+- dimension: 关键变量
+  market_anchor: 估值是否太贵、电商冲击
+  master_anchor: 会员忠诚度、文化护城河
+  headers: 维度 | 市场/巴菲特的定价锚 | 芒格重构的定价锚
+- dimension: 结论
+  market_anchor: 40 倍 PE 太贵，清仓
+  master_anchor: 品质无可替代，永不卖出
+  headers: 维度 | 市场/巴菲特的定价锚 | 芒格重构的定价锚
+source_doc_path: 大师交易复盘/芒格/06-芒格-好市多.md

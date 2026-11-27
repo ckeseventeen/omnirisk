@@ -1,0 +1,146 @@
+case_id: lynch_1970s_hanes_leggs
+title: 彼得·林奇 × Hanes / L'eggs（1970s）：从妻子的蛋形包装丝袜里，挖出被华尔街忽略的六倍股
+investor: peter_lynch
+asset:
+  name: Hanes Corporation（L'eggs 丝袜品牌，后被 Sara Lee 收购）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁消费成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：早期基金规模较小，未见披露；估算为低个位数百分比
+  scope_note: 入库自 林奇/01-林奇-Hanes-Leggs-1970s.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约 1970 年代中后期（1976–1978，估算）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：1970 年代美国深陷滞胀，两次石油危机推高通胀，消费者推迟大额支出。但丝袜属于低价高频的“口香糖式”消费品，单次支出小、复购周期短，具备天然抗周期属性。1970 年代末消费信心回升，超市渠道客流稳定，为渠道型消费品提供了理想土壤。
+      **行业渗透率与空间**：建仓时 L''eggs 在超市的铺货率估算约 30%–50%，处于 S 型曲线的加速爆发期（10%–30% 向 30%–60% 跨越）；到持仓中后期已覆盖全美约 90% 超市。核心驱动力是**渠道创新**：传统丝袜在百货店销售，女性平均六周才光顾一两次；L''eggs
+      把蛋形包装摆到超市收银台旁，而女性每周平均逛超市两次，购买机会约为旧渠道的 12 倍。这就是渗透率爆发的真正引擎——不是产品本身多新奇，而是把商品放到了消费者本来就在的地方。…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 纺织服装 / 丝袜与日用消费品（超市渠道连锁经营） — **行业地位与话语权**：L'eggs 在超市渠道的丝袜销量稳居第一；Hanes 原本在百货与专卖店销售传统品牌，L'eggs 为其开辟了第二增长曲线。对超市而言，该品类周转快、占用货架小，话语权逐步向品牌方倾斜。
+      **商业模式与护城河**：核心赚钱逻辑是“高频复购 + 渠道排他 + 规模成本”，护城河属于渠道网络与品牌认知型，而非技术型。一旦占据收银台旁的陈列位，后来者很难复制；蛋形包装兼具辨识度与防压保护，进一步强化 impuls…
+  forced_sellers: '**宏观环境**：1970 年代美国深陷滞胀，两次石油危机推高通胀，消费者推迟大额支出。但丝袜属于低价高频的“口香糖式”消费品，单次支出小、复购周期短，具备天然抗周期属性。1970 年代末消费信心回升，超市渠道客流稳定，为渠道型消费品提供了理想土壤。
+    **行业渗透率与空间**：建仓时 L''eggs 在超市的铺货率估算约 30%–50%，处于 S 型曲线的加…'
+  micro_facts:
+    entry_window_overview:
+      value: 约 1970 年代中后期（1976–1978，估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 01-林奇-Hanes-Leggs-1970s.md
+      note: null
+    industry_and_position_t0:
+      value: 纺织服装 / 丝袜与日用消费品（超市渠道连锁经营）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位与话语权**：L''eggs 在超市渠道的丝袜销量稳居第一；Hanes 原本在百货与专卖店销售传统品牌，L''eggs 为其开辟了第二增长曲线。对超市而言，该品类周转快、占用货架小，话语权逐步向品牌方倾斜。
+        **商业模式与护城河**：核心赚钱逻辑是“高频复购 + 渠道排他 + 规模成本”，护城河属于渠道网络与品牌认知型，而非技术型。一旦占据收银台旁…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流观点认为丝袜是同质化商品，Hanes 是成熟纺织制造商，个位数增长、周期性库存风险，未来 1–3 年缺乏想象空间。流传最广的偏见是“超市卖丝袜只是噱头，怎么可能卖出量”。
+    **定价逻辑对比**：'
+  non_consensus_thesis: '**： - **业绩预期差**：市场按纺织股给个位数增长，实际超市渠道让购买机会提升约 12 倍，盈利增速达到约 50%（估算）。 - **久期预期差**：市场认为是短期流行，林奇看到渠道一旦占据收银台就具备长期粘性；L''eggs
+    此后二十年销量持续稳步增长，验证了这一判断。 - **证伪 / 反转预期差**：竞品推出仿品时市场担心产品力被颠覆，林奇买回 48 双不同尺寸、形状、颜色的连裤袜请同事试穿对比，反馈一致“仿的不行”，反而坚定持有。'
+  ground_truth_check: 复购频率可量化：目标产品是否出现在消费者每周必到的场景？购买机会较旧渠道提升是否超过 3 倍？
+payoff_structure:
+  downside_protection: '**买入执行（如何扣动扳机）**：一句话核心逻辑——妻子反复购买、身边人都在复购，而机构完全没覆盖，渠道渗透率正在爆发。安全边际在于：即使新业务失败，传统 Hanes 品牌业务与净资产仍提供底部支撑，且
+    PEG 远小于 1。建仓节奏上，林奇并没有听妻子一句话就买，而是先巡店数十家、研究财报、安排竞品质量对比测试，确认后才下手——**生活给的是线索，不是答案**。 **持有期跟踪（如何拿得住）**：最大心理考验是竞品仿品出现。林奇没有靠信仰硬扛，而是用
+    48 双袜子的盲测把“产品力”这个模糊判断变成可验证事实。逻辑…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流观点认为丝袜是同质化商品，Hanes 是成熟纺织制造商，个位数增长、周期性库存风险，未来 1–3 年缺乏想象空间。流传最广的偏见是“超市卖丝袜只是噱头，怎么可能卖出量”。
+    **定价逻辑对比**： **核心预期差**： - **业绩预期差**：市场按纺织股给个位数增长，实际超市渠道让购买机会提升约 12 倍，盈利增速达到约 50%（估算）。 - **久期预期差**：市场认为是短期流行，林奇…'
+  position_sizing:
+    value: 早期基金规模较小，未见披露；估算为低个位数百分比
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 01-林奇-Hanes-Leggs-1970s.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 3 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约 1970 年代中后期（1976–1978，估算） | 退出: 约 1979–1980（被 Sara Lee 收购而被动退出，估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出（如何落袋为安）**：退出触发不是估值透支或基本面恶化，而是 Sara Lee 的战略收购，按约 6 倍收益被动退出。卖后复盘：并入 Sara Lee 后 L'eggs 销量继续增长二十年，林奇自评若未被收购或达
+    30–50 倍，属于“卖飞了”，但这是并购事件而非判断失误。
+  return_summary:
+    value: 股价约 6 倍（另有 10 倍口径，差异在持有区间与是否计入收购前完整涨幅），年化估算约 80%
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 01-林奇-Hanes-Leggs-1970s.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_1970s_hanes_leggs_chk_1
+  trigger_tags:
+  - 连锁消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - 渠道渗透率爆发
+  - 草根调研（scuttlebutt）选股
+  - peter_lynch
+  audit_question: 复购频率可量化：目标产品是否出现在消费者每周必到的场景？购买机会较旧渠道提升是否超过 3 倍？
+  falsification_signal: 对照检验不满足：复购频率可量化：目标产品是否出现在消费者每周必到的场景？购买机会较旧渠道提升是否超过 3 倍？
+- id: lynch_1970s_hanes_leggs_chk_2
+  trigger_tags:
+  - 连锁消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - 渠道渗透率爆发
+  - 草根调研（scuttlebutt）选股
+  - peter_lynch
+  audit_question: 渠道渗透率可验证：随机巡店 10–20 家记录铺货率，若从低于 30% 快速升至高于 60%，即为加速期信号。
+  falsification_signal: 对照检验不满足：渠道渗透率可验证：随机巡店 10–20 家记录铺货率，若从低于 30% 快速升至高于 60%，即为加速期信号。
+- id: lynch_1970s_hanes_leggs_chk_3
+  trigger_tags:
+  - 连锁消费成长
+  - consumer_brand
+  - high_growth_expansion
+  - 渠道渗透率爆发
+  - 草根调研（scuttlebutt）选股
+  - peter_lynch
+  audit_question: 机构覆盖度可查：券商研报与持仓机构数是否近乎空白，同时营收增速高于 30% 且 PEG 低于 0.5？
+  falsification_signal: 对照检验不满足：机构覆盖度可查：券商研报与持仓机构数是否近乎空白，同时营收增速高于 30% 且 PEG 低于 0.5？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：股价约 6 倍（另有 10 倍口径，差异在持有区间与是否计入收购前完整涨幅），年化估算约 80%
+blind_prompt_hint: 【所属行业：纺织服装 / 丝袜与日用消费品（超市渠道连锁经营）】背景：**宏观环境**：1970 年代美国深陷滞胀，两次石油危机推高通胀，消费者推迟大额支出。但丝袜属于低价高频的“口香糖式”消费品，单次支出小、复购周期短，具备天然抗周期属性。1970
+  年代末消费信心回升，超市渠道客流稳定，为渠道型消费品提供了理想土壤。 **行业渗透率与空间**：建仓时 【某主体】 在超市的铺货率估算约 30%–50%，处于 S 型曲线的加… 市场当时共识：**当时市场预期（Consensus）**：主流观点认为丝袜是同质化商品，【某主体】
+  是成熟纺织制造商，个位数增长、周期性库存风险，未来 1–3 年缺乏想象空间。流传最广的偏见是“超市卖丝袜只是噱头，怎么可能卖出量”。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 纺织服装 / 丝袜与日用消费品（超市渠道连锁经营）
+raw_tags_zh:
+- 连锁消费成长
+- 渠道渗透率爆发
+- 草根调研（scuttlebutt）选股
+mindset_summary: '**思维模型提炼**：“投资你所了解的东西”常被误读为“看见什么买什么”。林奇真正的含义是——生活观察是线索的起点，草根调研才是结论的来源。普通投资者的主场优势，在于能比华尔街更早看到货架上的变化，但必须把观察变成可验证的数据。
+  **可复用'
+pricing_anchor_table:
+- dimension: 商业本质
+  market_anchor: 纺织制造商、库存生意
+  master_anchor: 高频复购的连锁消费品 + 渠道网络
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值方法
+  market_anchor: 低 PE（8–10 倍）+ 净资产
+  master_anchor: PEG（增速远高于 PE）+ 渠道扩张的盈利可见度
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关注变量
+  market_anchor: 百货渠道同店、棉花成本
+  master_anchor: 超市覆盖率、单店陈列位、复购率
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 定价结果
+  market_anchor: 严重低估
+  master_anchor: 约 6 倍重估
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/01-林奇-Hanes-Leggs-1970s.md

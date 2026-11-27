@@ -1,0 +1,105 @@
+case_id: druckenmiller_2020_fed_liquidity_pivot
+title: 德鲁肯米勒 × 2020 流动性大转向：当季财报最烂时，决定市场的是央行流动性而非静态盈利
+investor: stanley_druckenmiller
+asset:
+  name: 美股成长与科技资产（Fed Liquidity Pivot 2020）
+  ticker: QQQ
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 宏观流动性大拐点 / 趋势波段
+  outcome_class: winner
+  capital_constraint: 家族办公室灵活多资产配置，可快速切换权益、债券与现金仓位
+  scope_note: 基于 2020 年 5 月纽约经济俱乐部公开演讲及后续复盘访谈整理
+state_at_entry:
+  entry_window: 2020 年 3 月底 – 2020 年中（美联储宣布无限量 QE 与财政天量刺激后）
+  macro_regime:
+    status: verified
+    summary: 2020 年 3 月新冠封锁导致全球经济骤停、美股熔断暴跌、企业二季度盈利预测断崖下调。但美联储与美国财政部迅速实施史上最激进的流动性大转向——降息至零、资产负债表数月内激增数万亿美元并直接托底信贷市场。
+    rate_cycle: 瞬间降至零利率 + 无限量 QE
+    liquidity_state: 极度枯竭（2020-03 上旬）→ 史上最大规模天量放水（2020-03 底起）
+    priced_in_frontrun: 2020 年 3–4 月市场仍被当季失业率与封锁恐慌吓呆，低估了流动性洪峰对未来 18 个月资产估值的推力
+  industry_penetration:
+    stage: macro_event
+    note: 央行资产负债表扩张直接压缩无风险贴现率，叠加居家经济加速云与线上渗透，科技成长股率先爆发
+  forced_sellers: 2020 年 3 月风险平价基金、高杠杆对冲基金被迫去杠杆抛售一切流动性资产
+  micro_facts:
+    core_macro_principle:
+      value: "Earnings don't move the overall market; it's the Federal Reserve Board... focus on the central banks and focus on the movement of liquidity."
+      tier: primary
+      source: 德鲁肯米勒多次公开演讲及 2020 纽约经济俱乐部演讲
+    look_ahead_rule:
+      value: 永远不要交易当下，把目光放在 18–24 个月后的经济与流动性状态
+      tier: primary
+      source: 德鲁肯米勒公开投资哲学论述
+    candid_2020_note:
+      value: 2020 年 5 月曾公开警示当时美股风险收益比不佳，随后坦承低估了美联储天量流动性推高成长股的持续威力
+      tier: primary
+      source: 2020-05 纽约经济俱乐部演讲及后续媒体专访
+consensus_vs_variant:
+  market_priced_in: 传统基本面投资者盯着 2020Q2 惨不忍睹的企业盈利与破产新闻，认为“经济这么差、PE 这么高，股市怎么可能涨”。
+  non_consensus_thesis: 决定整体市场方向的是央行流动性的边际变化，而不是当季财报；在极度宽松周期里，资金会提前 18 个月为受益于低利率与数字化加速的成长资产重估定价。
+  ground_truth_check: 追踪央行资产负债表扩缩斜率、信用利差是否回落、以及核心成长指数相对大盘的趋势强度，而非死盯滞后的季度 GDP。
+payoff_structure:
+  downside_protection: 依靠宏观流动性监控与敏捷仓位伸缩控制回撤；一旦央行立场从放水转向收水（如 2022），果断切仓离场。
+  upside_convexity: 在政策与流动性由极紧转极松的拐点介入高弹性成长资产，享有贴现率下移与盈利预期提前折现的双重推力。
+  position_sizing:
+    value: 动态宏观仓位管理（随流动性与风险收益比快速调整，未公开精确单笔比例）
+    tier: secondary
+    source: 公开访谈口径
+outcome_and_failure:
+  holding_years:
+    value: 宏观波段周期（2020 年流动性大转向阶段）
+    tier: secondary
+    note: 强调流动性拐点识别及对 2020 年中一度低估放水威力的反思
+  exit_type: macro_episode_ended
+  exit_reason: 随后续通胀抬头与美联储 2021 末–2022 转向紧缩，流动性驱动的高估值成长波段结束，需迅速切换防御/做空债券。
+  return_summary:
+    value: 2020 年捕获疫情后流动性反转与后续通胀周期大机会（具体年度净值未对外审计披露，保留反思）
+    tier: secondary
+    source: 公开媒体访谈
+  failure_taxonomy: []
+reusable_checks:
+- id: druckenmiller_2020_liq_chk_1
+  trigger_tags:
+  - trend_swing
+  - growth_momentum
+  - macro_liquidity_pivot
+  - liquidity_shock
+  - stanley_druckenmiller
+  audit_question: 当前央行的流动性斜率是在“边际转松”还是“边际收紧”？你有没有犯下“用当下最烂的财报去对抗天量放水”的错误？
+  falsification_signal: 央行资产负债表斜率或政策利率预期发生实质性反向拐点
+- id: druckenmiller_2020_liq_chk_2
+  trigger_tags:
+  - trend_swing
+  - macro_liquidity_pivot
+  - trend_momentum
+  - stanley_druckenmiller
+  audit_question: 站在未来 18 个月看，这轮流动性会最先流向哪类具备业绩弹性的资产？何时流动性退潮需要无条件撤退？
+  falsification_signal: 信用利差重新走阔且市场广度持续背离，仍把流动性牛市当永久基本面
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: dalio_2020_q1_drawdown
+  rationale: 2020 危机上下半场对照：上半场流动性休克让静态风险平价承压，下半场读懂央行天量流动性转向成为趋势波段胜负手
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: taleb_2020_covid_crash
+  rationale: 同一场 2020 外生黑天鹅的两段节奏：恐慌休克期靠尾部期权收割，央行无限托底后靠前瞻 18 个月的成长趋势接力
+unverified_notes:
+- Duquesne 为家族办公室，不对外公开经审计年度收益率，收益口径按 secondary 谨慎处理
+blind_prompt_hint: 【所属行业：跨市场宏观 / 高弹性科技成长】背景：突发性全球公共危机导致经济停摆、季度企业盈利预测暴跌，市场刚经历连续熔断。但央行突然宣布降息至零并启动史无前例的天量资产购买。传统基本面分析师普遍喊着“经济要萧条、PE 太高别买”。站在 T0 盲态，你会只看当季财报保持悲观，还是按流动性拐点与 18 个月前瞻重新评估仓位？
+industry: 全球宏观 / 流动性驱动科技成长
+game_modes:
+- trend_swing
+- growth_momentum
+raw_tags_zh:
+- 央行流动性拐点
+- 18个月前瞻
+- 宏观趋势波段
+- 不交易当下
+mindset_summary: 景气成长与趋势波段的第一条铁律：股票市场永远交易未来 18 个月的状态与流动性斜率，而不是今天已经印在报纸上的坏财报。
+pricing_anchor_table:
+- dimension: 核心驱动锚
+  market_anchor: 当季 GDP 暴跌、企业盈利下修、静态 PE 虚高
+  master_anchor: 央行资产负债表扩缩斜率 + 未来 18 个月流动性与贴现率状态
+  headers: 维度 | 传统基本面共识 | 德鲁肯米勒宏观锚
+source_doc_path: null

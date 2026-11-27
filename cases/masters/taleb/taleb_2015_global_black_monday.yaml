@@ -1,0 +1,147 @@
+case_id: taleb_2015_global_black_monday
+title: 塔勒布 × 全球黑色星期一（2015）：上证 -8.48%、道指跌超千点，Universa 单日约 +20%
+investor: nassim_taleb
+asset:
+  name: 尾部风险对冲组合（提前做空美股的期权布局）
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 尾部对冲
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：低成本尾部配置（占比未公开，估算组合小部分）
+  scope_note: 入库自 塔勒布/05-塔勒布-全球黑色星期一-2015.md（统一复盘模板）
+state_at_entry:
+  entry_window: 匿名消息称约 2015 年 4 月以每份约 2 美元买入标普 500 看跌期权（需核实）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2015 年中国 A 股在杠杆资金推动下暴涨后泡沫破裂，6 月起连续暴跌；8 月 11 日人民币意外贬值，加剧全球恐慌。8 月 24 日"黑色星期一"：上证 -8.48%、恒指
+      -5.17%、台股盘中近 -7.5%（史上最大盘中跌幅），美股开盘熔断，道指盘中跌超 1000 点——这是 2008 年后最严重的全球闪崩。 **渗透率与工具空间**：到 2015 年，尾部风险对冲已是成熟机构策略，Universa
+      作为行业标杆，AUM 已达数十亿美元。闪崩中，期权卖方、风险平价策略与做空波动率产品（如 XIV 类）损失惨重，而持有尾部保险者获利丰厚。 **竞争格局与情绪**：危机前市场沉浸于"美股低波动、A 股杠杆牛市"的乐观情绪；8-24
+      闪崩让"尾部风险"重新成为焦点。Universa 单日进…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险 — 本案例为对冲基金策略，"地利"体现为工具与布局： - **工具本质**：提前买入低成本的标普 500 看跌期权做空美股（匿名消息称约 4 月以每份 2 美元买入），在闪崩中价格暴涨（据称以约
+      60 美元卖出，需核实）。 - **结构优势**：Universa 作为"第一个体系化尾部对冲的机构"，具备成熟的期权组合管理与动态对冲能力；塔勒布的顾问角色提供理论支撑。 - **当时财务剖析**：以极低成本建仓、在波动率峰值兑现，单日约
+      +2…
+  forced_sellers: '**宏观环境**：2015 年中国 A 股在杠杆资金推动下暴涨后泡沫破裂，6 月起连续暴跌；8 月 11 日人民币意外贬值，加剧全球恐慌。8 月 24 日"黑色星期一"：上证 -8.48%、恒指
+    -5.17%、台股盘中近 -7.5%（史上最大盘中跌幅），美股开盘熔断，道指盘中跌超 1000 点——这是 2008 年后最严重的全球闪崩。 **渗透率与工具空间…'
+  micro_facts:
+    entry_window_overview:
+      value: 匿名消息称约 2015 年 4 月以每份约 2 美元买入标普 500 看跌期权（需核实）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 05-塔勒布-全球黑色星期一-2015.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为对冲基金策略，"地利"体现为工具与布局： - **工具本质**：提前买入低成本的标普 500 看跌期权做空美股（匿名消息称约 4 月以每份 2 美元买入），在闪崩中价格暴涨（据称以约 60 美元卖出，需核实）。
+        - **结构优势**：Universa 作为"第一个体系化尾部对冲的机构"，具备成熟的期权组合管理与动态对冲能力；塔勒布的顾问角色提供理论…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2015 年上半年主流认为"美股结构性牛市、波动率低"，A 股杠杆牛市被视作"改革红利"；几乎无人预期中国股灾会引发全球闪崩。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：2015 年上半年主流认为"美股结构性牛市、波动率低"，A 股杠杆牛市被视作"改革红利"；几乎无人预期中国股灾会引发全球闪崩。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场看美股"稳步新高"，Universa 看到 A 股泡沫与全球联动风险，提前布局。 2. **久期预期差**：市场按"美股还能涨多久"线性外推，Universa
+    按"极端事件随时可能从任何角落爆发"布局。 3. **证伪/反转预期差**：8-24 闪崩证伪"美股与 A 股脱钩、低波动可持续"的共识。'
+  ground_truth_check: 尾部标的是否足够"最终承接"：是否选择了一个能承接各类局部冲击的流动性指数？（本例美股标普 500）
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：不预测崩盘从哪来、何时来，只以低成本提前做空全球最大、最流动的美股指数尾部，等待任一冲击兑现。
+    - **安全边际测算**：看跌期权成本极低（约 2 美元/份口径），损失封顶；崩盘中价格可涨数十倍，收益开放。 - **建仓节奏与仓位逻辑**：约 4 月开始布局，持有数月——是"提前埋伏"而非"事后追跌"。 ###
+    6.2 持有期跟踪（如何拿得住） - **最大回撤与心理考验**：持有期美股继续上涨、期权时间价值衰减，是主…'
+  upside_convexity: '**当时市场预期（Consensus）**：2015 年上半年主流认为"美股结构性牛市、波动率低"，A 股杠杆牛市被视作"改革红利"；几乎无人预期中国股灾会引发全球闪崩。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场看美股"稳步新高"，Universa 看到 A 股泡沫与全球联动风险，提前布局。 2. **久期预期差**：市场按"美股还能涨多久"线性外推，Universa
+    按"极端事件随时可能从任何…'
+  position_sizing:
+    value: 低成本尾部配置（占比未公开，估算组合小部分）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 05-塔勒布-全球黑色星期一-2015.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约数月（事件驱动）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 匿名消息称约 2015 年 4 月以每份约 2 美元买入标普 500 看跌期权（需核实） | 退出: 2015-08-24 崩盘当日兑现'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: ，需核实）。 - **卖后复盘**：单日约 +20%、进账约 10 亿美元，成为尾部策略的标志性案例；但也要看到，这类"一天兑现多年保费"的机会极其稀有，不能据此线性外推。
+  return_summary:
+    value: 单日约 +20%，进账约 10 亿美元（多口径一致）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 05-塔勒布-全球黑色星期一-2015.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: taleb_2015_global_black_monday_chk_1
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 闪崩 alpha
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 尾部标的是否足够"最终承接"：是否选择了一个能承接各类局部冲击的流动性指数？（本例美股标普 500）
+  falsification_signal: 对照检验不满足：尾部标的是否足够"最终承接"：是否选择了一个能承接各类局部冲击的流动性指数？（本例美股标普 500）
+- id: taleb_2015_global_black_monday_chk_2
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 闪崩 alpha
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 危机传导链是否形成：是否存在从一个市场向全球传导的风险链条？（本例 A 股泡沫+人民币贬值→全球）
+  falsification_signal: 对照检验不满足：危机传导链是否形成：是否存在从一个市场向全球传导的风险链条？（本例 A 股泡沫+人民币贬值→全球）
+- id: taleb_2015_global_black_monday_chk_3
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 闪崩 alpha
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 是否能长期埋伏：是否有资金与纪律在数月"看似浪费"的等待中坚持持有？（本例约 4 月至 8 月）
+  falsification_signal: 对照检验不满足：是否能长期埋伏：是否有资金与纪律在数月"看似浪费"的等待中坚持持有？（本例约 4 月至 8 月）
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险】背景：**宏观环境**：2015 年中国 A 股在杠杆资金推动下暴涨后泡沫破裂，6 月起连续暴跌；8 月 11 日人民币意外贬值，加剧全球恐慌。8
+  月 24 日"黑色星期一"：上证 -8.48%、恒指 -5.17%、台股盘中近 -7.5%（史上最大盘中跌幅），美股开盘熔断，道指盘中跌超 1000 点——这是 2008 年后最严重的全球闪崩。 **渗透率与工具空间…
+  市场当时共识：**当时市场预期（Consensus）**：2015 年上半年主流认为"美股结构性牛市、波动率低"，A 股杠杆牛市被视作"改革红利"；几乎无人预期中国股灾会引发全球闪崩。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险
+raw_tags_zh:
+- 尾部对冲
+- 闪崩 alpha
+- 正凸性
+mindset_summary: '**思维模型提炼**：本笔交易的核心是**提前埋伏全球最流动的尾部 + 接受长期等待**。关键洞察是：与其预测具体危机（欧债？人民币？A 股？），不如做空"最终会承接所有冲击的全球指数"——因为任何局部危机都可能传导至美股。代价是常年的权利金磨损与"高位买看跌很蠢"的嘲讽；回报是闪崩日的巨额非线性收益。
+  ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 高位美股的看跌=浪费钱
+  master_anchor: 组合的崩盘保险
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 估值方法
+  market_anchor: 低波动 + 趋势外推
+  master_anchor: 肥尾 + 全球相关性
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 关键变量
+  market_anchor: 美股会不会跌
+  master_anchor: A 股风险能否传导全球
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 结论
+  market_anchor: 无需对冲
+  master_anchor: 提前做空美股尾部
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/05-塔勒布-全球黑色星期一-2015.md

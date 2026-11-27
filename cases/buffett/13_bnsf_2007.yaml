@@ -1,0 +1,97 @@
+case_id: buffett_2007_bnsf
+title: "BNSF 铁路 2007–2010（金融危机低点 $345 亿全资买断）"
+investor: warren_buffett
+asset:
+  name: "Burlington Northern Santa Fe"
+  ticker: "BNI"
+  market: "US"
+  instrument: "control_buyout"
+
+meta:
+  era_stage: "mega_cap_capital_intensive_buyout"
+  outcome_class: "big_winner"
+  capital_constraint: "伯克希尔现金流过于庞大，轻资产生意已无法吸收巨额留存资本，主动转向资本密集型受监管不可复制基建"
+  scope_note: "2009 财年净利润存在 Berkshire 表（$17.21 亿）与 Railway 10-K（$20.14 亿）统计口径差异，已并列保留"
+
+state_at_entry:
+  entry_window: "2006-08 to 2010-02"
+  macro_regime:
+    status: "partial"
+    summary: "2008–2009 全球金融危机后经济衰退谷底，货运量同比大降 22%，市场情绪仍极度悲观；待补 2009-11 信用利差与 10Y 美债精确值"
+    liquidity_state: "post_gfc_recession_trough"
+  industry_penetration:
+    stage: "mature"
+    note: "美国西部 32,000 英里不可复制铁路网（28 州 + 2 省），相比卡车具备长期成本与环保优势"
+  forced_sellers: "2009 年大衰退导致周期性盈利下滑（收入 -22%），二级市场短视定价忽略数千亿美元的物理重置成本"
+  micro_facts:
+    buyout_price_per_share:
+      value: 100.0
+      unit: "USD/share"
+      tier: "primary"
+      source: "2010 年报 / SEC"
+      note: "总购买价 $344.95 亿（含先前 22.5% 持股公允值），含承担债务总企业价值约 $440 亿"
+    prior_stake_avg_cost:
+      value: 85.78
+      unit: "USD/share"
+      tier: "secondary"
+      note: "2006-08 至 2009-01 累计买入 22.5%，均价 $85.78 未在一手信中找到"
+    fy2009_revenue_usd_b:
+      value: 14.016
+      unit: "USD_B"
+      tier: "primary"
+      source: "2010 年信表（2008年 $180亿，-22%）"
+      alternatives: [13.588]
+      note: "Railway 10-K 货运口径为 $135.88 亿"
+    fy2009_net_income_usd_b:
+      value: 1.721
+      unit: "USD_B"
+      tier: "disputed"
+      alternatives: [2.014]
+      source: "Berkshire 2010 年信表 vs Railway 10-K"
+      note: "统计口径不同（公司 vs 铁路子公司 / 购买会计），非错误"
+
+consensus_vs_variant:
+  market_priced_in: "衰退低点下货运需求疲弱、传统铁路重资本低弹性"
+  non_consensus_thesis: "2009 年信称其为‘对美国经济未来的全押注’：以远低于物理重置成本的价格买断不可复制的路网，在周期谷底锁定能吸收百亿美元级现金流的长期合理回报"
+  ground_truth_check: "测算购买总价（$440 亿 EV）相对物理重置成本（数千亿美元）的巨大折价，以及铁路相对公路的单位能耗/成本护城河"
+
+payoff_structure:
+  downside_protection: "不可复制的垄断物理路网 + 受监管合理回报底线 + 周期谷底远低于重置成本买入"
+  upside_convexity: "美国经济长期扩张的稳定复利底座（2010 年信称使伯克希尔正常盈利能力税后提高 30% 以上）"
+  position_sizing:
+    value: "总购买价 $344.95 亿（伯克希尔历史最大单笔收购）"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 15
+    unit: "years"
+    tier: "primary"
+    note: "2010 年全资至今，未卖出"
+  exit_type: "permanent_hold"
+  exit_reason: "永久持有，伯克希尔核心盈利支柱之一"
+  return_summary:
+    value: "2023 年底账面权益 $700 亿（重置成本估计 ≥$5000 亿），持续向母公司分红巨额现金"
+    tier: "primary"
+    source: "2023 年股东信"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "replacement_cost_moat_at_cycle_trough"
+    trigger_tags: ["capital_intensive", "replacement_cost", "cycle_trough", "infrastructure_moat"]
+    audit_question: "重资产不可复制基建不能只看周期低点的当年 ROE：它的购买企业价值相对真实物理重置成本折价多少？对手花十倍钱能再建一条吗？"
+    falsification_signal: "所谓‘重资产’并无物理/牌照排他性（如航空公司买飞机谁都能租），周期低点无法形成供给壁垒"
+
+relations:
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_1972_sees_candies"
+    rationale: "展示资金体量约束如何改变策略：轻资产 See's 装不下千亿现金，故在谷底收购不可复制重资产 BNSF"
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_2016_airlines"
+    rationale: "同样是重资产运输业，铁路拥有排他性路网与重置成本壁垒（谷底买入），航空无物理排他壁垒且需求归零即脆断（高点买入）"
+
+unverified_notes:
+  - "先前 22.5% 持股平均成本 $85.78 仅次级"
+  - "2009 净利润 $17.21 亿 vs $20.14 亿为合并与子公司口径差异"
+
+blind_prompt_hint: "2009年底金融危机刚过，一家覆盖3.2万英里铁路网的重资产运输公司当年收入大跌22%。它违背了你过去几十年偏爱‘轻资产’的教条，但物理重置成本高达数千亿美元，而全资买断企业价值仅440亿。你会花掉345亿美元打破自己的旧教条吗？"

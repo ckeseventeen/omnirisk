@@ -1,0 +1,129 @@
+case_id: duan_2003_uhal
+title: 段永平 × UHAL（2003）：3.5 美元买下的搬家车队——隐蔽资产折价案
+investor: duan_yongping
+asset:
+  name: UHAL（U-Haul，AMERCO 旗下，代码常记为 UHAL/AMERCO）
+  ticker: UHAL
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 隐蔽资产
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：未披露（估算中为中等集中）
+  scope_note: 入库自 段永平/02-段永平-UHAL-2003.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约 2003
+  macro_regime:
+    status: partial
+    summary: 2000 年代初，美国经历互联网泡沫破裂与随后的经济放缓，运输与搬家需求承压。AMERCO（U-Haul 母公司）因金融子公司问题与债务负担陷入财务风波，股价被大幅打压，市场担忧其流动性与存续能力。
+      自助搬家（DIY moving）在北美已是成熟行业，渗透率超过 60%，U-Haul 凭借覆盖广泛的门店网络与庞大车队长期占据领先份额（估算约 70% 以上）。行业格局稳定、竞争格局温和，属于"不性感但现金流扎实"的生意。正是这种"成熟稳定却被财务风波错杀"的组合，构成了典型的隐蔽资产机会。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 自助搬家与仓储租赁 / 运输服务 — U-Haul 的核心资产是一支规模庞大的卡车、拖车与仓储车队——这些资产在会计账面上折旧后价值被低估，构成"隐蔽资产"。段永平看重的正是：股价约 3.5 美元时，公司实际拥有的车队与网点价值远高于市值。
+      护城河属于"规模/网络效应 + 品牌"：北美最密集的自助搬家网点、统一品牌、先发规模优势，使新进入者难以复制。核心矛盾是母公司的债务与财务风波掩盖了经营性资产的真实价值——市场把"财务问题"等同于"生意完蛋"，而段永平判断搬家这门刚需…
+  forced_sellers: 2000 年代初，美国经历互联网泡沫破裂与随后的经济放缓，运输与搬家需求承压。AMERCO（U-Haul 母公司）因金融子公司问题与债务负担陷入财务风波，股价被大幅打压，市场担忧其流动性与存续能力。
+    自助搬家（DIY moving）在北美已是成熟行业，渗透率超过 60%，U-Haul 凭借覆盖广泛的门店网络与庞大车队长期占据领先份额（估算约 70% 以上）…
+  micro_facts:
+    entry_window_overview:
+      value: 约 2003
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 02-段永平-UHAL-2003.md
+      note: null
+    industry_and_position_t0:
+      value: 自助搬家与仓储租赁 / 运输服务
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: U-Haul 的核心资产是一支规模庞大的卡车、拖车与仓储车队——这些资产在会计账面上折旧后价值被低估，构成"隐蔽资产"。段永平看重的正是：股价约 3.5 美元时，公司实际拥有的车队与网点价值远高于市值。
+        护城河属于"规模/网络效应 + 品牌"：北美最密集的自助搬家网点、统一品牌、先发规模优势，使新进入者难以复制。核心矛盾是母公司的债务与财务风波掩盖了经营性…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：AMERCO 被视为"财务缠身的重资产公司"，主流担心债务违约与资产减值，"鬼故事"是车队折旧后不值钱、公司资不抵债。'
+  non_consensus_thesis: '**：①业绩预期差——市场低估搬家刚需的现金流韧性；②久期预期差——市场只看短期债务窗口，段永平等财务风波消化；③证伪预期差——"资不抵债"的恐惧被车队真实资产证伪。当价格远低于资产价值时，下行有实物资产托底，上行是估值回归。'
+  ground_truth_check: 公司是否拥有被折旧/会计低估的实物资产（车队、土地、库存）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"以远低于资产价值的价格买入一门稳定现金流的生意"。安全边际来自被折旧掩盖的车队资产与品牌网络。节奏上左侧低调建仓，公开信息未披露具体仓位与均价分布（需核实）。
+    **持有期跟踪**：持有约 4 年，期间车队资产与稳定现金流逐步验证，市场从头痛转为认可。最大考验是财务风波期间的价格低迷与漫长等待。 **卖出退出**：约 2007 年股价涨至 80 多美元时分批兑现，自述赚约七八千万美元（本人表述，需核实）。属于"估值修复到位后的兑现"，2008
+    年金融危机后股价回落，反证退出的合理性。'
+  upside_convexity: '**当时市场预期**：AMERCO 被视为"财务缠身的重资产公司"，主流担心债务违约与资产减值，"鬼故事"是车队折旧后不值钱、公司资不抵债。 **核心预期差**：①业绩预期差——市场低估搬家刚需的现金流韧性；②久期预期差——市场只看短期债务窗口，段永平等财务风波消化；③证伪预期差——"资不抵债"的恐惧被车队真实资产证伪。当价格远低于资产价值时，下行有实物资产托底，上行是估值回归。'
+  position_sizing:
+    value: 未披露（估算中为中等集中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 02-段永平-UHAL-2003.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 4 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约 2003 | 退出: 约 2007（峰值期）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约 2007 年股价涨至 80 多美元时分批兑现，自述赚约七八千万美元（本人表述，需核实）。属于"估值修复到位后的兑现"，2008 年金融危机后股价回落，反证退出的合理性。
+  return_summary:
+    value: 3.5 美元买入，2007 年涨至 80 多美元；自述赚约七八千万美元
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 02-段永平-UHAL-2003.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2003_uhal_chk_1
+  trigger_tags:
+  - 隐蔽资产
+  - 净现金折价
+  - 低估值困境
+  - duan_yongping
+  audit_question: 公司是否拥有被折旧/会计低估的实物资产（车队、土地、库存）？
+  falsification_signal: 对照检验不满足：公司是否拥有被折旧/会计低估的实物资产（车队、土地、库存）？
+- id: duan_2003_uhal_chk_2
+  trigger_tags:
+  - 隐蔽资产
+  - 净现金折价
+  - 低估值困境
+  - duan_yongping
+  audit_question: 财务风波是"一次性"还是"结构性致命"——能否被时间消化？
+  falsification_signal: 对照检验不满足：财务风波是"一次性"还是"结构性致命"——能否被时间消化？
+- id: duan_2003_uhal_chk_3
+  trigger_tags:
+  - 隐蔽资产
+  - 净现金折价
+  - 低估值困境
+  - duan_yongping
+  audit_question: 生意是否是刚需且现金流稳定，能熬过债务窗口？
+  falsification_signal: 对照检验不满足：生意是否是刚需且现金流稳定，能熬过债务窗口？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：自助搬家与仓储租赁 / 运输服务】背景：2000 年代初，美国经历互联网泡沫破裂与随后的经济放缓，运输与搬家需求承压。【某主体】（【某主体】 母公司）因金融子公司问题与债务负担陷入财务风波，股价被大幅打压，市场担忧其流动性与存续能力。
+  自助搬家（DIY moving）在北美已是成熟行业，渗透率超过 60%，【某主体】 凭借覆盖广泛的门店网络与庞大车队长期占据领先份额（估算约 70% 以上）… 市场当时共识：**当时市场预期**：【某主体】 被视为"财务缠身的重资产公司"，主流担心债务违约与资产减值，"鬼故事"是车队折旧后不值钱、公司资不抵债。
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 自助搬家与仓储租赁 / 运输服务
+raw_tags_zh:
+- 隐蔽资产
+- 净现金折价
+- 低估值困境
+mindset_summary: '**思维模型**：真正的便宜不是低 PE，而是"资产价值与市值的巨大落差"被短期财务噪音掩盖。重资产行业要看重置价值与现金流，而非折旧后的账面利润。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 高负债运输股
+  master_anchor: 拥有隐蔽资产的价值股
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 按账面利润给低 PE
+  master_anchor: 车队重置价值 + 现金流折价
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 债务违约风险
+  master_anchor: 刚需现金流、资产真实性
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/02-段永平-UHAL-2003.md

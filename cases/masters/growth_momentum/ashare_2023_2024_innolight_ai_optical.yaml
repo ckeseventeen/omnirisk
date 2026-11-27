@@ -1,0 +1,112 @@
+case_id: ashare_2023_2024_innolight_ai_optical
+title: A股景气周期 × 中际旭创（2023–2024）：800G 真订单 + 季报盈利大加速，AI 算力硬核卖铲人主升浪
+investor: ashare_cycle_case
+asset:
+  name: 中际旭创（Innolight，300308.SZ）
+  ticker: 300308.SZ
+  market: CN
+  instrument: common_equity
+meta:
+  era_stage: A 股海外映射硬核景气成长（正面标杆）
+  outcome_class: big_winner
+  capital_constraint: 高波动科技成长股，需严守等风险仓位上限并按季度财报与海外云厂商 Capex 滚动验证
+  scope_note: 基于中际旭创 2023、2024 年度报告及公开产业信息整理
+state_at_entry:
+  entry_window: 2023 年上半年（海外 AI 算力集群启动 800G 光模块大额加单初期）
+  macro_regime:
+    status: verified
+    summary: 2023–2024 年 A 股整体偏弱震荡，但以北美四大云厂商（微软、谷歌、Meta、亚马逊）为代表的全球 AI 算力基建资本开支逆势井喷。在缺乏全面牛市的 A 股存量市场中，真正卡位海外供应链核心环节、能把 AI 叙事兑现为人民币真金白银净利润的公司成为极度稀缺的结构性大牛股。
+    rate_cycle: 全球高利率背景下，结构性产业 Capex 周期独立于传统宏观周期
+    liquidity_state: A 股存量博弈，资金高度聚焦于少数具备业绩连续超预期兑现的 AI 算力硬硬件
+    priced_in_frontrun: 2023 年初市场起初把光模块当成“纯 AI 概念主题炒作”，质疑订单持续性与竞争格局
+  industry_penetration:
+    stage: early_s_curve
+    note: 800G 高速光模块从 2023 下半年开始规模放量，2024 年需求井喷并向 1.6T 演进，龙头凭借技术良率与海外大客户认证壁垒吃下核心增量
+  forced_sellers: 2023 年初在 A 股弱势环境下，不少价值与保守资金认为“涨了一波 PE 贵了、AI 是纯炒作”而过早下车或观望
+  micro_facts:
+    fy2023_financials:
+      value: 2023 年营收 107.18 亿元（+11.16%），归母净利 21.74 亿元（+77.58%），高端光通信模块收入 97.99 亿元（占主营 91.42%）
+      tier: primary
+      source: 中际旭创 2023 年年度报告
+    fy2024_financials:
+      value: 2024 年营收 238.62 亿元（+122.64%），归母净利 51.71 亿元（+137.93%），毛利率与净利率同步抬升
+      tier: primary
+      source: 中际旭创 2024 年年度报告
+    core_driver:
+      value: 海外大客户 AI 集群 800G/400G 高端光模块放量交付，订单与利润逐季兑现加速
+      tier: primary
+      source: 中际旭创 2023–2024 年度报告
+consensus_vs_variant:
+  market_priced_in: 2023 年春季 A 股 AI 板块泥沙俱下，怀疑派把所有 AI 股一棍子打死成“没有业绩的题材泡沫”。
+  non_consensus_thesis: 必须把“真业绩卖铲人”和“纯概念蹭热点”彻底劈开——中际旭创已进入北美核心云厂商供应链，800G 放量带来单季利润加速爆发（2023 净利 +78% → 2024 再翻倍 +138%），静态 PE 会被季度高增速迅速压低。
+  ground_truth_check: 每季核对北美云厂商财报 Capex 指引、海关/行业高速光模块出货趋势、以及公司单季营收增速与毛利率是否持续超预期，而非听券商讲故事。
+payoff_structure:
+  downside_protection: A 股光模块波动极大（动辄月内 ±20%–30%），下行保护来自【等风险轻仓】+【每季核验真业绩增速与北美 Capex 证伪线】。
+  upside_convexity: 在弱势 A 股环境中靠持续 8 个季度的盈利加速与全球份额稳固，走出数倍独立主升浪。
+  position_sizing:
+    value: 按等风险上限控制初始仓位（5%–10%），业绩逐季验证后再动态管理，严禁高杠杆追高
+    tier: secondary
+    source: 景气成长风险预算框架
+outcome_and_failure:
+  holding_years:
+    value: 2023–2024 核心景气加速期（约 1.5–2 年）
+    tier: primary
+    note: 持续跟踪海外 AI Capex 边际变化与 1.6T 代际切换节奏
+  exit_type: ongoing
+  exit_reason: 只要北美 AI 算力 Capex 与 800G/1.6T 盈利增速保持兑现，趋势即未证伪；一旦出现海外 Capex 下修、价格战侵蚀毛利率或单季业绩显著低于预期，即触发景气成长退出规则。
+  return_summary:
+    value: 2023 归母净利 21.74 亿（+77.58%）→ 2024 跃升至 51.71 亿（+137.93%），2023–2024 走出 A 股 AI 硬件标杆级主升浪
+    tier: primary
+    source: 中际旭创 2023、2024 年度报告
+  failure_taxonomy: []
+reusable_checks:
+- id: ashare_innolight_chk_1
+  trigger_tags:
+  - growth_momentum
+  - earnings_acceleration
+  - s_curve_penetration
+  - high_pe_leader
+  - ai_capex
+  - ashare_cycle_case
+  audit_question: 同样是 A 股高估值科技/机器人/AI 标的，它像中际旭创（有海外/头部大客户一手交付与归母净利连续 +78%→+138% 加速），还是只停留在研报叙事里的“增收不增利/未核实订单”？
+  falsification_signal: 连续两季归母净利同比放缓或转负、毛利率下滑，且无法提供可核实的批量交付收入占比
+- id: ashare_innolight_chk_2
+  trigger_tags:
+  - growth_momentum
+  - earnings_acceleration
+  - ai_capex
+  - ashare_cycle_case
+  audit_question: 上游/大客户的真实资本开支指引是否仍在向上修正？公司毛利率提升是来自高端产品结构升级（如 800G 占比提高），还是短暂价格波动？
+  falsification_signal: 核心客户 Capex 见顶下修或高端产品出货占比不及预期、价格战压缩毛利率
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: ashare_2023_hongbo_ai_theme_fade
+  rationale: 2023–2024 同一场 A 股 AI 算力浪潮的终极照妖镜：真订单业绩翻倍的中际旭创走成超级牛股，跨界概念业绩变脸的鸿博股份连续跌停腰斩
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: druckenmiller_2022_nvidia_ai_wave
+  rationale: 同一轮全球 AI 算力 Capex 上行周期的海外核心龙头与 A 股供应链硬核映射
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2011_ibm
+  rationale: 同样是科技浪潮：卖铲人卡位新范式增量实现业绩三级跳，守旧巨头被新范式吞噬只能靠回购撑 EPS
+unverified_notes:
+- 财务数字严格采用 2023/2024 年度报告一手公开口径；后续年份需按最新季报持续检验是否触发证伪条件
+blind_prompt_hint: 【所属行业：A 股 AI 算力光通信硬件】背景：A 股大盘整体震荡低迷，但海外科技巨头因大模型军备竞赛大幅上调算力资本开支。某 A 股高端光模块龙头股价已反弹一波、静态 PE 并不便宜，市场分歧巨大：空头说“又是 A 股 AI 题材炒作”，多头说“800G 订单正在放量、明年利润可能翻倍”。站在 T0 盲态，你会怎么区分它是真成长还是纯概念，并设计仓位与证伪锚？
+industry: A股光通信 / AI 算力硬件
+game_modes:
+- growth_momentum
+raw_tags_zh:
+- A股真业绩成长
+- 海外Capex映射
+- 800G订单加速
+- 卖铲人标杆
+mindset_summary: 这是给所有 A 股成长股体检的黄金试金石：不要用“PE 超过 25 倍”一刀切杀掉中际旭创，而是用“有没有一手大客户批量交付 + 季度归母净利是不是在加速爆发”一刀切劈开真成长与假概念。
+pricing_anchor_table:
+- dimension: 真假成长试金石
+  market_anchor: 只看蹭没蹭上热门题材、静态 PE 低不低
+  master_anchor: 看北美大客户一手采购 + 高端产品占比 + 归母净利连续加速（+78%→+138%）
+  headers: 维度 | 市场情绪/教条锚 | 景气成长硬核锚
+- dimension: 证伪退出锚
+  market_anchor: 涨了不敢买、跌了靠信仰硬扛
+  master_anchor: 轻仓跟业绩验证，一旦大客户 Capex 下修或毛利率转降立刻执行退出
+  headers: 维度 | 市场情绪/教条锚 | 景气成长硬核锚
+source_doc_path: null

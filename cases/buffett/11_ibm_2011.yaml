@@ -1,0 +1,136 @@
+case_id: buffett_2011_ibm
+title: IBM 2011–2018（破例买科技，云转型误判清仓）
+investor: warren_buffett
+asset:
+  name: International Business Machines
+  ticker: IBM
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: mega_cap_tech_attempt
+  outcome_class: structural_mistake
+  capital_constraint: 伯克希尔千亿级现金急需大容量标的，投入 $109 亿买大盘成熟科技股
+  scope_note: 2011 年成本与股数来自 2011 年信一手；总回报三口径并列，2011 财年收入利润未核对原件
+state_at_entry:
+  entry_window: 2011-mid to 2011-11
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2011 年后云计算快速兴起，企业减少数据中心投入、转向 AWS 等云服务，传统 IT 硬件与服务商面临根本性冲击。 **渗透率与空间**：云计算处于 S 曲线加速爆发期（约 10%-30%），正处于颠覆传统
+      IT 的临界点；IBM 的转型恰逢其时却也恰逢其危。 **竞争格局**：AWS、微软 Azure、谷歌云强势崛起，IBM 在云竞争中处于劣势，传统硬件与咨询业务增长乏力。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 传统企业 IT 硬件/咨询服务仍强，但公有云（AWS、Azure）范式转移正在瓦解旧护城河
+  forced_sellers: 无被迫卖方；市场给传统 IT 巨头约 13 倍低 P/E，反映对其增长停滞与转型不确定性的折价
+  micro_facts:
+    total_cost_usd_b:
+      value: 10.9
+      tier: disputed
+      unit: USD_B
+      alternatives:
+      - 10.7
+      source: 2011 年股东信为 63.9M 股 / $109 亿 / 占 5.5%
+      note: 媒体口径 6400 万股 / $107 亿 / 均价 $170/股，为四舍五入或时点差异，以 2011 年信为准
+    pe_at_entry:
+      value: 13.0
+      tier: secondary
+      unit: x
+      alternatives: []
+      source: null
+      note: null
+    roadmap_eps_target_2015:
+      value: 20.0
+      tier: primary
+      unit: USD/share
+      alternatives: []
+      source: null
+      note: 2010 年 EPS $11.52，2011 年管理层指引 2015 年 $20
+    fy2011_revenue_profit:
+      value: 未核对原件
+      tier: unverified
+      unit: null
+      alternatives: []
+      source: null
+      note: null
+consensus_vs_variant:
+  market_priced_in: 传统 IT 服务巨头增长见顶，给 13 倍低估值
+  non_consensus_thesis: 读完年报后相信 IBM 客户粘性强、历史每 5 年路线图兑现记录可靠，且希望股价低迷 5 年方便公司巨额回购增厚每股价值
+  ground_truth_check: 不应只看历史财务路线图与回购力度，必须跟踪企业客户向 AWS/Azure 迁移的实际工作负载增速与主业自然收入（剔除财务工程）
+payoff_structure:
+  downside_protection: 误以为 13 倍低 P/E + 巨额回购提供下行保护；但当生意因范式转移恶化时，低价回购反而成为毁灭价值的放大器
+  upside_convexity: 缺乏云计算新曲线凸性，7 年大幅跑输同期 +116% 的标普 500
+  position_sizing:
+    value: $109 亿（占 IBM 5.5%，重仓）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 7
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 2011–2018 年
+  exit_type: thesis_broken
+  exit_reason: 持有期间收入连续 22 个季度下滑（Fool 次级口径），2014 底放弃 $20 EPS 目标（2015 实际 $14.92）；2017 底–2018 初大减 94.5% 并清仓，巴菲特坦承云转型判断失误，“我对
+    IBM 的看法已改变”
+  return_summary:
+    value: 股价 $170 → 约 $140 (-18%)，标普同期 +116%
+    tier: disputed
+    unit: null
+    alternatives:
+    - +5%（7年含股息总回报）
+    - -20%（不含股息）
+    - -$20亿亏损
+    source: null
+    note: 三口径因是否含股息/税/终点不同存在冲突，不采单一数字为定论
+  failure_taxonomy:
+  - paradigm_shift_blindspot
+  - buyback_trap_in_declining_business
+  - extrapolating_past_execution_after_ceo_change
+reusable_checks:
+- id: tech_paradigm_and_buyback_trap
+  trigger_tags:
+  - low_pe_tech
+  - paradigm_shift
+  - share_buyback
+  - mature_tech
+  - eps_roadmap
+  audit_question: ‘过去的执行力’不等于‘未来的护城河’：如果未来 5 年收入持续下滑、新范式（如云/AI）在吞噬旧客户，我买入它的论点还成立吗？
+  falsification_signal: 收入连续多个季度自然下滑、依赖裁员/回购硬撑 EPS 目标、或核心客户群向新兴平台加速迁移
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_2016_apple
+  rationale: 最经典的‘低PE成熟科技+巨额回购’正反照妖镜：IBM 遭遇云范式颠覆回购越买越亏，苹果靠 iPhone 生态锁定与服务增长实现史诗复利
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2008_byd
+  rationale: 能力圈外科技押注的两种仓位结果：比亚迪用可承受的小仓位换 30 倍期权，IBM 用 $109 亿重仓错判技术范式
+unverified_notes:
+- 总回报 +5%（含股息）vs -20%（不含股息）vs -$20 亿三口径冲突
+- 2011 财年收入/利润原件未核对
+blind_prompt_hint: 2011年，一家百年企业IT巨头过去十年每次5年EPS路线图都精准兑现，P/E仅13倍且管理层承诺巨额回购，指引4年后EPS从$11.52升至$20。但公有云竞争刚刚露头且CEO即将换人。你会下$109亿重注并期待它股价低迷5年方便回购吗？
+industry: 科技 / 硬件向咨询与云转型的 IT 服务
+raw_tags_zh:
+- 能力圈误判
+- 科技护城河错觉
+- 转型押注失败
+mindset_summary: '**思维模型**：能力圈不仅在于“懂不懂生意”，更在于“护城河能否穿越技术周期”。消费品牌的护城河可持续百年，科技优势可能被十年内颠覆。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 转型中的科技服务商
+  master_anchor: 有护城河的优质企业
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 估值体系
+  market_anchor: 看转型进展
+  master_anchor: 品牌黏性+回购
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 看待科技变革
+  market_anchor: 渐进式
+  master_anchor: 低估颠覆速度
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+source_doc_path: 大师交易复盘/巴菲特/20-巴菲特-IBM-2011.md

@@ -1,0 +1,107 @@
+case_id: buffett_2016_apple
+title: "苹果 2016–2024（10x 剔现金买全球消费生态 → 2024 税务与仓位减持 67%）"
+investor: warren_buffett
+asset:
+  name: "Apple Inc."
+  ticker: "AAPL"
+  market: "US"
+  instrument: "common_equity"
+
+meta:
+  era_stage: "mega_cap_consumer_franchise"
+  outcome_class: "big_winner"
+  capital_constraint: "唯一能以低倍数一次性吸收 $360 亿巨资、并带来千亿美元级绝对利润的全球消费特许经营权"
+  scope_note: "FY2016 10-K 与 2021/2024 年信数字为一手；平均成本与首笔执行人存在次级争议"
+
+state_at_entry:
+  entry_window: "2016-end to 2018-mid"
+  macro_regime:
+    status: "todo_enrich"
+    summary: "2016 年低利率环境下，智能手机出货量放缓引发市场将苹果按‘周期硬件股’定价；待补 2016 年 10Y 美债与标普 PE 一手值"
+  industry_penetration:
+    stage: "mature"
+    note: "智能手机渗透率趋于成熟，但 iPhone 生态锁定 + 高毛利服务收入（2016 服务 +22%）正在把硬件周期转化为永续订阅型消费特许经营"
+  forced_sellers: "2016 财年收入同比下滑 7.7%，科技成长资金因‘硬件见顶论’抛售，估值压至 13.3 倍 P/E（剔除净现金仅约 10 倍）"
+  micro_facts:
+    total_cost_usd_b:
+      value: 36.0
+      unit: "USD_B"
+      tier: "primary"
+      source: "2021 年股东信"
+      note: "持有逾 10 亿股（拆股后），占 5.2% → 因苹果回购未花一分钱升至 5.4%"
+    avg_cost_per_share:
+      value: 36.0
+      unit: "USD/share"
+      tier: "disputed"
+      alternatives: [35.30, 39.62]
+      note: "$35.30 vs $39.62 口径冲突（按 $360 亿 / 逾 10 亿股推算约 $36）"
+    fy2016_revenue_usd_b:
+      value: 215.639
+      unit: "USD_B"
+      tier: "primary"
+      source: "Apple FY2016 10-K"
+      note: "较 2015 年 $2337.15 亿下滑 7.7%，但服务收入 +22%"
+    fy2016_net_income_usd_b:
+      value: 45.687
+      unit: "USD_B"
+      tier: "primary"
+      source: "Apple FY2016 10-K"
+      note: "经营利润 $600.24 亿（27.8%），自由现金流约 $535 亿（高于净利润）"
+    fy2016_net_cash_usd_b:
+      value: 154.0
+      unit: "USD_B"
+      tier: "primary"
+      source: "Apple FY2016 10-K"
+      note: "约占当时市值 25%"
+    valuation_ex_cash_pe:
+      value: 10.0
+      unit: "x"
+      tier: "secondary"
+      note: "P/E 约 13.3 倍、剔净现金约 10 倍、FCF 收益率 8.8%（据 10-K 计算，可复核）"
+
+consensus_vs_variant:
+  market_priced_in: "iPhone 换机周期见顶、收入负增长 7.7%，本质是低估值消费电子硬件周期股（剔现金仅 10 倍）"
+  non_consensus_thesis: "苹果不是科技硬件股，而是‘比可口可乐更好的消费者特许经营权’：极高用户粘性 + 服务生态扩张 + 8.8% 自由现金流收益率支撑大规模回购注销"
+  ground_truth_check: "看 FY2016 10-K 自由现金流（$535 亿 > 净利润）、服务收入增速（+22%）、用户留存粘性以及实打实的净股份注销速度"
+
+payoff_structure:
+  downside_protection: "剔除净现金仅 10 倍 P/E、8.8% 自由现金流收益率 + $1540 亿净现金安全垫"
+  upside_convexity: "估值从‘硬件 10x’重估至‘消费生态 25–30x’ × 盈利增长 × 回购减少总股数三重乘数"
+  position_sizing:
+    value: "成本 $360 亿，2023 底市值超 $1740 亿，峰值占伯克希尔股票组合逾 50%"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 8
+    unit: "years"
+    tier: "primary"
+    note: "2016 年至今（2024 年大减 67% 后仍保留 3 亿股核心持仓）"
+  exit_type: "valuation_or_tax_rebalance"
+  exit_reason: "2024 年会一手解释：未来企业税率可能上升锁定税后收益 + 单一持仓超股票组合 50% 需风险再平衡；并非看空苹果生意（无一手‘估值过高’单一表述）"
+  return_summary:
+    value: "成本 $360 亿 → 2023 底峰值市值 >$1740 亿 + 2024 实现巨额兑现（2024 10-K 股票已实现收益 $1010 亿主要来自苹果）"
+    tier: "primary"
+    source: "伯克希尔 2024 年 10-K"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "rebalance_sell_vs_bearish_sell"
+    trigger_tags: ["low_pe_tech", "share_buyback", "consumer_ecosystem", "concentration_risk", "tax_rebalance"]
+    audit_question: "买入时是否识别出‘被错当硬件周期的生态特许经营’？卖出时是否分清了‘仓位过大/税务风险管理’与‘基本面看空’？"
+    falsification_signal: "生态留存率与服务增速同步失速，或高估值下回购不再增厚每股内在价值"
+
+relations:
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_2011_ibm"
+    rationale: "正反照妖镜：同为成熟低估值科技+大额回购，苹果的消费生态锁定与服务增长使回购成为复利神器，IBM 则被云范式颠覆"
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_1988_coca_cola"
+    rationale: "可口可乐式消费特许经营权在数字时代的终极升级版，且在单一仓位超 50% 时果断执行了当年可口可乐 1998 年未做的风险再平衡"
+
+unverified_notes:
+  - "平均成本 $35.30 vs $39.62 口径冲突"
+  - "首笔买入由 Todd Combs 还是 Ted Weschler 执行存在争议"
+  - "2024 年减持无一手‘估值过高’单一表述，需与媒体推测区分"
+
+blind_prompt_hint: "2016年，一家全球消费电子巨头当年营收下滑7.7%，市场按‘硬件见顶’只给13倍P/E（剔除1540亿净现金仅10倍），自由现金流高达535亿美元（收益率8.8%）且服务业务增长22%，同时每年大额回购注销股本。你会把它当硬件周期股躲开，还是砸360亿重仓？"

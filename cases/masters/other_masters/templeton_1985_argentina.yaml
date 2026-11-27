@@ -1,0 +1,139 @@
+case_id: templeton_1985_argentina
+title: 邓普顿 × 阿根廷（1985）：在绝望国度买入希望
+investor: john_templeton
+asset:
+  name: 阿根廷股票及阿根廷相关资产（危机后的困境反转标的）
+  ticker: null
+  market: EM
+  instrument: common_equity
+meta:
+  era_stage: 困境反转
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：邓普顿成长基金的重要新兴市场配置（具体未公开）
+  scope_note: 入库自 其他大师/18-邓普顿-阿根廷-1985.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1985 年（阿根廷债务危机、恶性通胀期间）
+  macro_regime:
+    status: partial
+    summary: 1985 年的阿根廷深陷债务危机与恶性通胀，经济濒临崩溃，股市暴跌，社会弥漫绝望情绪。这是拉美债务危机的最黑暗时刻。国际货币基金组织（IMF）正与阿根廷谈判援助方案，但市场普遍怀疑援助能否落地、改革能否奏效。
+      邓普顿的逆向逻辑是：当一个国家悲观到极点、且存在明确的正面催化剂（IMF 援助）时，资产价格往往已过度反映了坏消息，此时买入具备较高的赔率。他在此时买入阿根廷资产，约 4 个月后 IMF 援助落地，股市反弹约 70%，邓普顿获利兑现。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 新兴市场 / 国家困境反转 — - **市场地位与话语权**：阿根廷是拉美大国，危机具有系统重要性，IMF 有动机出手救助以避免扩散。 - **商业模式与结构**：危机中的股票价格已充分甚至过度反映悲观预期，提供了极高的赔率。
+      - **当时财务与估值**：估值极低，但风险极高（恶性通胀、货币贬值），属于典型的"高风险高赔率"困境反转标的。 - **核心矛盾 / 危机**：国家信用崩溃 vs IMF 援助预期的博弈，是这笔投资的核心变量。
+  forced_sellers: 1985 年的阿根廷深陷债务危机与恶性通胀，经济濒临崩溃，股市暴跌，社会弥漫绝望情绪。这是拉美债务危机的最黑暗时刻。国际货币基金组织（IMF）正与阿根廷谈判援助方案，但市场普遍怀疑援助能否落地、改革能否奏效。
+    邓普顿的逆向逻辑是：当一个国家悲观到极点、且存在明确的正面催化剂（IMF 援助）时，资产价格往往已过度反映了坏消息，此时买入具备较高的赔率。他在此时…
+  micro_facts:
+    entry_window_overview:
+      value: 1985 年（阿根廷债务危机、恶性通胀期间）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 18-邓普顿-阿根廷-1985.md
+      note: null
+    industry_and_position_t0:
+      value: 新兴市场 / 国家困境反转
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：阿根廷是拉美大国，危机具有系统重要性，IMF 有动机出手救助以避免扩散。 - **商业模式与结构**：危机中的股票价格已充分甚至过度反映悲观预期，提供了极高的赔率。 -
+        **当时财务与估值**：估值极低，但风险极高（恶性通胀、货币贬值），属于典型的"高风险高赔率"困境反转标的。 - **核心矛盾 / 危机**：国家信用崩溃 v…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场认为阿根廷"没救了"，援助不可能落地或落地也无用，悲观情绪达到顶点。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场高估危机的不可逆性，低估 IMF 与国际社会的救助意愿。 2. **久期预期差**：邓普顿押注催化剂在数月内兑现（约
+    4 个月），而非长期持有。 3. **证伪/反转预期差**：援助落地、通胀回落、股市反弹约 70%，验证了逆向判断。
+  ground_truth_check: 悲观度可量化：国家/资产是否被市场极度抛弃，价格是否过度反映坏消息。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"极度悲观 + 明确催化剂（IMF 援助）= 高赔率困境反转"。邓普顿在市场绝望时买入阿根廷资产，安全边际来自价格已过度反映坏消息、以及明确的正向催化剂。
+    **持有期跟踪**：建仓后市场仍怀疑、股市低位震荡；随着 IMF 援助谈判推进，预期升温，股市触底反弹，浮盈扩大。 **卖出退出**：约 4 个月后 IMF 援助落地，股市反弹约 70%，邓普顿获利兑现。这体现了他"买入时极度耐心、卖出时果断兑现"的纪律。从更长视角看，邓普顿成长基金
+    1954-2004 年化约 13…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场认为阿根廷"没救了"，援助不可能落地或落地也无用，悲观情绪达到顶点。 **定价逻辑对比**： **核心预期差（Variant Perception）**：
+    1. **业绩/基本面预期差**：市场高估危机的不可逆性，低估 IMF 与国际社会的救助意愿。 2. **久期预期差**：邓普顿押注催化剂在数月内兑现（约 4 个月），而非长期持有。 3. **证伪/反转预期差**：援助落地、通胀回落…'
+  position_sizing:
+    value: 邓普顿成长基金的重要新兴市场配置（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 18-邓普顿-阿根廷-1985.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 4 个月（快速兑现）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1985 年（阿根廷债务危机、恶性通胀期间） | 退出: 1985 年末（约 4 个月后 +70% 兑现；另有长期持有口径）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 时果断兑现"的纪律。从更长视角看，邓普顿成长基金 1954-2004 年化约 13.8%，跑赢标普 500 的约 11.1%，证明了其逆向价值方法的长期有效性。
+  return_summary:
+    value: 约 4 个月内 +70%（IMF 援助落地后）；成长基金 1954-2004 年化约 13.8%（标普约 11.1%）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 18-邓普顿-阿根廷-1985.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: templeton_1985_argentina_chk_1
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 逆向投资
+  - crisis_mispricing
+  - 新兴市场
+  - john_templeton
+  audit_question: 悲观度可量化：国家/资产是否被市场极度抛弃，价格是否过度反映坏消息。
+  falsification_signal: 对照检验不满足：悲观度可量化：国家/资产是否被市场极度抛弃，价格是否过度反映坏消息。
+- id: templeton_1985_argentina_chk_2
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 逆向投资
+  - crisis_mispricing
+  - 新兴市场
+  - john_templeton
+  audit_question: 催化剂明确性：是否存在明确、可验证的正面催化剂（援助、改革、政策转向）及其时间窗口。
+  falsification_signal: 对照检验不满足：催化剂明确性：是否存在明确、可验证的正面催化剂（援助、改革、政策转向）及其时间窗口。
+- id: templeton_1985_argentina_chk_3
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 逆向投资
+  - crisis_mispricing
+  - 新兴市场
+  - john_templeton
+  audit_question: 赔率与纪律：下行风险是否已有限定价、上行空间是否可观，并设定明确的兑现纪律（如 4 个月 +70%）。
+  falsification_signal: 对照检验不满足：赔率与纪律：下行风险是否已有限定价、上行空间是否可观，并设定明确的兑现纪律（如 4 个月 +70%）。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：约 4 个月内 +70%（IMF 援助落地后）；成长基金 1954-2004 年化约 13.8%（标普约 11.1%）
+blind_prompt_hint: 【所属行业：新兴市场 / 国家困境反转】背景：1985 年的阿根廷深陷债务危机与恶性通胀，经济濒临崩溃，股市暴跌，社会弥漫绝望情绪。这是拉美债务危机的最黑暗时刻。国际货币基金组织（IMF）正与阿根廷谈判援助方案，但市场普遍怀疑援助能否落地、改革能否奏效。
+  【某主体】的逆向逻辑是：当一个国家悲观到极点、且存在明确的正面催化剂（IMF 援助）时，资产价格往往已过度反映了坏消息，此时买入具备较高的赔率。他在此时… 市场当时共识：**当时市场预期（Consensus）**：市场认为阿根廷"没救了"，援助不可能落地或落地也无用，悲观情绪达到顶点。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 新兴市场 / 国家困境反转
+raw_tags_zh:
+- 困境反转
+- 逆向投资
+- 新兴市场
+mindset_summary: '**思维模型**：邓普顿的阿根廷案例展示了"逆向 + 催化剂"的组合：仅有悲观不够，还需要明确的正面催化剂（如 IMF 援助、政策转向）来触发均值回归。这与 1939 年"纯分散抄底"略有不同——这里更强调催化剂的确定性，因而持有期更短、兑现更果断。
+  **可复用'
+pricing_anchor_table:
+- dimension: 阿根廷资产
+  market_anchor: 绝望国度的烫手山芋
+  master_anchor: 悲观过度定价、有催化剂的困境反转
+  headers: 维度 | 市场当时的定价锚 | 邓普顿重构的定价锚
+- dimension: 估值方法
+  market_anchor: 危机线性外推
+  master_anchor: 极端悲观 + 催化剂赔率
+  headers: 维度 | 市场当时的定价锚 | 邓普顿重构的定价锚
+- dimension: 援助看法
+  market_anchor: 怀疑谈判成果
+  master_anchor: 系统重要性国家获救概率高
+  headers: 维度 | 市场当时的定价锚 | 邓普顿重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/18-邓普顿-阿根廷-1985.md

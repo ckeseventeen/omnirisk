@@ -1,0 +1,143 @@
+case_id: duan_2018_tencent
+title: 段永平 × 腾讯：监管风暴里的框架性复盘——"懂生意"的再一次实践
+investor: duan_yongping
+asset:
+  name: 腾讯控股 00700.HK
+  ticker: 00700.HK
+  market: HK
+  instrument: common_equity
+meta:
+  era_stage: 护城河成长
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：未披露
+  scope_note: 入库自 段永平/05-段永平-腾讯.md（统一复盘模板）
+state_at_entry:
+  entry_window: 多年（具体时点未披露，需核实）
+  macro_regime:
+    status: partial
+    summary: 腾讯所处的中国互联网行业，经历了从高速成长到监管规范化的转折。在反垄断与行业整顿压力最大的阶段，市场对平台型互联网公司的前景极度悲观，估值被系统性压缩，龙头也难以幸免。 社交与游戏属于高渗透率、强网络效应的成熟行业，腾讯凭借微信、QQ
+      等社交产品与领先的游戏业务构筑了深厚生态。行业格局高度集中，龙头地位稳固。当外部监管冲击压倒基本面时，往往出现"估值杀过头"的错杀窗口——这与段永平在网易、茅台上的逆向逻辑一脉相承。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 互联网 / 社交与游戏 — 腾讯的核心护城河是"网络效应 + 生态"：微信形成了极强的用户锁定与转换成本，游戏业务具备高毛利与强现金流，广告、支付、云服务构成多层次变现。这类生意符合段永平"高粘性消费生态"的偏好——用户每天都要用，且很难被替代。
+      公开报道提到段永平曾在"反垄断压力最大的时候加仓"腾讯，显示其延续了"好公司遇暂时困难时买入"的框架。但需注意：具体财务数据（营收、利润、毛利率、ROE）与建仓细节缺乏公开一手来源，本节为框架性还原，需核实原文。
+  forced_sellers: 腾讯所处的中国互联网行业，经历了从高速成长到监管规范化的转折。在反垄断与行业整顿压力最大的阶段，市场对平台型互联网公司的前景极度悲观，估值被系统性压缩，龙头也难以幸免。 社交与游戏属于高渗透率、强网络效应的成熟行业，腾讯凭借微信、QQ
+    等社交产品与领先的游戏业务构筑了深厚生态。行业格局高度集中，龙头地位稳固。当外部监管冲击压倒基本面时，往往出现"估值杀过头…
+  micro_facts:
+    entry_window_overview:
+      value: 多年（具体时点未披露，需核实）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 05-段永平-腾讯.md
+      note: null
+    industry_and_position_t0:
+      value: 互联网 / 社交与游戏
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 腾讯的核心护城河是"网络效应 + 生态"：微信形成了极强的用户锁定与转换成本，游戏业务具备高毛利与强现金流，广告、支付、云服务构成多层次变现。这类生意符合段永平"高粘性消费生态"的偏好——用户每天都要用，且很难被替代。
+        公开报道提到段永平曾在"反垄断压力最大的时候加仓"腾讯，显示其延续了"好公司遇暂时困难时买入"的框架。但需注意：具体财务数据（营收、利润、…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：监管风暴下，市场担心平台经济"黄金时代结束"，游戏版号、反垄断、增长放缓三重压制，"鬼故事"是"互联网龙头不再增长"。'
+  non_consensus_thesis: '**：①业绩预期差——市场线性外推监管冲击，段永平看生态变现韧性；②久期预期差——市场看政策周期，段永平看十年维度；③证伪预期差——"监管摧毁龙头"被后续业绩证伪。此为框架性推断，具体需核实。'
+  ground_truth_check: 监管冲击是"改变商业模式"还是"仅压低估值"？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑仍是"买股票就是买公司"——用好生意的长期价值对抗短期政策恐慌。安全边际来自生态护城河与低估值。具体建仓时间、均价、仓位未见公开披露，需核实。 **持有期跟踪**：最大考验是反垄断压力期的持续悲观，能否"拿得住"取决于对生意的理解深度。公开信息未披露其具体加减仓节奏。
+    **卖出退出**：未见清仓披露，估算为长期持有。因缺乏数据，卖后复盘从略。'
+  upside_convexity: '**当时市场预期**：监管风暴下，市场担心平台经济"黄金时代结束"，游戏版号、反垄断、增长放缓三重压制，"鬼故事"是"互联网龙头不再增长"。 **核心预期差**：①业绩预期差——市场线性外推监管冲击，段永平看生态变现韧性；②久期预期差——市场看政策周期，段永平看十年维度；③证伪预期差——"监管摧毁龙头"被后续业绩证伪。此为框架性推断，具体需核实。'
+  position_sizing:
+    value: 未披露
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 05-段永平-腾讯.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 多年（需核实）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 多年（具体时点未披露，需核实） | 退出: 未见清仓披露（估算为长期持有）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：未见清仓披露，估算为长期持有。因缺乏数据，卖后复盘从略。
+  return_summary:
+    value: 未披露（需核实，勿轻信网络口径）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 05-段永平-腾讯.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2018_tencent_chk_1
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 危机逆向
+  - crisis_mispricing
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 监管冲击是"改变商业模式"还是"仅压低估值"？
+  falsification_signal: 对照检验不满足：监管冲击是"改变商业模式"还是"仅压低估值"？
+- id: duan_2018_tencent_chk_2
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 危机逆向
+  - crisis_mispricing
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 用户是否高频使用、难以替代（网络效应/转换成本）？
+  falsification_signal: 对照检验不满足：用户是否高频使用、难以替代（网络效应/转换成本）？
+- id: duan_2018_tencent_chk_3
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 危机逆向
+  - crisis_mispricing
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 是否有公开一手数据支撑（而非仅凭传言）？
+  falsification_signal: 对照检验不满足：是否有公开一手数据支撑（而非仅凭传言）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：互联网 / 社交与游戏】背景：腾讯所处的中国互联网行业，经历了从高速成长到监管规范化的转折。在反垄断与行业整顿压力最大的阶段，市场对平台型互联网公司的前景极度悲观，估值被系统性压缩，龙头也难以幸免。
+  社交与游戏属于高渗透率、强网络效应的成熟行业，腾讯凭借微信、QQ 等社交产品与领先的游戏业务构筑了深厚生态。行业格局高度集中，龙头地位稳固。当外部监管冲击压倒基本面时，往往出现"估值杀过头… 市场当时共识：**当时市场预期**：监管风暴下，市场担心平台经济"黄金时代结束"，游戏版号、反垄断、增长放缓三重压制，"鬼故事"是"互联网龙头不再增长"。
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 互联网 / 社交与游戏
+raw_tags_zh:
+- 护城河成长
+- 危机逆向
+- 生态消费品
+mindset_summary: '**思维模型**：强网络效应的生态生意，短期监管冲击往往不改长期价值；"懂生意"是逆向加仓的前提。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 受监管压制的高增长股
+  master_anchor: 高粘性生态消费品
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 按政策风险给低 PE
+  master_anchor: 生态现金流长期折现
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 监管政策、短期增速
+  master_anchor: 用户锁定、变现韧性
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/05-段永平-腾讯.md

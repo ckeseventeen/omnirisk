@@ -1,0 +1,156 @@
+case_id: taleb_option_bleed_cost
+title: 塔勒布 × 权利金磨损（长期）："三年不开张，开张吃三年"的策略代价
+investor: nassim_taleb
+asset:
+  name: 尾部风险对冲"保险"头寸（深度虚值期权等）+ 其余被动配置
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 策略代价案例
+  outcome_class: mixed
+  capital_constraint: 仓位与资金约束：常态仅约 3%–3.5% 仓位买尾部保险（另口径 1%、80/20 杠铃），其余被动
+  scope_note: 入库自 塔勒布/08-塔勒布-权利金磨损.md（统一复盘模板）
+state_at_entry:
+  entry_window: 长期常态配置（Empirica 1999 起，Universa 2007 起）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：从 1999 年 Empirica 到 2007 年 Universa，市场经历了互联网泡沫、9·11、次贷危机、欧债危机、2015 闪崩、2020 疫情——极端事件频发但间隔不均。在事件之间的漫长平静期，低波动与牛市让尾部保险显得多余。
+      **渗透率与工具空间**：尾部对冲策略从极少数派（Empirica 时期）逐步 institutionalized（Universa 时期）。摩根大通数据显示，购买尾部保险的资产从雷曼倒闭前不足 5 亿美元增至
+      2011 年约 380 亿美元——策略从"异类"变为一类机构配置。 **竞争格局与情绪**：多数对冲基金追求夏普比率、平滑净值，通过分散降低波动；塔勒布/斯皮茨纳格尔批判 MPT"降低波动率不等于降低风险"，主张用小额成本买"巨灾保险"。在牛市中，…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险 / 杠铃策略 — 本案例为策略整体复盘，"地利"体现为结构性设计： - **工具本质**：杠铃策略——大部分资产（约 96%–97%）配置于安全/被动资产，小部分（约 3%–3.5%）买尾部保险；损失封顶、收益开放。
+      - **结构优势**：无杠杆 + 长期限，使策略能"熬"过多年损耗而不被迫平仓——这正是它与 LTCM、阿里式杠杆失败的本质区别（见"杠杆与期限决定结果"）。 - **关键财务剖析**：Empirica 2000
+      +57%、2001 -8…
+  forced_sellers: '**宏观环境**：从 1999 年 Empirica 到 2007 年 Universa，市场经历了互联网泡沫、9·11、次贷危机、欧债危机、2015 闪崩、2020 疫情——极端事件频发但间隔不均。在事件之间的漫长平静期，低波动与牛市让尾部保险显得多余。
+    **渗透率与工具空间**：尾部对冲策略从极少数派（Empirica 时期）逐步 institutio…'
+  micro_facts:
+    entry_window_overview:
+      value: 长期常态配置（Empirica 1999 起，Universa 2007 起）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 08-塔勒布-权利金磨损.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险 / 杠铃策略
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为策略整体复盘，"地利"体现为结构性设计： - **工具本质**：杠铃策略——大部分资产（约 96%–97%）配置于安全/被动资产，小部分（约 3%–3.5%）买尾部保险；损失封顶、收益开放。
+        - **结构优势**：无杠杆 + 长期限，使策略能"熬"过多年损耗而不被迫平仓——这正是它与 LTCM、阿里式杠杆失败的本质区别（见"杠杆与期限决定结果"）。…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流相信"买入并持有 + 分散化 + 追求夏普比率"是正道；尾部保险被视为拖累收益的"浪费"，长期跑输就会被赎回。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：主流相信"买入并持有 + 分散化 + 追求夏普比率"是正道；尾部保险被视为拖累收益的"浪费"，长期跑输就会被赎回。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场看年度跑输，忽视长期复合年化约 11.5% 已跑赢标普约 7.9%。 2. **久期预期差**：市场按年考核，策略按"事件周期 + 长期限"运作——容忍多年无反馈。
+    3. **证伪/反转预期差**：每次危机（2008、2020）都证伪"分散化足以抗风险"，凸显尾部保险的必要性。'
+  ground_truth_check: 成本是否小额且损失封顶：保险成本是否仅占组合约 3%–3.5%，即使全部归零也不致命？（本例杠铃结构）
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：用约 3%–3.5% 的成本持续买"市场极端下跌保险"，其余被动配置；不预测事件，只在事件来临时让凸性兑现。
+    - **安全边际测算**：损失封顶（权利金），上行开放；杠铃结构保证即使保险全部归零，损失也仅约 3%–3.5%。 - **建仓节奏与仓位逻辑**：机械、持续地小额买入，把"付保费"当固定成本，不因多年无回报而中断。
+    ### 6.2 持有期跟踪（如何拿得住） - **最大回撤与心理考验**：真正的"回撤"是**…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流相信"买入并持有 + 分散化 + 追求夏普比率"是正道；尾部保险被视为拖累收益的"浪费"，长期跑输就会被赎回。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场看年度跑输，忽视长期复合年化约 11.5% 已跑赢标普约 7.9%。 2. **久期预期差**：市场按年考核，策略按"事件周期 + 长期限"运作——容忍多年无反馈。
+    3. **证伪/反转预期差**：…'
+  position_sizing:
+    value: 常态仅约 3%–3.5% 仓位买尾部保险（另口径 1%、80/20 杠铃），其余被动
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 08-塔勒布-权利金磨损.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 跨数十年、事件驱动与常态损耗交替
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 长期常态配置（Empirica 1999 起，Universa 2007 起） | 退出: 无（策略长期滚动，"保险费"持续支付）'
+  exit_type: ongoing
+  exit_reason: 退出（如何落袋为安） - **退出触发条件**：不追求一次性清仓；事件兑现后部分了结，随即恢复常态布局。策略是"永不停止付保费"的永续结构。 - **卖后复盘**：高光案例（2008 >100%、2020
+    单元 3612%）光芒万丈，但真正的成绩单是**长期复合年化约 11.5%**——它来自少数事件覆盖多年成本，而非每年稳定获利。切忌用高光单年推断策略常态。
+  return_summary:
+    value: 成立以来复合年化约 11.5% vs 标普约 7.9%（口径需核实；另口径 2008–2018 约 12.3% vs 7.4%）；代价是多数年份仅承担期权费损耗
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 08-塔勒布-权利金磨损.md
+    note: null
+  failure_taxonomy:
+  - option_theta_bleed_or_timing_mismatch
+reusable_checks:
+- id: taleb_option_bleed_cost_chk_1
+  trigger_tags:
+  - 策略代价案例
+  - 尾部保险
+  - 杠铃策略
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 成本是否小额且损失封顶：保险成本是否仅占组合约 3%–3.5%，即使全部归零也不致命？（本例杠铃结构）
+  falsification_signal: 对照检验不满足：成本是否小额且损失封顶：保险成本是否仅占组合约 3%–3.5%，即使全部归零也不致命？（本例杠铃结构）
+- id: taleb_option_bleed_cost_chk_2
+  trigger_tags:
+  - 策略代价案例
+  - 尾部保险
+  - 杠铃策略
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 资金结构能否"熬"：是否无杠杆、长期限，能承受多年无反馈的支出而不被迫平仓？（对比阿里杠杆失败）
+  falsification_signal: 对照检验不满足：资金结构能否"熬"：是否无杠杆、长期限，能承受多年无反馈的支出而不被迫平仓？（对比阿里杠杆失败）
+- id: taleb_option_bleed_cost_chk_3
+  trigger_tags:
+  - 策略代价案例
+  - 尾部保险
+  - 杠铃策略
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 用长期锚而非单年评价：评价策略应看长期复合年化（约 11.5% vs 标普约 7.9%），而非单月 3612% 或单年跑输——警惕量纲混淆与短期主义。
+  falsification_signal: 对照检验不满足：用长期锚而非单年评价：评价策略应看长期复合年化（约 11.5% vs 标普约 7.9%），而非单月 3612% 或单年跑输——警惕量纲混淆与短期主义。
+relations:
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: lynch_magellan_paradox
+  rationale: 行为税共鸣：即便策略/基金长期正确，普通投资者也常因中途磨损或震荡扛不住而倒在黎明前
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：成立以来复合年化约 11.5% vs 标普约 7.9%（口径需核实；另口径 2008–2018 约 12.3% vs 7.4%）；代价是多数年份仅承担期权费损耗
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险 / 杠铃策略】背景：**宏观环境**：从 1999 年 Empirica 到 2007 年 【某主体】，市场经历了互联网泡沫、9·11、次贷危机、欧债危机、2015
+  闪崩、2020 疫情——极端事件频发但间隔不均。在事件之间的漫长平静期，低波动与牛市让尾部保险显得多余。 **渗透率与工具空间**：尾部对冲策略从极少数派（Empirica 时期）逐步 institutio… 市场当时共识：**当时市场预期（Consensus）**：主流相信"买入并持有
+  + 分散化 + 追求夏普比率"是正道；尾部保险被视为拖累收益的"浪费"，长期跑输就会被赎回。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险 / 杠铃策略
+raw_tags_zh:
+- 策略代价案例
+- 尾部保险
+- 杠铃策略
+- 正凸性
+mindset_summary: '**思维模型提炼**：本笔"策略代价"复盘的核心是**凸性的隐性成本与心理纪律**。关键洞察：尾部策略的正期望来自"损失有限、收益开放"，但代价是大多数年份只亏权利金、长期跑输——"三年不开张，开张吃三年"。决定成败的往往不是判断，而是**工具与期限**：无杠杆
+  + 长期限才能熬到兑现；一旦加杠杆或期限错配（如阿里、伯里 2023 的看跌期权），正确的判断也会因时间价值磨损或强平而失败。真正难点不是认知，而是能否连续多年承受无反馈的小额支出。 ### 可复用'
+pricing_anchor_table:
+- dimension: 目标函数
+  market_anchor: 最大化夏普比率、平滑净值
+  master_anchor: 最大化长期复合增长、避免大回撤
+  headers: 维度 | 市场当时的定价锚 | 塔勒布重构的定价锚
+- dimension: 风险观
+  market_anchor: 波动率=风险
+  master_anchor: 巨额永久损失=风险（波动税）
+  headers: 维度 | 市场当时的定价锚 | 塔勒布重构的定价锚
+- dimension: 持有结构
+  market_anchor: 分散 + 杠杆优化
+  master_anchor: 杠铃：安全端 + 小额凸性端
+  headers: 维度 | 市场当时的定价锚 | 塔勒布重构的定价锚
+- dimension: 结论
+  market_anchor: 尾部保险浪费钱
+  master_anchor: 尾部保险是必要成本
+  headers: 维度 | 市场当时的定价锚 | 塔勒布重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/08-塔勒布-权利金磨损.md

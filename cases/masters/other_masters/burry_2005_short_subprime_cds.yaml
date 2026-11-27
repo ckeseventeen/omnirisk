@@ -1,0 +1,138 @@
+case_id: burry_2005_short_subprime_cds
+title: 伯里 × 做空次贷（2005）：从说明书里挖出的次贷真相
+investor: michael_burry
+asset:
+  name: 次级抵押贷款支持证券（MBS/CDO）及其 CDS（信用违约互换）
+  ticker: MBS
+  market: US
+  instrument: cds_credit_short
+meta:
+  era_stage: 经典做空
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：以约 6 亿美元规模建仓（另有 5 亿口径）
+  scope_note: 入库自 其他大师/14-伯里-做空次贷-2005.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2005 年（开始买入 CDS 做空次贷）
+  macro_regime:
+    status: partial
+    summary: 2000 年代初，美国房价持续上涨，"房价永不会全国性下跌"成为市场信仰。次级贷款（面向信用较差借款人）规模迅速膨胀，通过资产证券化（MBS/CDO）层层打包，风险被评级机构贴上 AAA 标签后销往全球。可调利率房贷（ARM）在初期低息吸引借款人，但利率重置后月供大幅上升。
+      伯里在 2004 年前后逐页阅读数百份证券化说明书，发现了一个被忽视的细节：大量次级贷款在 2007 年前后集中触发利率重置，而借款人收入根本无法覆盖重置后的月供——违约潮几乎是数学上的必然。于是他通过 CDS
+      建立空头，赌这些证券会违约。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: early_s_curve
+    note: 住房金融 / 结构化信贷衍生品 — - **市场地位与话语权**：MBS/CDO 是全球金融体系的核心资产，评级机构赋予其高评级，银行大量持有。 - **商业模式与结构**：分层（tranche）结构将风险掩盖，CDO
+      的复杂嵌套使投资者难以看清底层资产质量。 - **当时财务与质量**：底层是次级借款人的可调利率房贷，信用差、重置风险高，却被包装成高评级证券。 - **核心矛盾 / 危机**：利率重置时间点与借款人偿付能力的错配，是伯里发现的"定时炸弹"。
+  forced_sellers: 2000 年代初，美国房价持续上涨，"房价永不会全国性下跌"成为市场信仰。次级贷款（面向信用较差借款人）规模迅速膨胀，通过资产证券化（MBS/CDO）层层打包，风险被评级机构贴上 AAA
+    标签后销往全球。可调利率房贷（ARM）在初期低息吸引借款人，但利率重置后月供大幅上升。 伯里在 2004 年前后逐页阅读数百份证券化说明书，发现了一个被忽视的细节：大量次…
+  micro_facts:
+    entry_window_overview:
+      value: 2005 年（开始买入 CDS 做空次贷）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 14-伯里-做空次贷-2005.md
+      note: null
+    industry_and_position_t0:
+      value: 住房金融 / 结构化信贷衍生品
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：MBS/CDO 是全球金融体系的核心资产，评级机构赋予其高评级，银行大量持有。 - **商业模式与结构**：分层（tranche）结构将风险掩盖，CDO 的复杂嵌套使投资者难以看清底层资产质量。
+        - **当时财务与质量**：底层是次级借款人的可调利率房贷，信用差、重置风险高，却被包装成高评级证券。 - **核心矛盾 / 危机*…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流相信房价不会全国性下跌、证券化分散了风险、AAA 评级可靠。做空次贷被视为"看空美国"的异端。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场用历史低违约率外推未来，忽视了利率重置的结构性冲击。 2. **久期预期差**：CDS 无到期日，让伯里能"熬"到违约潮兑现，而期权类工具会因时间价值损耗失败（见
+    2023 年案例）。 3. **证伪/反转预期差**：伯里通过一手数据发现了市场盲点，在共识最一致时建立逆向头寸。
+  ground_truth_check: 底层资产可核查：能否穿透层层包装，直接检验底层资产的质量与现金流假设。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"利率重置 → 次级借款人违约 → 次贷证券暴跌 → CDS 获利"。安全边际来自 CDS 定价极低（市场认为违约概率小）与违约的数学必然性。伯里以约
+    6 亿美元规模逐步建仓 CDS。 **持有期跟踪**：2005-2006 年市场仍繁荣，CDS 头寸一度浮亏，投资人施压质疑。伯里坚持基于数据的判断，继续持有。2007 年次级贷款机构相继破产，违约潮爆发，CDS 价值暴涨。
+    **卖出退出**：2007 年基金赚约 7.5 亿美元。但 2008 年 4 月，因投资人无法承…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流相信房价不会全国性下跌、证券化分散了风险、AAA 评级可靠。做空次贷被视为"看空美国"的异端。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：市场用历史低违约率外推未来，忽视了利率重置的结构性冲击。 2. **久期预期差**：CDS 无到期日，让伯里能"熬"到违约潮兑现，而期权类工具会因时间价值损耗失败（见
+    202…'
+  position_sizing:
+    value: 以约 6 亿美元规模建仓（另有 5 亿口径）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 14-伯里-做空次贷-2005.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 2~3 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2005 年（开始买入 CDS 做空次贷） | 退出: 2008-04（清盘 Scion，被投资人逼着过早平仓）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：2007 年基金赚约 7.5 亿美元。但 2008 年 4 月，因投资人无法承受波动与赎回压力，伯里被迫清盘 Scion。他后来自评"被投资人逼着过早平仓"——尽管已获利丰厚，但相对危机的全面爆发仍属提前离场。
+  return_summary:
+    value: 2007 年赚约 7.5 亿美元（另有 5 亿口径）；基金回报翻倍以上
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 14-伯里-做空次贷-2005.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: burry_2005_short_subprime_cds_chk_1
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信息优势
+  - 信用衍生品
+  - michael_burry
+  audit_question: 底层资产可核查：能否穿透层层包装，直接检验底层资产的质量与现金流假设。
+  falsification_signal: 对照检验不满足：底层资产可核查：能否穿透层层包装，直接检验底层资产的质量与现金流假设。
+- id: burry_2005_short_subprime_cds_chk_2
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信息优势
+  - 信用衍生品
+  - michael_burry
+  audit_question: 时间错配信号：利率重置/到期高峰与偿付能力是否存在结构性错配。
+  falsification_signal: 对照检验不满足：时间错配信号：利率重置/到期高峰与偿付能力是否存在结构性错配。
+- id: burry_2005_short_subprime_cds_chk_3
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信息优势
+  - 信用衍生品
+  - michael_burry
+  audit_question: 工具期限匹配：做空工具的期限是否覆盖催化剂兑现的时间（无到期日的 CDS 优于有到期日的期权）。
+  falsification_signal: 对照检验不满足：工具期限匹配：做空工具的期限是否覆盖催化剂兑现的时间（无到期日的 CDS 优于有到期日的期权）。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：2007 年赚约 7.5 亿美元（另有 5 亿口径）；基金回报翻倍以上
+blind_prompt_hint: 【所属行业：住房金融 / 结构化信贷衍生品】背景：2000 年代初，美国房价持续上涨，"房价永不会全国性下跌"成为市场信仰。次级贷款（面向信用较差借款人）规模迅速膨胀，通过资产证券化（【某主体】/【某主体】）层层打包，风险被评级机构贴上
+  AAA 标签后销往全球。可调利率房贷（ARM）在初期低息吸引借款人，但利率重置后月供大幅上升。 【某主体】在 2004 年前后逐页阅读数百份证券化说明书，发现了一个被忽视的细节：大量次… 市场当时共识：**当时市场预期（Consensus）**：主流相信房价不会全国性下跌、证券化分散了风险、AAA
+  评级可靠。做空次贷被视为"看空美国"的异端。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 住房金融 / 结构化信贷衍生品
+raw_tags_zh:
+- 经典做空
+- 信息优势
+- 信用衍生品
+mindset_summary: '**思维模型**：伯里展示了"信息优势 + 合适工具"的威力——他通过逐一核查一手数据发现了市场的系统性错误，并用 CDS 这一"无到期日"的工具等待证伪。这也印证了一个关键原则：正确的判断需要用能"活到兑现那天"的工具来持有，否则会被时间价值或赎回压力击败。
+  **可复用'
+pricing_anchor_table:
+- dimension: 次贷证券
+  market_anchor: 高评级、风险分散的安全资产
+  master_anchor: 底层资产质量差、利率重置必违约的定时炸弹
+  headers: 维度 | 市场当时的定价锚 | 伯里重构的定价锚
+- dimension: 分析方法
+  market_anchor: 依赖评级机构与历史违约率
+  master_anchor: 逐份说明书核查底层贷款条款与重置时间
+  headers: 维度 | 市场当时的定价锚 | 伯里重构的定价锚
+- dimension: 做空工具
+  market_anchor: '-'
+  master_anchor: CDS（无到期日，可长期持有等待证伪）
+  headers: 维度 | 市场当时的定价锚 | 伯里重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/14-伯里-做空次贷-2005.md

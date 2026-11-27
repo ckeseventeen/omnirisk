@@ -1,0 +1,131 @@
+case_id: duan_2025_nvidia
+title: 段永平 × 英伟达（2025）：不看空却减持——一场被误读的仓位管理
+investor: duan_yongping
+asset:
+  name: 英伟达 NVDA.O
+  ticker: NVDA.O
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 争议持仓
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：未披露
+  scope_note: 入库自 段永平/09-段永平-英伟达-2025.md（统一复盘模板）
+state_at_entry:
+  entry_window: 具体时点需核实（近期持仓）
+  macro_regime:
+    status: partial
+    summary: 2024-2025 年，生成式 AI 浪潮推动算力需求爆发，英伟达凭借 GPU 与 CUDA 生态成为 AI 算力绝对龙头，业绩与股价高速增长，市场情绪一度狂热。 半导体行业处于渗透率爆发的加速期，英伟达在
+      AI 加速芯片市场份额遥遥领先，护城河来自"硬件 + 软件生态 + 开发者锁定"。但高估值也意味着高波动预期，任何风吹草动都会引发争议——这正是段永平减持被放大的背景。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 半导体 / AI 算力 — 英伟达的护城河是典型的"生态型"：GPU 性能领先、CUDA 软件生态粘性与开发者网络效应构成强转换成本，使其在 AI 算力市场占据垄断性份额。盈利能力极强，毛利率与净利率处于高位，现金流充裕。
+      对段永平而言，英伟达符合"高粘性生态"的偏好，但估值高企意味着安全边际依赖对未来的持续高增长假设。这也是他"不看空但暂时不加码"的 subtle 之处——认可生意，但对价格保持克制。
+  forced_sellers: 2024-2025 年，生成式 AI 浪潮推动算力需求爆发，英伟达凭借 GPU 与 CUDA 生态成为 AI 算力绝对龙头，业绩与股价高速增长，市场情绪一度狂热。 半导体行业处于渗透率爆发的加速期，英伟达在
+    AI 加速芯片市场份额遥遥领先，护城河来自"硬件 + 软件生态 + 开发者锁定"。但高估值也意味着高波动预期，任何风吹草动都会引发争议——这正是段永平…
+  micro_facts:
+    entry_window_overview:
+      value: 具体时点需核实（近期持仓）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 09-段永平-英伟达-2025.md
+      note: null
+    industry_and_position_t0:
+      value: 半导体 / AI 算力
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 英伟达的护城河是典型的"生态型"：GPU 性能领先、CUDA 软件生态粘性与开发者网络效应构成强转换成本，使其在 AI 算力市场占据垄断性份额。盈利能力极强，毛利率与净利率处于高位，现金流充裕。 对段永平而言，英伟达符合"高粘性生态"的偏好，但估值高企意味着安全边际依赖对未来的持续高增长假设。这也是他"不看空但暂时不加码"的
+        subtle 之处——认可生意…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：AI 浪潮下市场极度乐观，英伟达被视为"确定性最高的成长股"，"鬼故事"是估值泡沫与需求见顶。'
+  non_consensus_thesis: '**：此案的特殊之处在于"预期差"并非来自对公司判断的分歧，而是来自**时间线误读**——13F 披露有 45 天滞后期，减持实际发生在 9 月底以前，而黄仁勋 11 月离任是后来的事，不能用后来的风波解释此前的卖出。市场把"不看空"与"减持"对立起来，实则二者并不矛盾。'
+  ground_truth_check: 减持是主动观点改变，还是卖 put 被行权/仓位再平衡所致？
+payoff_structure:
+  downside_protection: '**买入执行**：具体建仓时点与均价需核实。从结果看，H&H 在 2025Q2 持有约 628 万股（需核实）。 **持有期跟踪**：最大考验是高估值下的波动与"是否追高"的纪律。段永平选择用期权（卖
+    put）方式参与——这本身是一种控制成本与仓位的手法。 **卖出退出**：2025Q3 减持至约 232 万股，环比减少 396 万股（约 -63%，仍未验证）。关键在于：其中**至少一部分源于卖出的 put 被行权**（被
+    call 走），而非单纯看空。减持发生在 9 月底以前，与 11 月黄仁勋离任无关。 **…'
+  upside_convexity: '**当时市场预期**：AI 浪潮下市场极度乐观，英伟达被视为"确定性最高的成长股"，"鬼故事"是估值泡沫与需求见顶。 **核心预期差**：此案的特殊之处在于"预期差"并非来自对公司判断的分歧，而是来自**时间线误读**——13F
+    披露有 45 天滞后期，减持实际发生在 9 月底以前，而黄仁勋 11 月离任是后来的事，不能用后来的风波解释此前的卖出。市场把"不看空"与"减持"对立起来，实则二者并不矛盾。'
+  position_sizing:
+    value: 未披露
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 09-段永平-英伟达-2025.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 数季度（近期，仍未验证）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 具体时点需核实（近期持仓） | 退出: 未退出（减持后仍持有约 232 万股，仍未验证）'
+  exit_type: permanent_hold
+  exit_reason: 的 put 被行权**（被 call 走），而非单纯看空。减持发生在 9 月底以前，与 11 月黄仁勋离任无关。 **卖后复盘**：黄仁勋离任后，段永平先说短期对生意不会有影响、几年后要看能否找到好
+    CEO；随后表态"不看空，但暂时也不加码了……不过，我会把前段时间被 call 走的部分买回来"。这说明减持属仓位/期权管理，不等于看空——舆论的"不看空但减持"调侃，源于对时间线的误读。
+  return_summary:
+    value: 未披露；减持引发"不看空但减持"争议
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 09-段永平-英伟达-2025.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2025_nvidia_chk_1
+  trigger_tags:
+  - 争议持仓
+  - 仓位管理
+  - 期权策略
+  - duan_yongping
+  audit_question: 减持是主动观点改变，还是卖 put 被行权/仓位再平衡所致？
+  falsification_signal: 对照检验不满足：减持是主动观点改变，还是卖 put 被行权/仓位再平衡所致？
+- id: duan_2025_nvidia_chk_2
+  trigger_tags:
+  - 争议持仓
+  - 仓位管理
+  - 期权策略
+  - duan_yongping
+  audit_question: 13F 披露的滞后期是否会让我把后来的事件错误归因到此前操作？
+  falsification_signal: 对照检验不满足：13F 披露的滞后期是否会让我把后来的事件错误归因到此前操作？
+- id: duan_2025_nvidia_chk_3
+  trigger_tags:
+  - 争议持仓
+  - 仓位管理
+  - 期权策略
+  - duan_yongping
+  audit_question: 近期数据是否有公开一手披露佐证（仍未验证的数据需打折）？
+  falsification_signal: 对照检验不满足：近期数据是否有公开一手披露佐证（仍未验证的数据需打折）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：半导体 / AI 算力】背景：2024-2025 年，生成式 AI 浪潮推动算力需求爆发，【某主体】凭借 GPU 与 CUDA 生态成为 AI 算力绝对龙头，业绩与股价高速增长，市场情绪一度狂热。
+  半导体行业处于渗透率爆发的加速期，【某主体】在 AI 加速芯片市场份额遥遥领先，护城河来自"硬件 + 软件生态 + 开发者锁定"。但高估值也意味着高波动预期，任何风吹草动都会引发争议——这正是【某主体】… 市场当时共识：**当时市场预期**：AI
+  浪潮下市场极度乐观，【某主体】被视为"确定性最高的成长股"，"鬼故事"是估值泡沫与需求见顶。 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 半导体 / AI 算力
+raw_tags_zh:
+- 争议持仓
+- 仓位管理
+- 期权策略
+mindset_summary: '**思维模型**：仓位变动 ≠ 观点变化。卖 put 被行权、期权管理、再平衡都可能造成被动减持，不能简单等同于"看空"。读 13F 必须注意其 45 天滞后期与期权影响。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: AI 算力核心资产
+  master_anchor: 认可生意但不追高
+  headers: 定价维度 | 市场当时的定价锚 | 段永平的态度
+- dimension: 估值体系
+  market_anchor: 高增长 PE / 远期贴现
+  master_anchor: '"不看空但暂时不加码"'
+  headers: 定价维度 | 市场当时的定价锚 | 段永平的态度
+- dimension: 关键变量
+  market_anchor: 需求持续性、CEO 变动
+  master_anchor: 看新 CEO 表现、买回被 call 部分
+  headers: 定价维度 | 市场当时的定价锚 | 段永平的态度
+source_doc_path: 大师交易复盘/段永平/09-段永平-英伟达-2025.md

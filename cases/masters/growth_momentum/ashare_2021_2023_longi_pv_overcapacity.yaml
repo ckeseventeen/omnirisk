@@ -1,0 +1,116 @@
+case_id: ashare_2021_2023_longi_pv_overcapacity
+title: A股景气周期 × 隆基绿能（2021–2024）：景气顶点高估值接盘 + 光伏全行业产能过剩的戴维斯双杀
+investor: ashare_cycle_case
+asset:
+  name: 隆基绿能（LONGi，601012.SH）
+  ticker: 601012.SH
+  market: CN
+  instrument: common_equity
+meta:
+  era_stage: A 股制造业景气见顶 / 产能过剩双杀（反面照妖镜）
+  outcome_class: structural_mistake
+  capital_constraint: 警示在热门赛道景气高点重仓接盘、且在产能过剩拐点“装价值投资硬扛”的毁灭性回撤
+  scope_note: 基于隆基绿能 2021–2024 年度报告及 A 股公开行情整理
+state_at_entry:
+  entry_window: 2021 年下半年（2021-11-01 股价创不复权历史新高 103.3 元，总市值超 5,400 亿元）
+  macro_regime:
+    status: verified
+    summary: 2021 年“碳中和 / 双碳”成为 A 股最强共识主线，光伏龙头历经数年大涨后估值与机构持仓拥挤度双双登顶。高盈利吸引了全产业链（硅料、硅片、电池、组件）及无数跨界资本疯狂扩产，供给过剩的定时炸弹已在 2021–2022 年高资本开支中埋下。
+    rate_cycle: 2021 末全球通胀抬头，随后海外进入加息周期
+    liquidity_state: A 股赛道基金持仓极度拥挤于新能源/光伏
+    priced_in_frontrun: 市场把“碳中和十年长坡厚雪”一次性线性折现到 5,400 亿市值，完全忽略制造业扩产周期的供给反噬
+  industry_penetration:
+    stage: mature
+    note: 光伏装机需求虽然仍在增长，但供给端产能扩张速度远远超过需求增速，叠加 PERC 向 N 型/BC 技术路线切换引发巨额旧产能减值
+  forced_sellers: 2021 年底建仓时几乎全是狂热追涨的赛道基金与散户，几乎无被迫卖方
+  micro_facts:
+    peak_valuation_2021:
+      value: 2021-11-01 盘中历史高点 103.3 元（不复权，前复权约 73–74 元），总市值超 5,400 亿元
+      tier: primary
+      source: 上交所公开交易行情
+    profit_peak_2022:
+      value: 2021 年营收 809.32 亿 / 归母净利 90.86 亿；2022 年登顶营收 1,289.98 亿 / 归母净利 148.12 亿
+      tier: primary
+      source: 隆基绿能 2021、2022 年年度报告
+    earnings_reversal_2023_2024:
+      value: 2023 年归母净利降至 107.51 亿（-27.4%）；2024 年营收骤降至 825.82 亿（-36.23%），归母净利巨亏 -85.92 亿元
+      tier: primary
+      source: 隆基绿能 2023、2024 年年度报告
+consensus_vs_variant:
+  market_priced_in: 2021 年底全市场共识是“光伏是人类能源革命十年长牛，隆基是全球绝对龙头，每次回调都是上车机会”。
+  non_consensus_thesis: 制造业的宿命是资本开支周期——哪怕终端需求（装机量）持续增长，只要进入壁垒挡不住全行业疯狂扩产、且技术路线迭代让老产线变沉没资产，价格战就会把龙头从年赚 148 亿打成巨亏 86 亿。
+  ground_truth_check: 核查全行业在建工程/扩产计划相对需求增速的倍数、产业链现货价格走势、以及龙头单季度毛利率与存货减值信号。
+payoff_structure:
+  downside_protection: 在 5,400 亿市值与高度拥挤共识下接盘，下行保护极薄；若买入后发现业绩边际转负却误以为“估值跌便宜了”越跌越补，将遭遇惨烈价值陷阱。
+  upside_convexity: 已被前期数年大涨透支；哪怕 2022 年净利继续冲高到 148 亿，股价已提前于 2021-11 见顶一路下行。
+  position_sizing:
+    value: 反面教材：高拥挤景气末段重仓硬扛，市值较最高点缩水近八成
+    tier: primary
+    source: A 股公开市值走势
+outcome_and_failure:
+  holding_years:
+    value: 2021-11 至 2024 历时 3 年深度下行周期
+    tier: primary
+    note: 2022 年业绩创新高但股价已见顶，2023–2024 业绩与股价同步惨烈下杀
+  exit_type: thesis_broken
+  exit_reason: 全产业链产能过剩引发价格战（“开工即亏损”）、旧 PERC 产线与存货计提巨额减值、叠加海外贸易壁垒，从年赚 148 亿沦为年亏 86 亿，市值较巅峰缩水近八成。
+  return_summary:
+    value: 2021-11 历史高点以来市值最大缩水近 80%，2024 年归母净利亏损 85.92 亿元
+    tier: primary
+    source: 隆基绿能 2024 年年度报告及公开行情
+  failure_taxonomy:
+  - overcapacity_reversal
+  - cycle_top_entry_or_overpay
+  - high_pe_bagholding_without_stop
+reusable_checks:
+- id: ashare_longi_peak_chk_1
+  trigger_tags:
+  - growth_momentum
+  - deep_value
+  - overcapacity_reversal
+  - cycle_top_entry_or_overpay
+  - ashare_cycle_case
+  audit_question: 这个热门制造业赛道虽然“长期需求还在涨”，但全行业在建产能与跨界扩产是不是已经远超需求，即将触发价格战？
+  falsification_signal: 行业资本开支增速持续远超终端需求增速，或产品单价与龙头毛利率连续两季下滑
+- id: ashare_longi_peak_chk_2
+  trigger_tags:
+  - growth_momentum
+  - deep_value
+  - overcapacity_reversal
+  - high_pe_bagholding_without_stop
+  - ashare_cycle_case
+  audit_question: 当景气龙头从高位腰斩、表面静态 PE 看起来“只要 10 倍很便宜”时，它的盈利分母是不是正站在周期顶点悬崖边？
+  falsification_signal: 行业景气顶点的高基数盈利即将坍塌（2022 年赚 148 亿 → 2024 年亏 86 亿），导致低 PE 瞬间变负 PE
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: ashare_2019_2021_catl_ev_scurve
+  rationale: A 股制造业成长周期的一体两面：渗透率早期加速赚戴维斯双击，全行业扩产过剩顶点接盘遭戴维斯双杀
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: buffett_2006_conocophillips
+  rationale: 同样错把行业景气顶峰盈利当成常态永久现金流，在周期最繁荣时支付高溢价
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: buffett_2016_pcp
+  rationale: 好公司 + 景气高点估值溢价 + 下游/技术结构逆转，叠加巨额资产减值导致惨重损失
+unverified_notes:
+- 2021-11 历史高点 103.3 元为不复权口径，前复权约 73–74 元，财务数据均取自公司经审计年度报告
+blind_prompt_hint: 【所属行业：A 股高端制造 / 新能源光伏龙头】背景：受益于国家长周期能源转型政策，该全球制造龙头过去 3 年暴涨，总市值突破 5,400 亿，净利润即将突破百亿，公募基金高度重仓，研报一片高呼“十年长坡厚雪”。但与此同时，全行业上市公司与跨界玩家正在疯狂宣布百亿扩产计划，且新一代电池技术路线正在冲击现有主流产线。站在 T0 盲态，你会重仓追买“好行业好龙头”，还是拉响产能过剩与拥挤度警报？
+industry: A股新能源 / 光伏制造
+game_modes:
+- growth_momentum
+- deep_value
+raw_tags_zh:
+- 产能过剩戴维斯双杀
+- 景气顶点接盘
+- 周期高点伪低PE陷阱
+- 制造业技术迭代减值
+mindset_summary: A 股制造业成长股最血腥的教训：“需求长期增长”绝不等于“企业能一直赚钱”。全行业扩产一旦触发供给过剩，哪怕是全球第一龙头，也能在两年内从年赚 148 亿跌成巨亏 86 亿。
+pricing_anchor_table:
+- dimension: 增长假设锚
+  market_anchor: 碳中和十年装机量增长 = 龙头利润永续线性增长
+  master_anchor: 制造业看供给格局：需求增速 < 产能扩张增速 = 价格战与资产减值
+  headers: 维度 | 2021 顶点市场共识 | 红队周期重构锚
+- dimension: 抄底陷阱锚
+  market_anchor: 跌了一半 PE 只剩十几倍，越跌越买抄底白马
+  master_anchor: 周期高点利润不可持续，盈利分母坍塌时静态低 PE 是最毒的陷阱
+  headers: 维度 | 2021 顶点市场共识 | 红队周期重构锚
+source_doc_path: null

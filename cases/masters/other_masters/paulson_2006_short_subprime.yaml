@@ -1,0 +1,142 @@
+case_id: paulson_2006_short_subprime
+title: 保尔森 × 做空次贷（2006）：史上最赚钱的逆向做空
+investor: john_paulson
+asset:
+  name: 次级抵押贷款证券、ABX 指数、CDO 及其 CDS
+  ticker: ABX
+  market: GLOBAL_MACRO
+  instrument: cds_credit_short
+meta:
+  era_stage: 经典做空
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：大规模做空 CDO 组合（具体未公开）
+  scope_note: 入库自 其他大师/16-保尔森-做空次贷-2006.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2006 年（做空 ABX 与次级债）
+  macro_regime:
+    status: partial
+    summary: 2000 年代中期，美国住房市场极度繁荣，次级贷款大行其道，通过 MBS/CDO 层层打包成高评级证券销往全球。到 2006 年，房价见顶、次贷违约率上升，但市场仍沉浸在"房价不会全国性下跌"的信仰中。
+      保尔森在 2005-2006 年敏锐察觉到次贷证券的结构性缺陷，设计做空 ABX 指数（追踪次级房贷证券的指数）与买入 CDS 的策略，并做空相关 CDO。与伯里相似，他的判断起初也遭受质疑与浮亏，但 2007
+      年危机爆发后，做空头寸带来惊人回报。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 住房金融 / 结构化信贷衍生品 — - **市场地位与话语权**：MBS/CDO 是全球金融体系核心资产，评级虚高、规模庞大，做空需要强大的信用与交易对手支持。 - **商业模式与结构**：分层结构掩盖风险，CDO
+      嵌套复杂，市场定价严重错误。 - **当时财务与质量**：底层次级贷款质量差，利率重置与房价下跌双重打击下违约率飙升。 - **核心矛盾 / 危机**：评级虚高与底层资产质量之间的巨大落差，是做空者瞄准的定价错误。
+  forced_sellers: 2000 年代中期，美国住房市场极度繁荣，次级贷款大行其道，通过 MBS/CDO 层层打包成高评级证券销往全球。到 2006 年，房价见顶、次贷违约率上升，但市场仍沉浸在"房价不会全国性下跌"的信仰中。
+    保尔森在 2005-2006 年敏锐察觉到次贷证券的结构性缺陷，设计做空 ABX 指数（追踪次级房贷证券的指数）与买入 CDS 的策略，并做空相关 CDO…
+  micro_facts:
+    entry_window_overview:
+      value: 2006 年（做空 ABX 与次级债）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 16-保尔森-做空次贷-2006.md
+      note: null
+    industry_and_position_t0:
+      value: 住房金融 / 结构化信贷衍生品
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：MBS/CDO 是全球金融体系核心资产，评级虚高、规模庞大，做空需要强大的信用与交易对手支持。 - **商业模式与结构**：分层结构掩盖风险，CDO 嵌套复杂，市场定价严重错误。
+        - **当时财务与质量**：底层次级贷款质量差，利率重置与房价下跌双重打击下违约率飙升。 - **核心矛盾 / 危机**：评级虚高与底层资产质量之间…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场相信房价永涨、证券化分散风险、AAA 评级可靠，做空次贷被视作异端。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场用历史低违约率外推，忽视利率重置与房价下跌的双重冲击。 2. **久期预期差**：通过 CDS
+    与做空指数，保尔森能承担短期浮亏，等待危机兑现。 3. **证伪/反转预期差**：保尔森以详实研究为基础，在共识最一致时逆向重仓，最终被市场彻底验证。
+  ground_truth_check: 定价错误可量化：证券价格与底层资产真实价值的巨大背离，是否可用 CDS/指数直接表达。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"次贷证券定价错误、违约潮必至"。保尔森在 2006 年做空 ABX 指数、买入 CDS、做空 CDO，采取大规模集中押注。安全边际来自证券价格与底层资产价值的巨大背离。
+    **持有期跟踪**：2006 年市场仍繁荣，头寸承受浮亏与投资人质疑，但保尔森坚持研究结论。2007 年次级贷款机构相继破产、ABX 暴跌，做空头寸巨额获利。 **卖出退出**：2007 年第一只基金回报约 +590%、第二只约
+    +350%，全年赚约 120 亿美元；2008 年他进一步做空银行股，再…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场相信房价永涨、证券化分散风险、AAA 评级可靠，做空次贷被视作异端。 **定价逻辑对比**： **核心预期差（Variant Perception）**：
+    1. **业绩/基本面预期差**：市场用历史低违约率外推，忽视利率重置与房价下跌的双重冲击。 2. **久期预期差**：通过 CDS 与做空指数，保尔森能承担短期浮亏，等待危机兑现。 3. **证伪/反转预期差**：保尔森以详实研究为…'
+  position_sizing:
+    value: 大规模做空 CDO 组合（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 16-保尔森-做空次贷-2006.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 2~3 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2006 年（做空 ABX 与次级债） | 退出: 2008-2009（危机中逐步兑现，做空银行延续）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：2007 年第一只基金回报约 +590%、第二只约 +350%，全年赚约 120 亿美元；2008 年他进一步做空银行股，再赚超 80 亿美元。与伯里相比，保尔森规模更大、撑得更久，成为史上最赚钱的对冲基金交易之一。
+  return_summary:
+    value: 2007 第一只基金约 +590%、第二只约 +350%，全年赚约 120 亿美元；2008 做空银行再赚超 80 亿
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 16-保尔森-做空次贷-2006.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: paulson_2006_short_subprime_chk_1
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信用衍生品
+  - 危机 alpha
+  - crisis_mispricing
+  - john_paulson
+  audit_question: 定价错误可量化：证券价格与底层资产真实价值的巨大背离，是否可用 CDS/指数直接表达。
+  falsification_signal: 对照检验不满足：定价错误可量化：证券价格与底层资产真实价值的巨大背离，是否可用 CDS/指数直接表达。
+- id: paulson_2006_short_subprime_chk_2
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信用衍生品
+  - 危机 alpha
+  - crisis_mispricing
+  - john_paulson
+  audit_question: 做空工具与容量：是否能找到流动性足够、可长期持有的做空工具（CDS/指数）。
+  falsification_signal: 对照检验不满足：做空工具与容量：是否能找到流动性足够、可长期持有的做空工具（CDS/指数）。
+- id: paulson_2006_short_subprime_chk_3
+  trigger_tags:
+  - 经典做空
+  - macro_short
+  - 信用衍生品
+  - 危机 alpha
+  - crisis_mispricing
+  - john_paulson
+  audit_question: 抗压与纪律：在头寸浮亏、市场质疑时，是否有基于研究的坚定持有纪律与充足的安全垫。
+  falsification_signal: 对照检验不满足：抗压与纪律：在头寸浮亏、市场质疑时，是否有基于研究的坚定持有纪律与充足的安全垫。
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: burry_2005_short_subprime_cds
+  rationale: 同样利用次贷 CDS 极高非对称赔率（下行封顶保费、上行数倍爆发），保尔森以专设基金结构避开了伯里面临的赎回挤兑
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：住房金融 / 结构化信贷衍生品】背景：2000 年代中期，美国住房市场极度繁荣，次级贷款大行其道，通过 MBS/【某主体】 层层打包成高评级证券销往全球。到 2006 年，房价见顶、次贷违约率上升，但市场仍沉浸在"房价不会全国性下跌"的信仰中。
+  【某主体】在 2005-2006 年敏锐察觉到次贷证券的结构性缺陷，设计做空 【某主体】 【某主体】（追踪次级房贷证券的【某主体】）与买入 【某主体】 的策略，并做空相关 【某主体】… 市场当时共识：**当时市场预期（Consensus）**：市场相信房价永涨、证券化分散风险、AAA
+  评级可靠，做空次贷被视作异端。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 住房金融 / 结构化信贷衍生品
+raw_tags_zh:
+- 经典做空
+- 信用衍生品
+- 危机 alpha
+mindset_summary: '**思维模型**：保尔森与伯里共同证明了"深入一手研究 + 逆向做空 + 能活到兑现的工具"的组合威力。保尔森的过人之处在于：不仅判断正确，还在浮亏期顶住压力、维持仓位，并适时将做空从次贷扩展到银行，放大了危机
+  alpha。 **可复用'
+pricing_anchor_table:
+- dimension: 次贷证券
+  market_anchor: 高评级、低风险的安全资产
+  master_anchor: 底层资产质量差、必然违约的泡沫
+  headers: 维度 | 市场当时的定价锚 | 保尔森重构的定价锚
+- dimension: 分析方法
+  market_anchor: 依赖评级与历史违约率
+  master_anchor: 穿透底层资产检验现金流
+  headers: 维度 | 市场当时的定价锚 | 保尔森重构的定价锚
+- dimension: 做空工具
+  market_anchor: '-'
+  master_anchor: CDS + 做空 ABX 指数，杠杆化押注
+  headers: 维度 | 市场当时的定价锚 | 保尔森重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/16-保尔森-做空次贷-2006.md

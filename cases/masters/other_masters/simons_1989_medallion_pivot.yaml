@@ -1,0 +1,142 @@
+case_id: simons_1989_medallion_pivot
+title: 西蒙斯 × 大奖章基金（1989）：模型失效与浴火重构
+investor: jim_simons
+asset:
+  name: 大奖章基金（Medallion Fund）——全球宏观/期货量化组合
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: quant_stat_arb
+meta:
+  era_stage: 量化失效
+  outcome_class: mixed
+  capital_constraint: 仓位与资金约束：高杠杆、高换手的量化多头/空头组合（具体未公开）
+  scope_note: 入库自 其他大师/12-西蒙斯-大奖章-1989.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1988 年（大奖章基金成立）
+  macro_regime:
+    status: partial
+    summary: 1988 年大奖章基金成立时，西蒙斯已将 RITS 的密码破译经验转化为交易模型。1987 年黑色星期一余波未平，市场波动与体制变化频繁。量化模型擅长从历史数据中寻找统计规律，但其致命弱点是"假设历史会重演"——当市场体制（regime）切换时，基于过往数据训练的模型会迅速失效。
+      1989 年初，市场统计特征发生突变，大奖章依赖的均值回归与短期模式识别信号集体失灵，导致 1~4 月累计亏损约 30%。这是量化交易史上著名的"模型失效"案例。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 量化对冲 / 系统性交易 — - **基金地位与话语权**：大奖章成立初期规模不大，但以高频、量化、系统化交易为特色，与传统主观交易截然不同。 - **商业模式与护城河**：核心是"数据 + 模型 + 算力
+      + 纪律"，靠海量微小优势的重复博弈取胜，护城河在于持续迭代的模型与顶级量化团队。 - **当时财务与业绩**：1989 年初遭遇约 30% 回撤，是基金历史上最严峻的生存危机。 - **核心矛盾 / 危机**：模型的"历史有效性"与"市场体制突变"之间的矛盾…
+  forced_sellers: 1988 年大奖章基金成立时，西蒙斯已将 RITS 的密码破译经验转化为交易模型。1987 年黑色星期一余波未平，市场波动与体制变化频繁。量化模型擅长从历史数据中寻找统计规律，但其致命弱点是"假设历史会重演"——当市场体制（regime）切换时，基于过往数据训练的模型会迅速失效。
+    1989 年初，市场统计特征发生突变，大奖章依赖的均值回归与短期模式识别信号…
+  micro_facts:
+    entry_window_overview:
+      value: 1988 年（大奖章基金成立）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 12-西蒙斯-大奖章-1989.md
+      note: null
+    industry_and_position_t0:
+      value: 量化对冲 / 系统性交易
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **基金地位与话语权**：大奖章成立初期规模不大，但以高频、量化、系统化交易为特色，与传统主观交易截然不同。 - **商业模式与护城河**：核心是"数据 + 模型 + 算力 + 纪律"，靠海量微小优势的重复博弈取胜，护城河在于持续迭代的模型与顶级量化团队。
+        - **当时财务与业绩**：1989 年初遭遇约 30% 回撤，是基金历史上最严峻的生存危机。…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：量化交易当时尚属新兴事物，市场对其稳定性缺乏认知；西蒙斯团队自身也过度相信模型的连续性。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：团队低估了市场体制切换的频率与破坏力。 2. **久期预期差**：短期高杠杆放大了模型失效期的亏损速度。
+    3. **证伪/反转预期差（反向教训）**：模型被市场证伪，但西蒙斯的应对——承认失效、推倒重构——最终转化为长期优势。
+  ground_truth_check: 体制切换监控：模型的滚动有效性指标（如夏普、信号衰减）异常下降时，警惕失效。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"统计规律可通过海量交易转化为稳定收益"。大奖章采用高频、分散、系统化的交易方式，依靠大数定律累积微小优势。 **持有期跟踪**：1989
+    年 1~4 月，市场体制突变导致模型信号集体失真，亏损加速至约 30%。团队经历了严重的自我怀疑，最终在 4 月被迫暂停交易、降杠杆。 **卖出退出**：西蒙斯没有为亏损找借口，而是全面反思并重构模型——清洗数据、引入新变量、加强风控、建立模型
+    ensemble。1990 年新模型上线后，基金获得约 +55.9% 的收益，浴火重生，…'
+  upside_convexity: '**当时市场预期（Consensus）**：量化交易当时尚属新兴事物，市场对其稳定性缺乏认知；西蒙斯团队自身也过度相信模型的连续性。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：团队低估了市场体制切换的频率与破坏力。 2. **久期预期差**：短期高杠杆放大了模型失效期的亏损速度。 3. **证伪/反转预期差（反向教训）**：模型被市场证伪，但西蒙斯的应对——…'
+  position_sizing:
+    value: 高杠杆、高换手的量化多头/空头组合（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-西蒙斯-大奖章-1989.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 长期持续运作
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1988 年（大奖章基金成立） | 退出: 至今持有（基金持续运作，1989 为关键危机节点）'
+  exit_type: ongoing
+  exit_reason: 退出**：西蒙斯没有为亏损找借口，而是全面反思并重构模型——清洗数据、引入新变量、加强风控、建立模型 ensemble。1990 年新模型上线后，基金获得约 +55.9% 的收益，浴火重生，开启了大奖章长达数十年的传奇。
+  return_summary:
+    value: 1989 年 1~4 月模型失效，亏损约 30%，随后重构模型
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-西蒙斯-大奖章-1989.md
+    note: null
+  failure_taxonomy:
+  - thesis_or_timing_error
+reusable_checks:
+- id: simons_1989_medallion_pivot_chk_1
+  trigger_tags:
+  - 量化失效
+  - quant_discipline
+  - 模型重构
+  - 危机反转
+  - crisis_mispricing
+  - jim_simons
+  - thesis_or_timing_error
+  audit_question: 体制切换监控：模型的滚动有效性指标（如夏普、信号衰减）异常下降时，警惕失效。
+  falsification_signal: 对照检验不满足：体制切换监控：模型的滚动有效性指标（如夏普、信号衰减）异常下降时，警惕失效。
+- id: simons_1989_medallion_pivot_chk_2
+  trigger_tags:
+  - 量化失效
+  - quant_discipline
+  - 模型重构
+  - 危机反转
+  - crisis_mispricing
+  - jim_simons
+  - thesis_or_timing_error
+  audit_question: 回撤阈值：设定明确的策略停机线，达到即暂停交易、降杠杆、复盘。
+  falsification_signal: 对照检验不满足：回撤阈值：设定明确的策略停机线，达到即暂停交易、降杠杆、复盘。
+- id: simons_1989_medallion_pivot_chk_3
+  trigger_tags:
+  - 量化失效
+  - quant_discipline
+  - 模型重构
+  - 危机反转
+  - crisis_mispricing
+  - jim_simons
+  - thesis_or_timing_error
+  audit_question: 模型多样性：依赖单一模型族的风险极高，需多模型 ensemble 与动态权重。
+  falsification_signal: 对照检验不满足：模型多样性：依赖单一模型族的风险极高，需多模型 ensemble 与动态权重。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：量化对冲 / 系统性交易】背景：1988 年【某主体】成立时，【某主体】已将 RITS 的密码破译经验转化为交易模型。1987 年黑色星期一余波未平，市场波动与体制变化频繁。量化模型擅长从历史数据中寻找统计规律，但其致命弱点是"假设历史会重演"——当市场体制（regime）切换时，基于过往数据训练的模型会迅速失效。
+  1989 年初，市场统计特征发生突变，大奖章依赖的均值回归与短期模式识别信号… 市场当时共识：**当时市场预期（Consensus）**：量化交易当时尚属新兴事物，市场对其稳定性缺乏认知；【某主体】团队自身也过度相信模型的连续性。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 量化对冲 / 系统性交易
+raw_tags_zh:
+- 量化失效
+- 模型重构
+- 危机反转
+mindset_summary: '**思维模型**：1989 年危机确立了大奖章的核心文化——"模型的价值不在于永远正确，而在于能快速识别失效并迭代"。这种科学的试错精神，加上大数定律与凯利法则的仓位管理，使大奖章成为量化投资的标杆。承认错误并重构，比追求"永远正确的模型"更重要。
+  **可复用'
+pricing_anchor_table:
+- dimension: 市场假设
+  market_anchor: 历史统计规律延续
+  master_anchor: 市场体制会突变，需动态适应
+  headers: 维度 | 模型当时的定价锚 | 危机后重构的定价锚
+- dimension: 交易逻辑
+  market_anchor: 均值回归与短期模式
+  master_anchor: 多模型 ensemble + 严格风控
+  headers: 维度 | 模型当时的定价锚 | 危机后重构的定价锚
+- dimension: 风险观
+  market_anchor: 模型信号即风险度量
+  master_anchor: 模型失效本身是最大风险
+  headers: 维度 | 模型当时的定价锚 | 危机后重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/12-西蒙斯-大奖章-1989.md

@@ -1,0 +1,111 @@
+case_id: oneil_growth_stop_loss_discipline
+title: 威廉·欧奈尔 × 7%–8% 止损铁律与大盘过滤器：高估值成长股为什么绝不能“套牢改长持”？
+investor: william_oneil
+asset:
+  name: 高估值成长动量组合风控铁律（CAN SLIM Stop-Loss & M Filter）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 高估值成长股止损与风控纪律（体系级反面防御教材）
+  outcome_class: mixed
+  capital_constraint: 适用于所有参与高 PE / 高波动成长股的个人与机构账户，严防单笔 -50% 以上致命回撤
+  scope_note: 基于威廉·欧奈尔《笑傲股市》及 1973–1974 / 2000 等熊市复盘统计整理
+state_at_entry:
+  entry_window: 任意高估值成长股入场点（尤其景气切换或大盘见顶阶段）
+  macro_regime:
+    status: verified
+    summary: 在牛市尾声或宏观转紧期（如 1973–1974 滞胀熊市、2000 科网崩盘、2022 加息熊市），高 PE 成长股一旦业绩不及预期或大盘趋势转熊（CAN SLIM 中的 M 失效），平均跌幅往往高达 60%–80%，且大量旧龙头多年甚至永远无法回到前高。
+    rate_cycle: 跨周期适用，重点防御宽松转紧缩的熊市初期
+    liquidity_state: 当大盘出现密集派发日（Distribution Days）时，增量资金撤离
+    priced_in_frontrun: 高估值成长股在买点本身已隐含极高增长预期，几乎没有清算价值底
+  industry_penetration:
+    stage: expanding
+    note: 成长扩张期股票的高弹性是双刃剑：业绩超预期时戴维斯双击，业绩放缓或大盘转熊时戴维斯双杀
+  forced_sellers: 跌破关键趋势后机构调仓与融资盘止损形成瀑布式踩踏
+  micro_facts:
+    hard_stop_rule:
+      value: 买入价下方 7%–8% 无条件止损（零例外原则）
+      tier: primary
+      source: 威廉·欧奈尔《笑傲股市》（How to Make Money in Stocks）
+    math_asymmetry:
+      value: 亏 50% 需要涨 100% 才能回本；亏 75% 需要涨 300% 才能回本
+      tier: primary
+      source: 基础复利数学定理
+    market_direction_filter:
+      value: 大盘趋势（M）决定约 3/4 个股方向；熊市逆势买成长股胜率骤降
+      tier: secondary
+      source: 欧奈尔历史牛熊市场统计口径
+consensus_vs_variant:
+  market_priced_in: 散户买入高估值成长股被套 15% 后普遍心理：“公司这么好，先拿长线当价值投资，等回本就卖。”
+  non_consensus_thesis: 欧奈尔把组合比作花园——赚钱的龙头是鲜花，跌破买点 7%–8% 的股票是杂草；绝大多数人恰恰相反，早早把鲜花摘了（赚 15% 就跑），却天天给杂草浇水（跌了补仓硬扛），最终被单笔 -70% 摧毁。
+  ground_truth_check: 结合 OmniRisk 左脑计算的 stop_touch_prob：如果标的 20 日波动极大导致机械 -8% 极易被日常噪音扫出，则必须【降低仓位至等风险上限】或【只在波动收敛后的精准突破点才用紧止损】，绝不能既重仓又不设退出线。
+payoff_structure:
+  downside_protection: 用极小且可预期的止损磨损（保险费）彻底截断 -50% / -80% 的左尾毁灭风险；大盘进入明确下行状态时大幅降仓。
+  upside_convexity: 通过数学期望值取胜——即使胜率只有 40%–50%，只要亏单限死在 -7%~-10% 而赢单奔跑 +30%~+100%+，长期仍具备强大正期望。
+  position_sizing:
+    value: 单笔止损对总资产净值冲击严格控制在 0.5%–1.5% 以内（高波动资产须自动缩仓）
+    tier: primary
+    source: CAN SLIM 仓位风险预算与 OmniRisk 等风险原则
+outcome_and_failure:
+  holding_years:
+    value: 长期纪律框架（单笔错单持有数天至数周即切断，对单持有数月至数年）
+    tier: primary
+    note: 震荡市存在反复小额止损磨损（whipsaw）的代价
+  exit_type: thesis_broken
+  exit_reason: 纪律本身是“混合代价型”：震荡市频繁止损很痛苦（这也是多数人半途而废的原因），但它是在高估值成长股世界里活过 1973、2000、2022 超级熊市的唯一安全带。
+  return_summary:
+    value: 震荡市承受小额止损磨损，换取彻底规避高估值成长股 -70% 毁灭性深套
+    tier: secondary
+    source: 威廉·欧奈尔体系复盘
+  failure_taxonomy:
+  - high_pe_bagholding_without_stop
+  - whipsaw_bleed_in_choppy_market
+reusable_checks:
+- id: oneil_stop_chk_1
+  trigger_tags:
+  - growth_momentum
+  - trend_swing
+  - stop_loss_discipline
+  - high_pe_bagholding_without_stop
+  - william_oneil
+  audit_question: 你买这只高估值成长股的初衷是吃景气主升，如果买完后跌破止损/结构底线，你能不能保证绝不改口“算了，我改成价值投资长持十年”？
+  falsification_signal: 跌破预设止损或业绩证伪线后拒绝执行，甚至逆势补仓摊平高估值亏损单
+- id: oneil_stop_chk_2
+  trigger_tags:
+  - growth_momentum
+  - whipsaw_bleed_in_choppy_market
+  - stop_loss_discipline
+  - william_oneil
+  audit_question: 结合 OmniRisk 左脑算出的盘中止损触碰率（stop_touch_prob），你当前设的止损位是在“防结构破坏”还是在“给正常波动送筹码”？是否需要先缩轻仓位？
+  falsification_signal: 在 20 日波动极大且非突破买点的位置重仓硬设紧止损，导致连续被洗出或心态失控弃用纪律
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: munger_1973_partnership_drawdown
+  rationale: 深价值 vs 高估值动量的风控分野：高估值成长股没有清算价值托底，绝不能模仿深度价值硬扛 -53% 回撤
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: taleb_option_bleed_cost
+  rationale: 同样需要忍受“常态小额磨损”（权利金/小止损）来购买“避免左尾归零与捕获右尾大鱼”的保险
+unverified_notes:
+- 欧奈尔 7%–8% 止损规则高度依赖“贴近整理形态突破点”买入；若在 A 股高波动中段直接照搬，须与 OmniRisk 左脑 stop_touch_prob 和等风险轻仓联动使用
+blind_prompt_hint: 【所属行业：高估值高波动成长股】背景：你看好一只 40 倍 PE 的景气成长股并建仓，但买入后大盘转弱、该股两周内跌去 10%。此时基本面暂时还没出新财报，研报依然全线唱多。站在 T0 盲态，你会按成长动量铁律先切仓控风险，还是自我安慰“好公司跌了更便宜”继续补仓硬扛？
+industry: 跨行业高估值成长股风控
+game_modes:
+- growth_momentum
+- trend_swing
+raw_tags_zh:
+- 7到8%止损铁律
+- 拔杂草浇鲜花
+- 大盘过滤器M
+- 严禁动量套成价值
+mindset_summary: 高估值成长股不是不能买，而是“买入权”必须用“认错权”去换。没有退出与轻仓纪律的成长股投资，迟早会在一次景气反转中被腰斩出局。
+pricing_anchor_table:
+- dimension: 亏损处理锚
+  market_anchor: 跌了不卖就不算亏，好公司套牢就改长持
+  master_anchor: 买入即设定硬止损/证伪线，把单笔亏损锁死在组合可承受微损内
+  headers: 维度 | 散户常见心理 | 欧奈尔风控纪律
+- dimension: 仓位与波动匹配
+  market_anchor: 凭感觉重仓，随便设个 -15% 止损结果天天被洗
+  master_anchor: 先用等风险尺子缩仓，再按买点结构定止损，兼顾防洗盘与防深套
+  headers: 维度 | 散户常见心理 | 欧奈尔风控纪律
+source_doc_path: null

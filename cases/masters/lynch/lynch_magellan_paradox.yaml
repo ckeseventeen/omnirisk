@@ -1,0 +1,136 @@
+case_id: lynch_magellan_paradox
+title: 彼得·林奇 × 麦哲伦悖论（1977–1990）：基金年化29%，为何多数持有人没赚到钱
+investor: peter_lynch
+asset:
+  name: 麦哲伦基金（Magellan Fund）本身
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 行为
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：不适用（基金规模从约1800万→约140亿美元）
+  scope_note: 入库自 林奇/24-林奇-麦哲伦悖论.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1977（林奇接手麦哲伦）
+  macro_regime:
+    status: partial
+    summary: 1977–1990年，美国资本市场经历了一轮长牛与数次剧烈回调。林奇执掌的麦哲伦基金在此期间取得年化约29.2%的惊人回报，13年增值约29倍，规模从约1800万美元膨胀到约140亿美元，成为全球最大共同基金。宏观上，1980年代利率下行、经济复苏、股市长期向好，为主动选股提供了丰沃土壤；1987年"黑色星期一"则是罕见的极端冲击。行业层面，共同基金开始走入寻常百姓家，"投资你了解的东西"的理念让数百万普通人入场。然而，正是在这轮史诗级行情中，出现了一个反直觉的现象：基金本身业绩惊人，多数持有人的实际收益却远低于此——这正是"麦哲伦悖论"的时代背景。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 公募基金 / 投资行为与机制 — 麦哲伦悖论的本质，是**时间加权收益率（基金净值年化）与资金加权收益率（持有人实际到手回报）的严重割裂**。基金净值年化约29.2%是"时间加权"的——假设一开始投入并一动不动；但真实持有人的钱是"资金加权"的——他们在基金大涨后大量涌入、在回调后恐慌赎回，系统性地高买低卖。林奇本人估算，普通持有人的年化收益仅约7%（1万美元→约2.5万美元），甚至富达内部分析显示平均投资人收益更低、部分为负（口径差异极大）。资金总是"在上涨后涌入、…
+  forced_sellers: 1977–1990年，美国资本市场经历了一轮长牛与数次剧烈回调。林奇执掌的麦哲伦基金在此期间取得年化约29.2%的惊人回报，13年增值约29倍，规模从约1800万美元膨胀到约140亿美元，成为全球最大共同基金。宏观上，1980年代利率下行、经济复苏、股市长期向好，为主动选股提供了丰沃土壤；1987年"黑色星期一"则是罕见的极端冲击。行业层面，共同基金开始走…
+  micro_facts:
+    entry_window_overview:
+      value: 1977（林奇接手麦哲伦）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 24-林奇-麦哲伦悖论.md
+      note: null
+    industry_and_position_t0:
+      value: 公募基金 / 投资行为与机制
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 麦哲伦悖论的本质，是**时间加权收益率（基金净值年化）与资金加权收益率（持有人实际到手回报）的严重割裂**。基金净值年化约29.2%是"时间加权"的——假设一开始投入并一动不动；但真实持有人的钱是"资金加权"的——他们在基金大涨后大量涌入、在回调后恐慌赎回，系统性地高买低卖。林奇本人估算，普通持有人的年化收益仅约7%（1万美元→约2.5万美元），甚至富达内…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：投资者把"基金历史业绩好"等同于"我买入就能赚29%"，追逐明星基金、把过往业绩当作未来保证。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：持有人以为"买明星基金=复制29%"，实际因择时错误大幅偏离。 - **久期预期差**：持有人持有期限太短，错失长期复利——复利需要"不动"的时间。
+    - **证伪/反转预期差**：1987年暴跌是反转点——理性的做法是逐步减仓而非恐慌清仓，多数人却反着做。
+  ground_truth_check: 我的收益是时间加权还是资金加权？是否因择时严重偏离？
+payoff_structure:
+  downside_protection: '**买入/持有执行**：林奇的核心逻辑始终围绕公司基本面选股，而非预测市场。1987-10-19"黑色星期一"，麦哲伦单日净值-18%、约20亿美元蒸发。面对巨额赎回压力，林奇被迫卖出部分股票，但他反复强调"不要恐慌全部抛出，应逐步减持"——他本人逐步减仓而非清仓，判断依据是"当时上市企业基本面健康、业绩好、资产负债表没问题"。
+    **持有期跟踪与验证**：1988年市场反弹超23%、林奇全年仍取得正收益，验证了"不恐慌、看基本面"的正确性。他把股市下跌比作"明尼苏达州的寒冬"——平常且终将过去。 **卖出/悖论复…'
+  upside_convexity: '**当时市场预期（Consensus）**：投资者把"基金历史业绩好"等同于"我买入就能赚29%"，追逐明星基金、把过往业绩当作未来保证。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：持有人以为"买明星基金=复制29%"，实际因择时错误大幅偏离。 - **久期预期差**：持有人持有期限太短，错失长期复利——复利需要"不动"的时间…'
+  position_sizing:
+    value: 不适用（基金规模从约1800万→约140亿美元）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 24-林奇-麦哲伦悖论.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 13年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1977（林奇接手麦哲伦） | 退出: 1990（林奇46岁退休）'
+  exit_type: thesis_broken
+  exit_reason: /悖论复盘**：真正的悖论在于持有人——他们在1987年恐慌赎回、错过了随后的反弹，完美演绎"高买低卖"。林奇退休后复盘：基金的29%与持有人的7%（或更低）是两个数字，决定差异的不是选股，而是持有纪律与资金流向。**"何时买、何时卖，可能比选了什么更重要。"**
+  return_summary:
+    value: 基金年化约29.2%，13年约29倍；但平均持有人收益远低于此（约7%甚至为负，口径不一）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 24-林奇-麦哲伦悖论.md
+    note: null
+  failure_taxonomy:
+  - investor_behavior_gap
+reusable_checks:
+- id: lynch_magellan_paradox_chk_1
+  trigger_tags:
+  - 行为
+  - investor_behavior_gap
+  - 机制案例
+  - 时间加权vs资金加权
+  - 追涨杀跌
+  - peter_lynch
+  audit_question: 我的收益是时间加权还是资金加权？是否因择时严重偏离？
+  falsification_signal: 对照检验不满足：我的收益是时间加权还是资金加权？是否因择时严重偏离？
+- id: lynch_magellan_paradox_chk_2
+  trigger_tags:
+  - 行为
+  - investor_behavior_gap
+  - 机制案例
+  - 时间加权vs资金加权
+  - 追涨杀跌
+  - peter_lynch
+  audit_question: 我是否在基金大涨后追高、回调后恐慌赎回（检查资金流时点）？
+  falsification_signal: 对照检验不满足：我是否在基金大涨后追高、回调后恐慌赎回（检查资金流时点）？
+- id: lynch_magellan_paradox_chk_3
+  trigger_tags:
+  - 行为
+  - investor_behavior_gap
+  - 机制案例
+  - 时间加权vs资金加权
+  - 追涨杀跌
+  - peter_lynch
+  audit_question: 面对暴跌，我是否有"看基本面而非情绪"的持有纪律与不加杠杆的底气？
+  falsification_signal: 对照检验不满足：面对暴跌，我是否有"看基本面而非情绪"的持有纪律与不加杠杆的底气？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：基金年化约29.2%，13年约29倍；但平均持有人收益远低于此（约7%甚至为负，口径不一）
+blind_prompt_hint: 【所属行业：公募基金 / 投资【某主体】与机制】背景：1977–1990年，美国资本市场经历了一轮长牛与数次剧烈回调。【某主体】执掌的【某主体】在此期间取得年化约29.2%的惊人回报，13年增值约29倍，规模从约1800万美元膨胀到约140亿美元，成为全球最大共同基金。宏观上，1980年代利率下行、经济复苏、股市长期向好，为主动选股提供了丰沃土壤；1987年"黑色星期一"则是罕见的极端冲击。行业层面，共同基金开始走…
+  市场当时共识：**当时市场预期（Consensus）**：投资者把"基金历史业绩好"等同于"我买入就能赚29%"，追逐明星基金、把过往业绩当作未来保证。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 公募基金 / 投资行为与机制
+raw_tags_zh:
+- 行为
+- 机制案例
+- 时间加权vs资金加权
+- 追涨杀跌
+mindset_summary: '**思维模型提炼**：麦哲伦悖论揭示——**基金收益≠基民收益**，中间隔着"行为"这座桥。时间加权收益衡量产品，资金加权收益衡量人；追涨杀跌会让最优秀的基金也变成平庸的体验。真正的超额收益，需要"选对+拿住+不加杠杆"三者兼备。这与塔勒布"能否承受长期无反馈"、巴菲特"不行动是理性"遥相呼应。
+  **可复用'
+pricing_anchor_table:
+- dimension: 收益衡量
+  market_anchor: 看基金净值年化29%
+  master_anchor: 看持有人实际到手收益
+  headers: 维度 | 市场/持有人的认知 | 林奇/富达的真相
+- dimension: 收益类型
+  market_anchor: 混同时间加权
+  master_anchor: 区分资金加权（IRR）
+  headers: 维度 | 市场/持有人的认知 | 林奇/富达的真相
+- dimension: 决策依据
+  market_anchor: 追涨（历史业绩）
+  master_anchor: 看估值、看持有纪律
+  headers: 维度 | 市场/持有人的认知 | 林奇/富达的真相
+source_doc_path: 大师交易复盘/林奇/24-林奇-麦哲伦悖论.md

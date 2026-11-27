@@ -1,0 +1,139 @@
+case_id: lynch_1985_gca
+title: 彼得·林奇 × GCA（1985）：高负债的芯片设备商为何倒在黎明前——10美分的结局
+investor: peter_lynch
+asset:
+  name: GCA（芯片制造设备商，已破产）
+  ticker: GCA
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 困境反转失败
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：未详；林奇以此说明"高负债困境股应回避"
+  scope_note: 入库自 林奇/21-林奇-GCA-1985.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1985下半年行业寒冬期（林奇以此案例警示负债风险）
+  macro_regime:
+    status: partial
+    summary: 1985年，美国半导体设备行业陷入严重寒冬——芯片需求放缓、资本开支骤减，设备订单断崖式下滑。整个行业股价高台跳水：GCA从约20美元跌至约12美元，同期应用材料和从约16美元腰斩至约8美元。行业景气度处于周期谷底，复苏只是时间问题。宏观上，1980年代中后期美国经济结构转型，半导体产业正酝酿下一轮爆发（个人电脑、存储芯片）。对困境反转投资者而言，"行业终将复苏"是大概率判断——但林奇用GCA与应用材料的对比证明：**行业复苏是必要条件，却远非充分条件；能否活到黎明，取决于负债结构。**
+      同样的寒冬，不同的资产负债表，结局天差地别。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 信息技术 / 半导体设备 — GCA与应用材料同处芯片设备赛道、同遇行业寒冬，但财务结构截然不同。林奇在年报中逐条拆解：GCA负债高达约1.14亿美元，且几乎全部是银行贷款（短期偿债压力巨大）；账上现金仅约300万美元，主要资产是价值约7300万美元的存货。林奇尖锐指出："在市场瞬息万变的电子行业，今年价值7300万美元的存货，明年可能只值2000万美元。"存货的流动性风险与高负债叠加，使GCA在寒冬中毫无喘息空间——债权人随时可能抽贷、逼债，而它没有现金去应对。…
+  forced_sellers: 1985年，美国半导体设备行业陷入严重寒冬——芯片需求放缓、资本开支骤减，设备订单断崖式下滑。整个行业股价高台跳水：GCA从约20美元跌至约12美元，同期应用材料和从约16美元腰斩至约8美元。行业景气度处于周期谷底，复苏只是时间问题。宏观上，1980年代中后期美国经济结构转型，半导体产业正酝酿下一轮爆发（个人电脑、存储芯片）。对困境反转投资者而言，"行业终…
+  micro_facts:
+    entry_window_overview:
+      value: 1985下半年行业寒冬期（林奇以此案例警示负债风险）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 21-林奇-GCA-1985.md
+      note: null
+    industry_and_position_t0:
+      value: 信息技术 / 半导体设备
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: GCA与应用材料同处芯片设备赛道、同遇行业寒冬，但财务结构截然不同。林奇在年报中逐条拆解：GCA负债高达约1.14亿美元，且几乎全部是银行贷款（短期偿债压力巨大）；账上现金仅约300万美元，主要资产是价值约7300万美元的存货。林奇尖锐指出："在市场瞬息万变的电子行业，今年价值7300万美元的存货，明年可能只值2000万美元。"存货的流动性风险与高负债叠加…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场看到两家设备商股价暴跌，可能笼统地认为"都是行业寒冬受害者、终将一起复苏"，忽视了资产负债表的巨大差异。 **定价逻辑对比（Valuation
+    Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场高估了GCA在复苏中的弹性，低估了存货贬值的损失。 - **久期预期差**：GCA的短期负债使它没有"等待复苏"的时间——久期被债务强制压缩为零。
+    - **证伪/反转预期差**：1.14亿负债 vs 300万现金，是证伪"反转可能"的硬数据——不是希望问题，而是生存问题。
+  ground_truth_check: 账上现金能否覆盖短期债务、支撑公司熬过寒冬？
+payoff_structure:
+  downside_protection: '**买入执行**：本案例对林奇而言主要是**反面教材与研究警示**——他并未把GCA当作理想的反转标的，而是用它来论证"危机时是负债决定生死"。一句话核心逻辑：困境反转的前提是"能活下去"，高负债公司连这个前提都不满足。
+    **持有期跟踪**：关键跟踪指标不是利润，而是现金与债务结构。约300万现金对1.14亿负债、7300万可能贬值的存货——这些数据在买入前就应触发回避，而非等待"行业复苏"。 **卖出退出/结局**：GCA最终宣告破产，以每股约10美分被收购，股东价值几近归零。而同期复苏来临时，它已不在场上。这…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场看到两家设备商股价暴跌，可能笼统地认为"都是行业寒冬受害者、终将一起复苏"，忽视了资产负债表的巨大差异。 **定价逻辑对比（Valuation
+    Framework）**： **核心预期差（Variant Perception）**： - **业绩预期差**：市场高估了GCA在复苏中的弹性，低估了存货贬值的损失。 - **久期预期差**：GCA的短期负债使它没有"等待复苏"的时间——久期被…'
+  position_sizing:
+    value: 未详；林奇以此说明"高负债困境股应回避"
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 21-林奇-GCA-1985.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 短（作为失败/反面案例的研究对象）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1985下半年行业寒冬期（林奇以此案例警示负债风险） | 退出: 破产前（估算）'
+  exit_type: thesis_broken
+  exit_reason: 退出/结局**：GCA最终宣告破产，以每股约10美分被收购，股东价值几近归零。而同期复苏来临时，它已不在场上。这是"看对了行业、选错了公司"的经典悲剧。
+  return_summary:
+    value: 破产，以每股约10美分被收购；股东价值几近归零
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 21-林奇-GCA-1985.md
+    note: null
+  failure_taxonomy:
+  - cycle_top_entry_or_overpay
+reusable_checks:
+- id: lynch_1985_gca_chk_1
+  trigger_tags:
+  - 困境反转失败
+  - turnaround
+  - 高负债陷阱
+  - 反面案例
+  - peter_lynch
+  - cycle_top_entry_or_overpay
+  audit_question: 账上现金能否覆盖短期债务、支撑公司熬过寒冬？
+  falsification_signal: 对照检验不满足：账上现金能否覆盖短期债务、支撑公司熬过寒冬？
+- id: lynch_1985_gca_chk_2
+  trigger_tags:
+  - 困境反转失败
+  - turnaround
+  - 高负债陷阱
+  - 反面案例
+  - peter_lynch
+  - cycle_top_entry_or_overpay
+  audit_question: 负债以长期为主还是短期为主（短期占比高=高危）？
+  falsification_signal: 对照检验不满足：负债以长期为主还是短期为主（短期占比高=高危）？
+- id: lynch_1985_gca_chk_3
+  trigger_tags:
+  - 困境反转失败
+  - turnaround
+  - 高负债陷阱
+  - 反面案例
+  - peter_lynch
+  - cycle_top_entry_or_overpay
+  audit_question: 主要资产（如存货）在行业下行时是否会大幅贬值？
+  falsification_signal: 对照检验不满足：主要资产（如存货）在行业下行时是否会大幅贬值？
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: lynch_1985_applied_materials
+  rationale: 同一场 1985 半导体设备下行周期：高负债+大客户集中让 GCA 濒临溃败，稳健财务与研发迭代让应用材料穿越周期成巨头
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：信息技术 / 半导体设备】背景：1985年，美国半导体设备行业陷入严重寒冬——芯片需求放缓、资本开支骤减，设备订单断崖式下滑。整个行业股价高台跳水：【某主体】从约20美元跌至约12美元，同期应用材料和从约16美元腰斩至约8美元。行业景气度处于周期谷底，复苏只是时间问题。宏观上，1980年代中后期美国经济结构转型，半导体产业正酝酿下一轮爆发（个人电脑、存储芯片）。对困境反转投资者而言，"行业终…
+  市场当时共识：**当时市场预期（Consensus）**：市场看到两家设备商股价暴跌，可能笼统地认为"都是行业寒冬受害者、终将一起复苏"，忽视了资产负债表的巨大差异。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 信息技术 / 半导体设备
+raw_tags_zh:
+- 困境反转失败
+- 高负债陷阱
+- 反面案例
+mindset_summary: '**思维模型提炼**：困境反转的第一原则不是"跌了多少"，而是"能不能活下去"。林奇的名言："在危机之时，是负债而不是其他任何因素最终决定公司是幸免于难还是破产倒闭。"长期负债给公司喘息时间，短期负债则是快速衰落的直接原因。现金是企业的盔甲，债务是时间的倒计时。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 困境反转候选
+  master_anchor: 高负债死亡陷阱
+  headers: 维度 | 市场对GCA的定价 | 林奇的风险重构
+- dimension: 关注变量
+  market_anchor: 股价跌幅、行业复苏
+  master_anchor: 现金/负债、债务结构
+  headers: 维度 | 市场对GCA的定价 | 林奇的风险重构
+- dimension: 估值体系
+  market_anchor: 看跌了多少、便宜
+  master_anchor: 看能否活到复苏
+  headers: 维度 | 市场对GCA的定价 | 林奇的风险重构
+source_doc_path: 大师交易复盘/林奇/21-林奇-GCA-1985.md

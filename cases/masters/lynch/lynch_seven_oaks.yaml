@@ -1,0 +1,136 @@
+case_id: lynch_seven_oaks
+title: 彼得·林奇 × 七棵橡树（1970s末–1980s）：折扣连锁——"低价高频"里的十倍股沃土
+investor: peter_lynch
+asset:
+  name: 七棵橡树（Seven Oaks / 折扣连锁，中文名按公开报道整理）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦超市折扣连锁配置
+  scope_note: 入库自 林奇/17-林奇-七棵橡树.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1978–1982（估算）
+  macro_regime:
+    status: partial
+    summary: 1970年代末至1980年代，美国经历高通胀与利率高企，消费者对价格空前敏感，"折扣零售"迎来黄金期——低价、高频、量大，成为消费降级趋势下的最大赢家。折扣连锁的行业渗透率处于加速期（10%–30%），以更低毛利、更高周转的模式快速铺开。竞争格局上，传统百货式微、折扣业态崛起，谁能以规模采购压低成本、以密集开店占领社区，谁就能吃到渗透率跃升的红利。林奇将七棵橡树与Stop
+      & Shop、Pic'N'Save并列，视为"超市折扣连锁"这一Tenbagger高发赛道的核心样本。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 可选消费 / 折扣零售连锁 — 七棵橡树的护城河在于**低价定位+高周转+规模复制**：以折扣价格吸引价格敏感人群，靠高周转与规模采购维持利润，通过密集开店形成区域优势。财务上营收与利润增速约18%–20%、净利率约3%–4%、ROE约14%–16%（均为估算）——薄利多销、现金流健康、持续再投入开店。门店从区域向全国上百家铺开（估算）。核心矛盾在于：市场按"低毛利折扣店"给约12–15倍估值，林奇看到的却是消费降级大潮中、可高速复制的折扣连锁复制机。
+  forced_sellers: 1970年代末至1980年代，美国经历高通胀与利率高企，消费者对价格空前敏感，"折扣零售"迎来黄金期——低价、高频、量大，成为消费降级趋势下的最大赢家。折扣连锁的行业渗透率处于加速期（10%–30%），以更低毛利、更高周转的模式快速铺开。竞争格局上，传统百货式微、折扣业态崛起，谁能以规模采购压低成本、以密集开店占领社区，谁就能吃到渗透率跃升的红利。林奇将七…
+  micro_facts:
+    entry_window_overview:
+      value: 约1978–1982（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 17-林奇-七棵橡树.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 折扣零售连锁
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 七棵橡树的护城河在于**低价定位+高周转+规模复制**：以折扣价格吸引价格敏感人群，靠高周转与规模采购维持利润，通过密集开店形成区域优势。财务上营收与利润增速约18%–20%、净利率约3%–4%、ROE约14%–16%（均为估算）——薄利多销、现金流健康、持续再投入开店。门店从区域向全国上百家铺开（估算）。核心矛盾在于：市场按"低毛利折扣店"给约12–15…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为折扣零售毛利薄、无壁垒、易陷价格战，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了消费降级下折扣业态的渗透率跃升与高周转利润弹性。 - **久期预期差**：市场按周期零售定价，林奇按折扣业态长期扩张定价。
+    - **证伪/反转预期差**：低毛利不等于低回报，高周转与复制能放大股东回报。
+  ground_truth_check: 是否有宏观趋势（如消费降级）作为需求顺风？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——"逛街选股"：折扣店门口人流如织、价格亲民，正是通胀时代消费者用脚投票的方向，而市场只按一家低价零售店估值。安全边际来自稳健现金流与可复制模型。林奇在约13–15倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店复制与同店增长（估算约18%–20%）。1987年股灾中，折扣需求受消费降级支撑、相对抗跌，林奇以实地认知对抗市场恐慌。 **卖出退出**：约1987年前后，估值充分反映成长后逐步兑现（估算）。属"逻辑兑现型"退出。'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为折扣零售毛利薄、无壁垒、易陷价格战，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： **核心预期差（Variant
+    Perception）**： - **业绩预期差**：市场低估了消费降级下折扣业态的渗透率跃升与高周转利润弹性。 - **久期预期差**：市场按周期零售定价，林奇按折扣业态长期扩张定价。 - **证伪/反转预期差**：低毛利不等于低…'
+  position_sizing:
+    value: 未详，属麦哲伦超市折扣连锁配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 17-林奇-七棵橡树.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约4–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1978–1982（估算） | 退出: 约1980s中后期（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1987年前后，估值充分反映成长后逐步兑现（估算）。属"逻辑兑现型"退出。
+  return_summary:
+    value: 区间内股价约数倍（估算），为麦哲伦连锁Tenbagger高发地之一
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 17-林奇-七棵橡树.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_seven_oaks_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 折扣零售
+  - retail_expansion
+  - 消费降级受益
+  - consumer_brand
+  - peter_lynch
+  audit_question: 是否有宏观趋势（如消费降级）作为需求顺风？
+  falsification_signal: 对照检验不满足：是否有宏观趋势（如消费降级）作为需求顺风？
+- id: lynch_seven_oaks_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 折扣零售
+  - retail_expansion
+  - 消费降级受益
+  - consumer_brand
+  - peter_lynch
+  audit_question: 高周转模式能否转化为可见的利润与现金流（看总量非单看毛利率）？
+  falsification_signal: 对照检验不满足：高周转模式能否转化为可见的利润与现金流（看总量非单看毛利率）？
+- id: lynch_seven_oaks_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 折扣零售
+  - retail_expansion
+  - 消费降级受益
+  - consumer_brand
+  - peter_lynch
+  audit_question: 单店模型是否可复制、渗透率是否仍处加速期（<30%）？
+  falsification_signal: 对照检验不满足：单店模型是否可复制、渗透率是否仍处加速期（<30%）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：可选消费 / 折扣零售连锁】背景：1970年代末至1980年代，美国经历高通胀与利率高企，消费者对价格空前敏感，"折扣零售"迎来黄金期——低价、高频、量大，成为消费降级趋势下的最大赢家。【某主体】的行业渗透率处于加速期（10%–30%），以更低毛利、更高周转的模式快速铺开。竞争格局上，传统百货式微、折扣业态崛起，谁能以规模采购压低成本、以密集开店占领社区，谁就能吃到渗透率跃升的红利。【某主体】将七…
+  市场当时共识：**当时市场预期（Consensus）**：主流认为折扣零售毛利薄、无壁垒、易陷价格战，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 折扣零售连锁
+raw_tags_zh:
+- 连锁经营成长
+- 折扣零售
+- 消费降级受益
+mindset_summary: '**思维模型提炼**：折扣连锁是"消费降级+可复制"的双引擎——宏观趋势（高通胀）创造需求，连锁复制兑现成长。低毛利业态的关键不是利润率，而是周转率与可开店数；这正是林奇"一招鲜吃遍天"逻辑在零售领域的体现。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 低毛利折扣店
+  master_anchor: 消费降级连锁成长
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看净利率
+  master_anchor: 周转率×复制空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店毛利
+  master_anchor: 同店增长×可开店数
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/17-林奇-七棵橡树.md

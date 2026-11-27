@@ -1,0 +1,122 @@
+case_id: buffett_1989_gillette
+title: 吉列 1989（8.75% 可转债优先股白衣骑士 → 宝洁换股）
+investor: warren_buffett
+asset:
+  name: The Gillette Company
+  ticker: G
+  market: US
+  instrument: pref_plus_warrant
+meta:
+  era_stage: structured_preferred_plus_franchise
+  outcome_class: big_winner
+  capital_constraint: 伯克希尔具备大额长期锚定资本能力，可在优质企业遭遇敌意收购时作为白衣骑士拿非对称条款
+  scope_note: 1989 年优先股条款来自 1989 年信一手；1989 财年财报数字未核实，2005 换股收益为次级汇总
+state_at_entry:
+  entry_window: 1989-07
+  macro_regime:
+    status: partial
+    summary: 1989 年美国经济处于扩张后期，恶意收购与杠杆收购（LBO）浪潮盛行，许多优质消费公司因恶意收购威胁而股价波动。吉列虽是全球剃须刀绝对霸主（市占率约 60%—70%），但市场担忧其增长见顶，股价长期低迷。剃须刀行业处于成熟存量期，渗透率已很高，驱动力来自“刀片高复购
+      + 提价 + 新品迭代”而非用户数增长。竞争格局上，吉列凭借品质与品牌形成极强用户粘性——消费者不会为省一点钱轻易换品牌。1989 年巴菲特同期做了三笔可转换优先股投资：吉列 6 亿美元、美国航空 3.58 亿美元、冠军纸业
+      3 亿美元，均以约 9% 股息率和 10 年强制赎回期为结构，反映出他在 1987 股灾后对不确定性的谨慎。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 剃须刀+刀片‘剃刀-刀片’高频复购模式，美国家庭普及率极高、刀片市占率绝对领先
+  forced_sellers: 1988 年遭敌意收购未遂，管理层迫切需要长期友好锚定资本（白衣骑士），给予伯克希尔极大议价权
+  micro_facts:
+    preferred_principal_usd_m:
+      value: 600.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: 1989 年股东信
+      note: 600,000 股 × $1,000，8.75% 固定股息，10 年强制赎回
+    conversion_price_usd:
+      value: 50.0
+      tier: primary
+      unit: USD/share
+      alternatives: []
+      source: 1989 年股东信
+      note: 可转为 1200 万股普通股（1991-04-01 强制转股）
+    fy1989_financials:
+      value: 未核实
+      tier: unverified
+      unit: null
+      alternatives: []
+      source: null
+      note: 1989 财年收入/利润/估值未核实
+consensus_vs_variant:
+  market_priced_in: 敌意收购博弈下市场关注短期事件套利，缺乏愿意锁仓十年的友好大资本
+  non_consensus_thesis: 吉列与可口可乐是世界最好的两家公司之一，通过白衣骑士优先股结构同时拿下‘8.75% 固息保底 + 无上限股权看涨期权’
+  ground_truth_check: 核对转股价与现价关系（不显著高溢价则等于带息看涨期权），以及刀片复购率与全球市占率
+payoff_structure:
+  downside_protection: 8.75% 固定优先股息 + 10 年强制赎回条款 + 优先于普通股清偿，锁死下行
+  upside_convexity: 1991 年转为 1200 万股普通股（经三次 2 拆 1 至 9600 万股、占 9.7%），完整吃下 16 年全球消费龙头成长
+  position_sizing:
+    value: $6 亿（同期另投 USAir $3.58 亿、Champion $3 亿，三笔共 $12.58 亿）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 16
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1989–2005 年（2005-10 换股为宝洁约 1 亿股；2016 剩余宝洁换 Duracell + 现金）
+  exit_type: structured_conversion
+  exit_reason: 2005-10 吉列以 $570 亿并入宝洁（P&G），伯克希尔换股获市值 $57.88 亿宝洁股票
+  return_summary:
+    value: $6 亿 → $57.88 亿（约 9.6 倍，16 年年化约 15%，未含优先股期 8.75% 股息）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: 税前收益约 $50 亿属次级汇总
+  failure_taxonomy: []
+reusable_checks:
+- id: structured_downside_floor_plus_call_option
+  trigger_tags:
+  - structured_deal
+  - preferred_warrant
+  - asymmetric_payoff
+  - razor_blade_moat
+  audit_question: 好公司需要危机/反收购锚定资本时，能否设计‘先收息保下行、再转股吃上行’的非对称结构（带息看涨期权），而不是裸买普通股？
+  falsification_signal: 底层生意本身像同年的 USAir 一样糟糕——再好的优先股条款也救不了资本吞噬型烂行业
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_1976_geico
+  rationale: 延续 GEICO 的可转债优先股思路，并在 1989 年系统化为‘高息优先股 + 股权转换’白衣骑士模板
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2016_airlines
+  rationale: 同年同条款的 USAir 优先股一年内即停派股息，证明结构化条款必须叠加好生意才能成立
+unverified_notes:
+- 1989 财年收入/利润/估值未核实
+- 2005 年宝洁换股税前收益 $50 亿为次级汇总
+blind_prompt_hint: 一家拥有全球垄断剃须刀-刀片复购模式的公司刚击退敌意收购，急需长期友好股东。你可以出6亿美元，拿到8.75%年息的10年期可转优先股并保留转为约10%普通股的权利。这种结构的不对称性在哪里？前提风险又是什么？
+industry: 消费 / 剃须与个人护理用品
+raw_tags_zh:
+- 优先股过渡
+- 刚需垄断
+- 品牌护城河
+mindset_summary: '**思维模型**：在确定性极高的生意面前，应尽量避免用复杂的保护结构牺牲上行空间。优先股帮巴菲特渡过了“看不清”的阶段，但当他看清后，真正的超额收益来自普通股的长期持有。结构是为认知不足服务的，而非替代认知。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 增长见顶的成熟消费股，且面临收购扰动
+  master_anchor: 拥有刚需垄断与高复购的永续现金机器
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 按增速放缓给低 PE
+  master_anchor: 看品牌护城河与长期股东盈余
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: 增长天花板、恶意收购
+  master_anchor: 复购粘性、提价能力、弱周期属性
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/08-巴菲特-吉列-1989.md

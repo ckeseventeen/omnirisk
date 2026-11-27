@@ -1,0 +1,136 @@
+case_id: soros_1997_short_thb
+title: 索罗斯 × 泰铢（1997）：击溃固定汇率的多米诺第一张牌
+investor: george_soros
+asset:
+  name: 泰铢（THB），并波及马来西亚林吉特、印尼盾等东南亚货币
+  ticker: THB
+  market: EM
+  instrument: common_equity
+meta:
+  era_stage: 宏观对冲
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：建仓规模为数十亿美元级别（估算，具体未公开）
+  scope_note: 入库自 其他大师/02-索罗斯-做空泰铢-1997.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1996 年底 ~ 1997 年初
+  macro_regime:
+    status: partial
+    summary: 1990 年代中期，"亚洲四小龙/四小虎"被视为新兴市场奇迹，泰国凭借吸引外资与出口导向实现高增长。但繁荣之下隐患累积：经常账户赤字一度约占 GDP 的 8%，外债约 900 亿美元且短期外债占比高，房地产泡沫膨胀，金融体系脆弱。泰国实行对美元的一篮子固定汇率，这为做空者提供了明确的单一
+      pegging 目标。 1997 年国际环境亦生变：美元走强、全球利率上行，热钱开始回流，固定汇率新兴市场普遍承压。索罗斯在亚洲的其他对手（如马来西亚、印尼）随后相继中招，说明这并非孤立事件，而是全球资本流动逆转下的体系性脆弱。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 外汇 / 宏观对冲（固定汇率制新兴市场货币） — - **制度地位与话语权**：泰铢盯住美元，央行承诺以固定价格干预。但其外债结构与经常账户赤字使这一承诺的可持续性存疑。 - **经济基本面**：房地产泡沫见顶、银行坏账上升、出口增速放缓，经济基本面与"固定汇率+高息防守"的组合难以兼容。
+      - **外储弹药**：外汇储备约 300~370 亿美元（估算），但其中相当部分为借入的短期外债，真实可动用的干预弹药远小于账面数字——这是索罗斯看穿的关键。 - **核心矛盾 / 危机**：央行…
+  forced_sellers: 1990 年代中期，"亚洲四小龙/四小虎"被视为新兴市场奇迹，泰国凭借吸引外资与出口导向实现高增长。但繁荣之下隐患累积：经常账户赤字一度约占 GDP 的 8%，外债约 900 亿美元且短期外债占比高，房地产泡沫膨胀，金融体系脆弱。泰国实行对美元的一篮子固定汇率，这为做空者提供了明确的单一
+    pegging 目标。 1997 年国际环境亦生变：美元走强、全球利…
+  micro_facts:
+    entry_window_overview:
+      value: 1996 年底 ~ 1997 年初
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 02-索罗斯-做空泰铢-1997.md
+      note: null
+    industry_and_position_t0:
+      value: 外汇 / 宏观对冲（固定汇率制新兴市场货币）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **制度地位与话语权**：泰铢盯住美元，央行承诺以固定价格干预。但其外债结构与经常账户赤字使这一承诺的可持续性存疑。 - **经济基本面**：房地产泡沫见顶、银行坏账上升、出口增速放缓，经济基本面与"固定汇率+高息防守"的组合难以兼容。
+        - **外储弹药**：外汇储备约 300~370 亿美元（估算），但其中相当部分为借入的短期外债，真实可动用的干预弹…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为泰国会像 1995 年墨西哥之后那样获得国际援助并守住汇率，"亚洲奇迹"不会轻易终结。多数机构低估了泰国金融体系的脆弱性。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场高估泰国经济韧性，低估经常账户赤字与房地产泡沫的破坏力。 2. **久期预期差**：短期外债的偿还高峰与资本外流叠加，时间并不站在泰国一边。
+    3. **证伪/反转预期差**：一旦外储耗尽、央行放弃固定汇率，泰铢将一次性大幅重估，空头获利空间巨大。
+  ground_truth_check: 外部失衡可量化：经常账户赤字占 GDP 超过约 6%~8%，且外债中短期占比高。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"固定汇率 + 巨额经常账户赤字 + 短期外债 = 不可持续，贬值只是时间问题"。安全边际来自：贬值一旦发生，幅度往往远超渐进调整。索罗斯采取逐步建仓，在
+    1996 年底至 1997 年初建立泰铢空头，并在市场质疑增多时加仓。 **持有期跟踪**：1997 年上半年泰国央行多次入市干预、动用外储并威胁惩治卖空者，泰铢仍疲软；5 月后央行行长辞职成为信心崩塌的标志性事件，空头浮盈扩大。
+    **卖出退出**：1997 年 7 月 2 日泰国宣布放弃固定汇率、实行浮动，泰铢当日…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为泰国会像 1995 年墨西哥之后那样获得国际援助并守住汇率，"亚洲奇迹"不会轻易终结。多数机构低估了泰国金融体系的脆弱性。 **定价逻辑对比**：
+    **核心预期差（Variant Perception）**： 1. **业绩/基本面预期差**：市场高估泰国经济韧性，低估经常账户赤字与房地产泡沫的破坏力。 2. **久期预期差**：短期外债的偿还高峰与资本外流叠加，时间并不站在泰国一边…'
+  position_sizing:
+    value: 建仓规模为数十亿美元级别（估算，具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 02-索罗斯-做空泰铢-1997.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6~9 个月
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1996 年底 ~ 1997 年初 | 退出: 1997-07（泰铢浮动后）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：1997 年 7 月 2 日泰国宣布放弃固定汇率、实行浮动，泰铢当日急跌，索罗斯在贬值中平仓获利约 10 亿美元。此后危机蔓延至马来西亚、印尼、韩国乃至俄罗斯，形成亚洲金融危机多米诺效应。
+  return_summary:
+    value: 泰铢一役获利约 10 亿美元（另有更高口径）；引爆亚洲金融危机
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 02-索罗斯-做空泰铢-1997.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: soros_1997_short_thb_chk_1
+  trigger_tags:
+  - 宏观对冲
+  - 政策博弈
+  - 周期拐点
+  - commodity_cycle
+  - george_soros
+  audit_question: 外部失衡可量化：经常账户赤字占 GDP 超过约 6%~8%，且外债中短期占比高。
+  falsification_signal: 对照检验不满足：外部失衡可量化：经常账户赤字占 GDP 超过约 6%~8%，且外债中短期占比高。
+- id: soros_1997_short_thb_chk_2
+  trigger_tags:
+  - 宏观对冲
+  - 政策博弈
+  - 周期拐点
+  - commodity_cycle
+  - george_soros
+  audit_question: 外储质量可量化：外汇储备中借入/短期资金占比过高，真实自由储备远低于账面。
+  falsification_signal: 对照检验不满足：外储质量可量化：外汇储备中借入/短期资金占比过高，真实自由储备远低于账面。
+- id: soros_1997_short_thb_chk_3
+  trigger_tags:
+  - 宏观对冲
+  - 政策博弈
+  - 周期拐点
+  - commodity_cycle
+  - george_soros
+  audit_question: 政策松动信号：央行官员辞职、资本管制收紧、加息捍卫但汇率仍逼近区间下沿。
+  falsification_signal: 对照检验不满足：政策松动信号：央行官员辞职、资本管制收紧、加息捍卫但汇率仍逼近区间下沿。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：泰铢一役获利约 10 亿美元（另有更高口径）；引爆亚洲金融危机
+blind_prompt_hint: 【所属行业：外汇 / 宏观对冲（固定汇率制新兴市场货币）】背景：1990 年代中期，"亚洲四小龙/四小虎"被视为新兴市场奇迹，泰国凭借吸引外资与出口导向实现高增长。但繁荣之下隐患累积：经常账户赤字一度约占
+  GDP 的 8%，外债约 900 亿美元且短期外债占比高，房地产泡沫膨胀，金融体系脆弱。泰国实行对美元的一篮子固定汇率，这为做空者提供了明确的单一 pegging 目标。 1997 年国际环境亦生变：美元走强、全球利…
+  市场当时共识：**当时市场预期（Consensus）**：主流认为泰国会像 1995 年墨西哥之后那样获得国际援助并守住汇率，"亚洲奇迹"不会轻易终结。多数机构低估了泰国金融体系的脆弱性。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 外汇 / 宏观对冲（固定汇率制新兴市场货币）
+raw_tags_zh:
+- 宏观对冲
+- 政策博弈
+- 周期拐点
+mindset_summary: '**思维模型**：固定汇率制是最容易被"逼空"的脆弱制度——当外债结构、经常账户与政治承诺背离时，投机攻击只是催化剂，真正的原因是宏观基本面失守。索罗斯再次证明了"先识别不可持续的政策，再等待催化剂"的宏观交易范式。
+  **可复用'
+pricing_anchor_table:
+- dimension: 泰铢属性
+  market_anchor: 有政府与外储背书、不会贬值的新兴市场货币
+  master_anchor: 经常账户与外债结构决定的脆弱资产
+  headers: 维度 | 市场当时的定价锚 | 索罗斯重构的定价锚
+- dimension: 估值方法
+  market_anchor: 盯住美元的固定平价
+  master_anchor: 国际收支可持续性 + 外债期限结构
+  headers: 维度 | 市场当时的定价锚 | 索罗斯重构的定价锚
+- dimension: 干预看法
+  market_anchor: 央行有能力守住平价
+  master_anchor: 外储含大量借入资金，弹药虚高不可持续
+  headers: 维度 | 市场当时的定价锚 | 索罗斯重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/02-索罗斯-做空泰铢-1997.md

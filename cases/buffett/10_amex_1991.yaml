@@ -1,0 +1,129 @@
+case_id: buffett_1991_amex_second
+title: 美国运通二进 1991–1994（PERC 优先股 → 普通股，持有超 30 年）
+investor: warren_buffett
+asset:
+  name: American Express
+  ticker: AXP
+  market: US
+  instrument: pref_plus_warrant
+meta:
+  era_stage: structured_preferred_plus_franchise
+  outcome_class: big_winner
+  capital_constraint: 伯克希尔先以 $3 亿定制优先股提供资本，再于 1994–1995 大额增持至 10% 并靠回购被动升至 20–22%
+  scope_note: 1991 年 PERC 优先股条款来自 1991 年信一手；1994 年二级市场均价与股数为次级转述/推算
+state_at_entry:
+  entry_window: 1991 to 1995
+  macro_regime:
+    status: partial
+    summary: 1991 年美国正处于储贷危机后的经济衰退，信用卡行业竞争加剧：Visa 与 MasterCard 以免年费、更长宽限期和更低商户费用迅速扩张，消费者被吸引转向，美国运通的高年费模式受到冲击。叠加公司自身
+      1980 年代“金融超市”战略失败——收购希尔森-洛布罗兹、雷曼兄弟、赫顿等机构后协同效应落空、文化冲突严重——1991 年 7 月标普将其高级债券评级从 AA 下调至 AA-，融资成本上升。此时信用卡渗透率约
+      20%+（估算），仍处于加速期。竞争格局上，运通虽失去部分份额，但其高端客群定位、年费收入与旅行支票浮存金仍构成独特壁垒，这是巴菲特敢于在低谷介入的行业背景。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 支付与旅行支票网络面临 Visa 等发卡行联盟的无情竞争，但高端商旅品牌壁垒未毁
+  forced_sellers: 扩张失败（金融超市战略受挫）与盈利承压引发机构看空，连巴菲特本人一度也权衡倾向卖出
+  micro_facts:
+    perc_preferred_usd_m:
+      value: 300.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: 1991 年股东信
+      note: 3 年强制转普通股，最多 12,244,898 股，总价值上限 $4.14 亿、无下限；1991 底账面浮亏至 $2.63265 亿
+    perc_dividend_pct:
+      value: 8.85
+      tier: disputed
+      unit: '%'
+      alternatives:
+      - 8.5
+      source: 1991 年股东信为 8.85%
+      note: 8.85% vs 8.5% 口径冲突，以 1991 年信为准
+    total_cost_usd_b:
+      value: 1.29
+      tier: secondary
+      unit: USD_B
+      alternatives: []
+      source: null
+      note: 陆续增持至总成本约 $12.87–13 亿，拆股调整后均价约 $8.49/股（次级推算）
+    fy1991_financials:
+      value: 未核实
+      tier: unverified
+      unit: null
+      alternatives: []
+      source: null
+      note: 具体 1991 财年收入/利润未核实
+consensus_vs_variant:
+  market_priced_in: Visa 等竞争对手将碾压运通，多元化烂摊子拖累主业永久下滑
+  non_consensus_thesis: 即便巴菲特自己一度也倾向卖出，但重新审视后确认高端品牌与旅行支票/卡网络核心仍在，竞争加剧并非致命伤，迅速反手买到 10%
+  ground_truth_check: 把‘倾向卖出’的理由白纸黑字写下来，隔 6 个月验证：理由是‘竞争看起来很激烈’还是‘真实盈利与定价权已坏’
+payoff_structure:
+  downside_protection: 1991 年先靠 8.85% 高股息 PERC 优先股缓冲（但注意 PERC 无下限且封顶上行，真正的大复利来自 1994 转股后坚决重仓普通股）
+  upside_convexity: 30 年以上持有不动 + 运通持续回购将持股比例从 10% 被动推升至 20–22%
+  position_sizing:
+    value: 总成本约 $12.87–13 亿（1995 年达 10% → 回购被动升至 20–22%）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 33
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1991 年至今，未卖出
+  exit_type: permanent_hold
+  exit_reason: 永久持有；2023 年信称伯克希尔当年应占运通盈利已大幅超过 $13 亿的长期购买成本
+  return_summary:
+    value: 成本 $13 亿 → 2023 底市值约 $300–400 亿量级（仅股价约 25–35 倍，未含巨额股息）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: almost_sold_noise_filter
+  trigger_tags:
+  - intense_competition_noise
+  - almost_sold
+  - franchise_turnaround
+  - share_buyback
+  audit_question: ‘差点卖出’本身就是最大风险之一：我此刻想卖的理由，是‘竞争听起来很激烈’的噪音，还是‘盈利能力和定价权已实质恶化’？
+  falsification_signal: 核心用户流失、商户费率定价权持续崩塌且管理层继续在非核心业务烧钱
+relations:
+- type: EVOLVED_FROM
+  target_case_id: buffett_1964_amex_salad_oil
+  rationale: 第二次建仓吸取了 1967 年过早退出运通的教训，克服中途动摇后持有 30 年以上
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2011_ibm
+  rationale: 同样面对激烈竞争质疑，运通的卡网络与品牌定价权扛住了竞争，而 IBM 遭遇云范式转移后收入连跌 22 个季度
+unverified_notes:
+- 股息 8.85% vs 8.5% 冲突（以 1991 年信 8.85% 为准）
+- 1994 年再买 2770 万股仅 NYT 转述；平均成本 $8.49 为次级推算；1991 财年具体财务数字未核实
+blind_prompt_hint: 1991-1994年，你早年赚过钱的一家高端发卡巨头因多元化扩张失败股价跌至5年低点，还面临发卡联盟的激烈竞争，连你自己权衡后都一度想清仓卖掉。但核心卡网络盈利尚未崩塌。你会按‘竞争太激烈’卖出，还是反手买到10%？
+industry: 金融 / 信用卡、旅行支票与财富管理
+raw_tags_zh:
+- 护城河成长
+- 优先股过渡
+- 永久持有
+mindset_summary: '**思维模型**：当“看不清但舍不得错过”时，用结构化工具（优先股 / 可转债）替代直接下注。这不是犹豫，而是用确定性换取时间，让未来证据逐步揭示答案。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 受竞争冲击、战略失误的困境金融股
+  master_anchor: 高端品牌特许权被暂时错配的优质企业
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 看坏账与评级下调，按困境折价
+  master_anchor: 看核心业务长期 ROE 与浮存金价值
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: Visa/MC 竞争、年费模式能否维持
+  master_anchor: 管理层聚焦主业后的盈利修复能力
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/05-巴菲特-美国运通-1991.md

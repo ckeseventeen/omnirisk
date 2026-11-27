@@ -1,0 +1,137 @@
+case_id: buffett_2020_sumitomo
+title: 巴菲特 × 住友商事（2020）：低调商社的价值洼地与五十年持有承诺
+investor: warren_buffett
+asset:
+  name: 住友商事（Sumitomo Corporation，8053.T）
+  ticker: null
+  market: JP
+  instrument: quant_stat_arb
+meta:
+  era_stage: 估值范式切换
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：约占公司股本 8.5% 左右（五家商社组合合计成本约 138 亿美元）
+  scope_note: 入库自 巴菲特/15-巴菲特-住友商事-2020.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2019-07（2020-08 首次公开披露约 5%）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情冲击令本就低估的住友商事估值进一步下探，提供了逆向布局窗口。 **渗透率与空间**：以“估值修复完成度”衡量，2019
+      年住友不足 10%，PE 约 6 倍、PB 约 0.7 倍，是五大商社中估值最低的标的之一，修复空间可观。 **竞争格局**：五强并立，住友商事在金属、基础设施、媒体通信与金融领域布局稳健，风格低调，市场关注度长期低于三菱、伊藤忠，形成“被遗忘的资产”特征。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 综合商社 / 金属与基础设施（金属、基建、媒体通信、金融、房地产） — **行业地位**：住友商事是日本五大商社之一，业务覆盖金属、基础设施、媒体通信、金融与房地产，旗下 IT 服务子公司 SCSK 等资产具备隐蔽价值。
+      **商业模式与护城河**：全球金属贸易网络、基础设施投资项目与住友集团的品牌背书构成护城河；业务多元且现金流稳健，波动性低于资源型同业。 **当时财务剖析**：建仓前 3 年营收约 6–7 万亿日元，2019 年净利润约
+      3,500 亿日元、ROE 约 10%，但 PE 仅约 6 倍、P…
+  forced_sellers: '**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情冲击令本就低估的住友商事估值进一步下探，提供了逆向布局窗口。 **渗透率与空间**：以“估值修复完成度”衡量，2019
+    年住友不足 10%，PE 约 6 倍、PB 约 0.7 倍，是五大商社中估值最低的标的之一，修复空间可观。 **竞争格局**：五强并立…'
+  micro_facts:
+    entry_window_overview:
+      value: 2019-07（2020-08 首次公开披露约 5%）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 15-巴菲特-住友商事-2020.md
+      note: null
+    industry_and_position_t0:
+      value: 综合商社 / 金属与基础设施（金属、基建、媒体通信、金融、房地产）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：住友商事是日本五大商社之一，业务覆盖金属、基础设施、媒体通信、金融与房地产，旗下 IT 服务子公司 SCSK 等资产具备隐蔽价值。 **商业模式与护城河**：全球金属贸易网络、基础设施投资项目与住友集团的品牌背书构成护城河；业务多元且现金流稳健，波动性低于资源型同业。
+        **当时财务剖析**：建仓前 3 年营收约 6–7 万亿日元，2019…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流机构对住友关注寥寥，认为其规模与成长性均不突出，估值长期在低位徘徊，缺乏重估催化剂。 **定价逻辑对比**：'
+  non_consensus_thesis: '**：①业绩差——市场按低成长定价，住友净利润仍从约 2,450 亿回升至约 5,000 亿日元；②久期差——市场给短久期折价，巴菲特按永久现金流定价；③证伪差——市场认定住友“不值得关注”，而估值修复逐步证伪了这一偏见。'
+  ground_truth_check: 标的是否现金流稳健、资产扎实，却因“缺乏故事”被市场长期忽视？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“以约 1% 的日元负债，买入股息率约 4%、隐蔽资产丰富的低调商社”。安全边际来自约 0.7 倍 PB 与稳定分红。2019 年 7 月起左侧建仓，2020
+    年 8 月披露约 5%，后增持至约 8.5%。 **持有期跟踪**：2020 年疫情导致利润下滑，是最大心理考验；巴菲特关注资产的长期现金流。2023 年净利润回升至约 5,000 亿日元，逻辑得到验证。 **卖出退出**：无退出计划。2025
+    年股东大会明确“未来 50 年都不会出售”，将其作为永久性资本配置的一部分。'
+  upside_convexity: '**当时市场预期（Consensus）**：主流机构对住友关注寥寥，认为其规模与成长性均不突出，估值长期在低位徘徊，缺乏重估催化剂。 **定价逻辑对比**： **核心预期差**：①业绩差——市场按低成长定价，住友净利润仍从约
+    2,450 亿回升至约 5,000 亿日元；②久期差——市场给短久期折价，巴菲特按永久现金流定价；③证伪差——市场认定住友“不值得关注”，而估值修复逐步证伪了这一偏见。'
+  position_sizing:
+    value: 约占公司股本 8.5% 左右（五家商社组合合计成本约 138 亿美元）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 15-巴菲特-住友商事-2020.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6 年（2019 至今，持续持有中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2019-07（2020-08 首次公开披露约 5%） | 退出: 至今持有（未退出；组合层面称“未来 50 年都不会出售”）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：无退出计划。2025 年股东大会明确“未来 50 年都不会出售”，将其作为永久性资本配置的一部分。
+  return_summary:
+    value: 组合市值约 410 亿美元 vs 成本约 138 亿，浮盈近 200 亿（约/估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 15-巴菲特-住友商事-2020.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: buffett_2020_sumitomo_chk_1
+  trigger_tags:
+  - 估值范式切换
+  - 隐蔽资产重估
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 标的是否现金流稳健、资产扎实，却因“缺乏故事”被市场长期忽视？
+  falsification_signal: 对照检验不满足：标的是否现金流稳健、资产扎实，却因“缺乏故事”被市场长期忽视？
+- id: buffett_2020_sumitomo_chk_2
+  trigger_tags:
+  - 估值范式切换
+  - 隐蔽资产重估
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 融资成本是否显著低于股息率（利差 > 2 个百分点）？
+  falsification_signal: 对照检验不满足：融资成本是否显著低于股息率（利差 > 2 个百分点）？
+- id: buffett_2020_sumitomo_chk_3
+  trigger_tags:
+  - 估值范式切换
+  - 隐蔽资产重估
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 估值是否处于历史极低分位（PB < 1），且存在隐蔽资产待重估？
+  falsification_signal: 对照检验不满足：估值是否处于历史极低分位（PB < 1），且存在隐蔽资产待重估？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_2020_itochu
+  rationale: 同属日本五大商社超低息日元负债匹配高股息现金流套利组合
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：综合商社 / 金属与基础设施（金属、基建、媒体通信、金融、房地产）】背景：**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情冲击令本就低估的【某主体】估值进一步下探，提供了逆向布局窗口。
+  **渗透率与空间**：以“估值修复完成度”衡量，2019 年住友不足 10%，PE 约 6 倍、PB 约 0.7 倍，是五大商社中估值最低的标的之一，修复空间可观。 **竞争格局**：五强并立… 市场当时共识：**当时市场预期（Consensus）**：主流机构对住友关注寥寥，认为其规模与成长性均不突出，估值长期在低位徘徊，缺乏重估催化剂。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 综合商社 / 金属与基础设施（金属、基建、媒体通信、金融、房地产）
+raw_tags_zh:
+- 估值范式切换
+- 隐蔽资产重估
+- 利差套利
+mindset_summary: '**思维模型**：市场的注意力是稀缺资源，被忽视的优质资产往往以折价交易。真正的机会不在最热门的叙事里，而在“没人愿意花时间研究”的角落。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 被遗忘的低估商社（低 PE、看 PB）
+  master_anchor: 稳健现金流资产（看 DCF + 分红）
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 5–6 倍 PE，约 0.7 倍 PB
+  master_anchor: 利差 + 隐蔽资产重估
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待低调
+  market_anchor: 缺乏投资价值
+  master_anchor: 关注度低=定价错误的来源
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/15-巴菲特-住友商事-2020.md

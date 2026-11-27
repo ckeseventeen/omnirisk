@@ -1,0 +1,131 @@
+case_id: lynch_taco_bell
+title: 彼得·林奇 × Taco Bell（约1977–1978）：一根塔可撬动的"逛街选股"第一单
+investor: peter_lynch
+asset:
+  name: Taco Bell（塔可贝尔，当时独立上市，后并入百事）
+  ticker: null
+  market: EM
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，林奇称若独立持有"本可成为最大持仓"
+  scope_note: 入库自 林奇/09-林奇-TacoBell.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1977（林奇初掌麦哲伦时期）
+  macro_regime:
+    status: partial
+    summary: 1970年代末的美国，战后婴儿潮一代正值消费盛年，外出就餐从奢侈变为日常，快餐业迎来黄金期。加州作为人口流入与生活方式创新的前沿，孕育了塔可这一"高蛋白、低肉量、成本可控"的低价完整餐食。彼时快餐连锁的行业渗透率仍处导入期向加速期过渡（<10%），麦当劳已证明标准化复制的威力，而墨西哥风味快餐尚是一片蓝海。竞争格局上，区域性强、全国性弱，谁先把单店模型跑通并向购物中心、郊区路网复制，谁就能吃到S型曲线最陡峭的一段。利率与通胀高企的宏观背景下，市场追逐"蓝筹电话股"等确定性资产，反而给新兴消费连锁留下了无人问津的定价洼地。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: early_s_curve
+    note: 可选消费 / 快餐连锁（墨西哥风味） — Taco Bell当时仅在南加州经营，正向中加州扩张，门店数约百家级（估算）。它的护城河不是秘方，而是**可复制的单店经济性**：一份塔可用少量肉类配合豆类、奶酪做成高蛋白餐食，原料成本低、售价亲民，出餐快、翻台高。这种"低价高性价比"模型对价格敏感的上班族与家庭极具吸引力，复购旺盛。财务上营收增速约20%+、净利率约5%、ROE约15%（均为估算），典型的"利润再投入开店"成长体。核心矛盾在于：这样一家在局部市场验证过的公司，华尔街…
+  forced_sellers: 1970年代末的美国，战后婴儿潮一代正值消费盛年，外出就餐从奢侈变为日常，快餐业迎来黄金期。加州作为人口流入与生活方式创新的前沿，孕育了塔可这一"高蛋白、低肉量、成本可控"的低价完整餐食。彼时快餐连锁的行业渗透率仍处导入期向加速期过渡（<10%），麦当劳已证明标准化复制的威力，而墨西哥风味快餐尚是一片蓝海。竞争格局上，区域性强、全国性弱，谁先把单店模型跑通…
+  micro_facts:
+    entry_window_overview:
+      value: 约1977（林奇初掌麦哲伦时期）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 09-林奇-TacoBell.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 快餐连锁（墨西哥风味）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: Taco Bell当时仅在南加州经营，正向中加州扩张，门店数约百家级（估算）。它的护城河不是秘方，而是**可复制的单店经济性**：一份塔可用少量肉类配合豆类、奶酪做成高蛋白餐食，原料成本低、售价亲民，出餐快、翻台高。这种"低价高性价比"模型对价格敏感的上班族与家庭极具吸引力，复购旺盛。财务上营收增速约20%+、净利率约5%、ROE约15%（均为估算），典型…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流机构把快餐视作低门槛、同质化的劳动密集型服务业，给低估值；对区域小连锁更是不屑一顾，认为"不过是卖卷饼的"。 **定价逻辑对比（Valuation
+    Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场看不到"单店跑通→异地复制"的乘数效应，低估了营收与利润的复合增速。 - **久期预期差**：市场按当期利润定价，林奇按未来十年开店空间定价，成长久期被严重压缩。
+    - **证伪/反转预期差**：性价比模型本就抗周期，高通胀下反而受益于"消费降级"，市场对防御性认知不足。
+  ground_truth_check: 单店/单模型是否已在至少一个区域跑通并可量化复购？
+payoff_structure:
+  downside_protection: '**买入执行**：一句话核心逻辑——"买你了解的东西"：塔可便宜、好吃、复购高，且异地复制刚起步。安全边际来自强劲的现金流与低原料成本，最坏情形下单店资产仍有价值。林奇以约18美元分批加仓，因是公司已个人持有的股票，被要求买入后持有一段时间。
+    **持有期跟踪**：持有期短，核心验证是"加州中部复制是否成功"，从门店扩张与同店增长（估算约20%）中得到印证。最大考验并非基本面，而是"无人喝彩"——涨跌与大盘关联度低，正符合林奇对优质成长股的期待。 **卖出退出**：退出完全被动——约1978年被百事可乐以约30美元…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流机构把快餐视作低门槛、同质化的劳动密集型服务业，给低估值；对区域小连锁更是不屑一顾，认为"不过是卖卷饼的"。 **定价逻辑对比（Valuation
+    Framework）**： **核心预期差（Variant Perception）**： - **业绩预期差**：市场看不到"单店跑通→异地复制"的乘数效应，低估了营收与利润的复合增速。 - **久期预期差**：市场按当期利润定价，林奇按未来…'
+  position_sizing:
+    value: 未详，林奇称若独立持有"本可成为最大持仓"
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 09-林奇-TacoBell.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约1年（实际为一个"未及长大"的未完成十倍股）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1977（林奇初掌麦哲伦时期） | 退出: 约1978（被百事可乐收购而被动退出）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：退出完全被动——约1978年被百事可乐以约30美元战略收购，失去独立载体。事后看这是一次"卖飞"：林奇估算若独立经营，股价可达500–600美元，本可成为麦哲伦最大持仓。百事随后又收购必胜客、肯德基，反衬出塔可被低估的战略价值。
+  return_summary:
+    value: 约18美元加仓、收购价约30美元，账面约0.7倍；若未被收购，林奇事后估算可达500–600美元
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 09-林奇-TacoBell.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_taco_bell_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 被收购而中断的Tenbagger
+  - peter_lynch
+  audit_question: 单店/单模型是否已在至少一个区域跑通并可量化复购？
+  falsification_signal: 对照检验不满足：单店/单模型是否已在至少一个区域跑通并可量化复购？
+- id: lynch_taco_bell_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 被收购而中断的Tenbagger
+  - peter_lynch
+  audit_question: 可开店空间（渗透率）是否仍处<30%的加速期、天花板远未触及？
+  falsification_signal: 对照检验不满足：可开店空间（渗透率）是否仍处<30%的加速期、天花板远未触及？
+- id: lynch_taco_bell_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 逛街选股
+  - 被收购而中断的Tenbagger
+  - peter_lynch
+  audit_question: 是否被主流机构覆盖不足、估值仍按"单店"而非"连锁"定价？
+  falsification_signal: 对照检验不满足：是否被主流机构覆盖不足、估值仍按"单店"而非"连锁"定价？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：可选消费 / 快餐连锁（墨西哥风味）】背景：1970年代末的美国，战后婴儿潮一代正值消费盛年，外出就餐从奢侈变为日常，快餐业迎来黄金期。加州作为人口流入与生活方式创新的前沿，孕育了塔可这一"高蛋白、低肉量、成本可控"的低价完整餐食。彼时快餐连锁的行业渗透率仍处导入期向加速期过渡（<10%），麦当劳已证明标准化复制的威力，而墨西哥风味快餐尚是一片蓝海。竞争格局上，区域性强、全国性弱，谁先把单店模型跑通…
+  市场当时共识：**当时市场预期（Consensus）**：主流机构把快餐视作低门槛、同质化的劳动密集型服务业，给低估值；对区域小连锁更是不屑一顾，认为"不过是卖卷饼的"。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 快餐连锁（墨西哥风味）
+raw_tags_zh:
+- 连锁经营成长
+- 逛街选股
+- 被收购而中断的Tenbagger
+mindset_summary: '**思维模型提炼**：这是"逛街选股"的起点——日常消费体验是最早的研报，但"熟悉"只是线索，须用开店复制与单店经济性去验证。它同时揭示了"被收购型卖飞"：好公司过早被产业资本收走，是成长股投资的结构性遗憾。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 单店餐饮/小盘股
+  master_anchor: 可复制的消费连锁成长股
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看当期利润
+  master_anchor: PEG与门店扩张空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店利润
+  master_anchor: 单店模型×可开店数量
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/09-林奇-TacoBell.md

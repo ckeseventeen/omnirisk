@@ -1,0 +1,133 @@
+case_id: duan_2008_ge
+title: 段永平 × GE：危机抄底单笔盈利超 1 亿美元——框架性复盘
+investor: duan_yongping
+asset:
+  name: 通用电气 GE.N
+  ticker: GE.N
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 危机逆向
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：未披露
+  scope_note: 入库自 段永平/06-段永平-GE.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约 2009（金融危机后，需核实）
+  macro_regime:
+    status: partial
+    summary: 2008 年全球金融危机中，通用电气股价从高位暴跌，其金融子公司 GE Capital 的信用风险一度让市场担忧这家百年工业巨头会否倒下。恐慌情绪下，GE 被当成"金融股"抛售，估值被压缩到极低水平。
+      GE 是典型的"大而不倒"综合工业龙头，业务覆盖航空、能源、医疗、金融等，具备深厚的工业积累与品牌。危机时期，市场把金融子公司的风险线性外推到整个集团，导致"工业资产 + 金融敞口"被一并错杀。这种"把洗澡水和婴儿一起倒掉"的错杀，正是段永平逆向出手的背景。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 工业综合体 / 电气与金融 — GE 的护城河在于规模、品牌、技术积累与多元化业务组合：航空发动机、发电设备、医疗影像等均为全球领先，具备强定价权与客户粘性。即便金融子公司拖累，工业主业仍能产生稳定现金流。
+      核心矛盾是"金融敞口是否会拖垮集团"——市场担心 GE Capital 的坏账与融资能力，而段永平判断 GE 的工业资产价值远超当时市值，"大而不倒"的属性使其大概率能穿越危机。公开报道称其抄底 GE 单笔盈利超
+      1 亿美元，但具体财务数据与建仓细节缺乏一手来源…
+  forced_sellers: 2008 年全球金融危机中，通用电气股价从高位暴跌，其金融子公司 GE Capital 的信用风险一度让市场担忧这家百年工业巨头会否倒下。恐慌情绪下，GE 被当成"金融股"抛售，估值被压缩到极低水平。
+    GE 是典型的"大而不倒"综合工业龙头，业务覆盖航空、能源、医疗、金融等，具备深厚的工业积累与品牌。危机时期，市场把金融子公司的风险线性外推到整个集团，导致…
+  micro_facts:
+    entry_window_overview:
+      value: 约 2009（金融危机后，需核实）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 06-段永平-GE.md
+      note: null
+    industry_and_position_t0:
+      value: 工业综合体 / 电气与金融
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: GE 的护城河在于规模、品牌、技术积累与多元化业务组合：航空发动机、发电设备、医疗影像等均为全球领先，具备强定价权与客户粘性。即便金融子公司拖累，工业主业仍能产生稳定现金流。 核心矛盾是"金融敞口是否会拖垮集团"——市场担心
+        GE Capital 的坏账与融资能力，而段永平判断 GE 的工业资产价值远超当时市值，"大而不倒"的属性使其大概率能穿越危机。公开…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：GE 被视为"被金融子公司拖垮的夕阳巨头"，"鬼故事"是资不抵债、股息难以为继。'
+  non_consensus_thesis: '**：①业绩预期差——市场高估金融拖累，段永平看工业主业韧性；②久期预期差——市场看危机短期，段永平看危机后的修复；③证伪预期差——"GE 会倒下"被其百年积累与"大而不倒"属性证伪。此为框架性推断，具体需核实。'
+  ground_truth_check: 危机是否把优质资产错误定价（金融敞口是否被过度外推）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"以危机价买入被错杀的工业龙头"。安全边际来自工业资产价值与极低估值。具体建仓时点、均价、仓位未见公开披露，需核实。 **持有期跟踪**：最大考验是危机深重时的恐慌，能否"拿得住"取决于对"大而不倒"与资产价值的判断。
+    **卖出退出**：公开报道称单笔盈利超 1 亿美元，但退出路径与时间需核实。从结果看属于"危机错杀后的估值修复兑现"。'
+  upside_convexity: '**当时市场预期**：GE 被视为"被金融子公司拖垮的夕阳巨头"，"鬼故事"是资不抵债、股息难以为继。 **核心预期差**：①业绩预期差——市场高估金融拖累，段永平看工业主业韧性；②久期预期差——市场看危机短期，段永平看危机后的修复；③证伪预期差——"GE
+    会倒下"被其百年积累与"大而不倒"属性证伪。此为框架性推断，具体需核实。'
+  position_sizing:
+    value: 未披露
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-段永平-GE.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 未披露（估算为数年级别）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约 2009（金融危机后，需核实） | 退出: 未披露（需核实）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：公开报道称单笔盈利超 1 亿美元，但退出路径与时间需核实。从结果看属于"危机错杀后的估值修复兑现"。
+  return_summary:
+    value: 自述抄底单笔盈利超 1 亿美元（需核实）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-段永平-GE.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2008_ge_chk_1
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 大而不倒
+  - 低估蓝筹
+  - duan_yongping
+  audit_question: 危机是否把优质资产错误定价（金融敞口是否被过度外推）？
+  falsification_signal: 对照检验不满足：危机是否把优质资产错误定价（金融敞口是否被过度外推）？
+- id: duan_2008_ge_chk_2
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 大而不倒
+  - 低估蓝筹
+  - duan_yongping
+  audit_question: 公司是否"大而不倒"、能穿越危机（存续能力）？
+  falsification_signal: 对照检验不满足：公司是否"大而不倒"、能穿越危机（存续能力）？
+- id: duan_2008_ge_chk_3
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 大而不倒
+  - 低估蓝筹
+  - duan_yongping
+  audit_question: 是否有公开一手数据支撑，而非仅凭传闻？
+  falsification_signal: 对照检验不满足：是否有公开一手数据支撑，而非仅凭传闻？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：工业综合体 / 电气与金融】背景：2008 年全球金融危机中，【某主体】股价从高位暴跌，其金融子公司 GE Capital 的信用风险一度让市场担忧这家百年工业巨头会否倒下。恐慌情绪下，GE
+  被当成"金融股"抛售，估值被压缩到极低水平。 GE 是典型的"大而不倒"综合工业龙头，业务覆盖航空、能源、医疗、金融等，具备深厚的工业积累与品牌。危机时期，市场把金融子公司的风险线性外推到整个集团，导致… 市场当时共识：**当时市场预期**：GE
+  被视为"被金融子公司拖垮的夕阳巨头"，"鬼故事"是资不抵债、股息难以为继。 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 工业综合体 / 电气与金融
+raw_tags_zh:
+- 危机逆向
+- 大而不倒
+- 低估蓝筹
+mindset_summary: '**思维模型**：危机中"把婴儿和洗澡水一起倒掉"时，若能确认核心资产价值与存续能力，低估值即机会；但要区分暂时冲击与结构性衰退。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 金融风险股
+  master_anchor: 工业资产价值股
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 按金融危机给极低 PE/PB
+  master_anchor: 分部资产价值(SOTP)重估
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: GE Capital 坏账
+  master_anchor: 工业主业现金流与品牌
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/06-段永平-GE.md

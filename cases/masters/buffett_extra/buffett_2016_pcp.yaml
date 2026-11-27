@@ -1,0 +1,141 @@
+case_id: buffett_2016_pcp
+title: 巴菲特 × 精密铸件 PCP（2016）：321 亿美元的“最大收购”——买贵了
+investor: warren_buffett
+asset:
+  name: 精密铸件 Precision Castparts（PCP / PCC）
+  ticker: PCP
+  market: US
+  instrument: control_buyout
+meta:
+  era_stage: 高价全资收购
+  outcome_class: mixed
+  capital_constraint: 仓位与资金约束：伯克希尔史上最大单笔收购，约 321 亿美元
+  scope_note: 入库自 巴菲特/19-巴菲特-精密铸件PCP-2016.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2016（全资收购，约 321 亿美元）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2016 年航空业处于景气高点，精密零部件需求旺盛；低利率环境支持高估值并购。但周期顶点买入，为后续下行埋下伏笔。 **渗透率与空间**：PCP 所在的航空精密铸件是高壁垒细分赛道，属存量成熟
+      + 周期波动行业，增长依赖航空周期与燃气轮机需求。 **竞争格局**：PCP 是航空上游“卡脖子”环节的隐形冠军，生产复杂高温金属部件，客户转换成本极高，工艺壁垒突出，竞争格局优良。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 航空航天与工业精密零部件 / 高温合金铸造 — **行业地位**：PCP 创立于 1968 年，主营航空航天、能源与工业用精密金属零部件，是航空供应链高端环节龙头，护城河真实存在。 **商业模式与护城河**：工艺壁垒
+      + 客户转换成本 + 认证壁垒构成护城河，属于巴菲特偏好的“好公司”——问题不在公司质地，而在价格与买入时点。 **当时财务剖析**：2015 年营收约 100 亿美元，收购 PE 约 25 倍（看似不高），但正值行业景气高点、盈利处于高基数。巴菲特以约
+      321 亿美…
+  forced_sellers: '**宏观环境**：2016 年航空业处于景气高点，精密零部件需求旺盛；低利率环境支持高估值并购。但周期顶点买入，为后续下行埋下伏笔。 **渗透率与空间**：PCP 所在的航空精密铸件是高壁垒细分赛道，属存量成熟
+    + 周期波动行业，增长依赖航空周期与燃气轮机需求。 **竞争格局**：PCP 是航空上游“卡脖子”环节的隐形冠军，生产复杂高温金属部件，客户转换成…'
+  micro_facts:
+    entry_window_overview:
+      value: 2016（全资收购，约 321 亿美元）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 19-巴菲特-精密铸件PCP-2016.md
+      note: null
+    industry_and_position_t0:
+      value: 航空航天与工业精密零部件 / 高温合金铸造
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：PCP 创立于 1968 年，主营航空航天、能源与工业用精密金属零部件，是航空供应链高端环节龙头，护城河真实存在。 **商业模式与护城河**：工艺壁垒 + 客户转换成本 + 认证壁垒构成护城河，属于巴菲特偏好的“好公司”——问题不在公司质地，而在价格与买入时点。
+        **当时财务剖析**：2015 年营收约 100 亿美元，收购 PE 约 2…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场认可 PCP 的龙头地位，航空景气高点下盈利强劲，25 倍 PE 被认为“合理”。 **定价逻辑对比**：'
+  non_consensus_thesis: （反向教训）**：①业绩差——正常盈利潜力被高估，营收从 100 亿降至 73 亿美元；②久期差——把景气高点盈利当作常态；③证伪差——巴菲特承认“对正常盈利潜力过于乐观”，在衡量未来平均收益时判断错误，因而算错了合理收购价。
+  ground_truth_check: 收购 PE 是否隐含了景气高点的“高基数盈利”？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“买下业内最好的优秀公司，并让原 CEO 继续掌舵”。2016 年以约 321 亿美元全资收购，无人左右其决定，属于“非强制性错误”。 **持有期跟踪**：2020
+    年疫情令航空业停摆，PCP 裁员约 1.34 万人（占 40%），营收从约 100 亿降至 73 亿美元，触发约 98-110 亿美元减值。 **卖出退出**：未清仓。巴菲特在 2021 年股东信中坦诚：“我为这家公司付出了太多……这是一个很大的错误。”直到
+    2024-2025 年航空复苏与 AI 数据中心燃气轮机需求爆发…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场认可 PCP 的龙头地位，航空景气高点下盈利强劲，25 倍 PE 被认为“合理”。 **定价逻辑对比**： **核心预期差（反向教训）**：①业绩差——正常盈利潜力被高估，营收从
+    100 亿降至 73 亿美元；②久期差——把景气高点盈利当作常态；③证伪差——巴菲特承认“对正常盈利潜力过于乐观”，在衡量未来平均收益时判断错误，因而算错了合理收购价。'
+  position_sizing:
+    value: 伯克希尔史上最大单笔收购，约 321 亿美元
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 19-巴菲特-精密铸件PCP-2016.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 9 年（持续持有中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2016（全资收购，约 321 亿美元） | 退出: 至今持有（未退出；2020 年大额商誉减值）'
+  exit_type: ongoing
+  exit_reason: 退出**：未清仓。巴菲特在 2021 年股东信中坦诚：“我为这家公司付出了太多……这是一个很大的错误。”直到 2024-2025 年航空复苏与 AI 数据中心燃气轮机需求爆发，基本面才重创新高——好公司最终兑现，但用了近十年。
+  return_summary:
+    value: 2020 年减记约 98-110 亿美元；巴菲特承认“付出太多”，回报远低于预期
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 19-巴菲特-精密铸件PCP-2016.md
+    note: null
+  failure_taxonomy:
+  - cycle_top_entry_or_overpay
+reusable_checks:
+- id: buffett_2016_pcp_chk_1
+  trigger_tags:
+  - 高价全资收购
+  - 隐形冠军
+  - 周期顶点误判
+  - commodity_cycle
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 收购 PE 是否隐含了景气高点的“高基数盈利”？
+  falsification_signal: 对照检验不满足：收购 PE 是否隐含了景气高点的“高基数盈利”？
+- id: buffett_2016_pcp_chk_2
+  trigger_tags:
+  - 高价全资收购
+  - 隐形冠军
+  - 周期顶点误判
+  - commodity_cycle
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 是否为“好公司”支付了远超内在价值的溢价？
+  falsification_signal: 对照检验不满足：是否为“好公司”支付了远超内在价值的溢价？
+- id: buffett_2016_pcp_chk_3
+  trigger_tags:
+  - 高价全资收购
+  - 隐形冠军
+  - 周期顶点误判
+  - commodity_cycle
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 是否对正常化盈利潜力做了过于乐观的假设？
+  falsification_signal: 对照检验不满足：是否对正常化盈利潜力做了过于乐观的假设？
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_2007_bnsf
+  rationale: 两笔百亿级重资产全资并购对照：BNSF 拥有不可复制路网越拿越值钱，PCP 买在航空景气高点叠加疫情触发百亿商誉减值
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：航空航天与工业精密零部件 / 高温合金铸造】背景：**宏观环境**：2016 年航空业处于景气高点，精密零部件需求旺盛；低利率环境支持高估值并购。但周期顶点买入，为后续下行埋下伏笔。
+  **渗透率与空间**：【某主体】 所在的航空【某主体】是高壁垒细分赛道，属存量成熟 + 周期波动行业，增长依赖航空周期与燃气轮机需求。 **竞争格局**：【某主体】 是航空上游“卡脖子”环节的隐形冠军，生产复杂高温金属部件，客户转换成…
+  市场当时共识：**当时市场预期（Consensus）**：市场认可 【某主体】 的龙头地位，航空景气高点下盈利强劲，25 倍 PE 被认为“合理”。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 航空航天与工业精密零部件 / 高温合金铸造
+raw_tags_zh:
+- 高价全资收购
+- 隐形冠军
+- 周期顶点误判
+mindset_summary: '**思维模型**：即便杰出公司，在景气高点付高价，也可能需要很多年才能产出与支付价格匹配的价值；“好公司≠好投资”，价格与买入时点至关重要。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 高壁垒隐形冠军
+  master_anchor: 好公司值得溢价全资收购
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 估值体系
+  market_anchor: 25 倍 PE 看似合理
+  master_anchor: 按正常盈利潜力定价
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 看待周期
+  market_anchor: 景气延续
+  master_anchor: 未充分预期下行
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+source_doc_path: 大师交易复盘/巴菲特/19-巴菲特-精密铸件PCP-2016.md

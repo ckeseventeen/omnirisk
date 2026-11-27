@@ -1,0 +1,124 @@
+case_id: buffett_2013_kraft_heinz
+title: 卡夫亨氏 2013/2015（联合 3G 杠杆并购 → 2019 减值 $154 亿）
+investor: warren_buffett
+asset:
+  name: The Kraft Heinz Company
+  ticker: KHC
+  market: US
+  instrument: pref_plus_warrant
+meta:
+  era_stage: structured_buyout_mega_deal
+  outcome_class: structural_mistake
+  capital_constraint: 大资金联合 PE（3G Capital）做百亿美元级杠杆并购，将部分普通股风险叠加至品牌消费整合
+  scope_note: 亨氏与合并条款、2019 减值来自一手披露；合并估值口径与全程总回报无定论
+state_at_entry:
+  entry_window: 2013-02 (Heinz) & 2015-03 (Kraft merger)
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2013 年后美国消费稳健、低利率环境利好并购，3G Capital 以“零基预算+激进成本控制”著称，二者联手被视为强强联合。 **行业渗透率与空间**：包装食品属存量成熟行业（渗透率
+      >60%），增长依赖提价、并购与成本削减，而非需求爆发。 **竞争格局**：零售系统力量崛起——亚马逊、沃尔玛、Costco 等巨头自有品牌（如 Kirkland）崛起，传统大品牌差异化不足，定价权被侵蚀。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: structural_decline
+    note: 传统包装加工食品渗透率见顶，零售商（如沃尔玛/Costco 自有品牌）议价力上升，品牌溢价悄然衰减
+  forced_sellers: 无被迫卖方；相反，伯克希尔与 3G 是以较收盘价溢价约 20% 私有化亨氏，并在 2015 年为 Kraft 支付了过高对价
+  micro_facts:
+    heinz_berkshire_capital_usd_b:
+      value: 12.12
+      tier: primary
+      unit: USD_B
+      alternatives: []
+      source: null
+      note: $41.2 亿普通股 + $80 亿 9% 累积永续优先股 + 认股权证；后 2015 合并再出 $50 亿资助特别股息
+    heinz_ev_ebitda_2013:
+      value: 13.9
+      tier: secondary
+      unit: x
+      alternatives: []
+      source: 据 DEFM14A 次级整理
+      note: null
+    kraft_merged_valuation_usd_b:
+      value: 46.0
+      tier: disputed
+      unit: USD_B
+      alternatives:
+      - 50.0
+      - 62.6
+      source: null
+      note: 合并估值口径 $460–626 亿不等
+consensus_vs_variant:
+  market_priced_in: 2015 合并初期市场追捧 3G 的零基预算（ZBB）降本增效模板，给予高并购估值
+  non_consensus_thesis: 事后看这恰恰是‘掉进了当时的共识叙事’——高估了传统包装食品品牌粘性，低估了零售商议价力上升与过度砍成本对品牌力的反噬
+  ground_truth_check: 独立审计‘调整后 EBITDA’的每一项调整，并核查利润上升是来自销量/真定价权增长，还是来自砍研发与砍品牌营销费用
+payoff_structure:
+  downside_protection: 优先股部分（$80 亿 9% 优先股）确实成功保全并溢价赎回；但合并后普通股高估 + 高杠杆暴露在品牌衰减中，失去安全边际
+  upside_convexity: 成本削减有硬天花板，品牌萎缩导致估值与盈利戴维斯双杀
+  position_sizing:
+    value: 持有合并后公司约 26.7–27.5% 为最大股东（长期套牢至今未退出）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 11
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 2013 年至今（截至 2024 年底）仍持有
+  exit_type: ongoing
+  exit_reason: 2019-02 计提 $154 亿商誉与品牌减值、削减股息并披露 SEC 调查，股价单日 -27.5%；巴菲特公开承认“我们为 Kraft 付价过高”，低估了零售商议价力与品牌力衰减（9% 优先股曾于
+    2016-06 以 $83.2 亿溢价赎回）
+  return_summary:
+    value: 优先股收回 $83.2 亿；普通股较合并峰值跌约 70%（全程总回报无定论）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+  failure_taxonomy:
+  - overpaying_in_ma
+  - cost_cutting_erodes_moat
+  - retailer_bargaining_power_shift
+reusable_checks:
+- id: cost_cut_is_not_a_moat
+  trigger_tags:
+  - consumer_brand
+  - ma_roll_up
+  - cost_cutting
+  - adjusted_ebitda
+  - goodwill_risk
+  audit_question: 成本削减不是护城河：短期利润率上升，是来自真实的定价权和产品力，还是靠砍掉品牌营销/研发投入透支未来？
+  falsification_signal: 有机销量持续萎缩、商超自有品牌抢占货架、毛利/EBITDA 改善高度依赖裁员与压减营销开支
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_1972_sees_candies
+  rationale: 消费品牌的正反照妖镜：See's 靠真实定价权持续复利 50 年，卡夫亨氏因高价并购+过度降本透支品牌力引发 $154 亿减值
+unverified_notes:
+- 合并估值 $460 亿 vs $500 亿 vs $626 亿口径冲突
+- 全程总回报无定论；普通股较合并峰值跌约 70% 属次级时点口径
+blind_prompt_hint: 2015年低利率环境下，一家擅长极限降本的PE邀你联合把两家百年包装食品巨头合并，故事是‘强强联合+零基预算砍成本大幅提升EBITDA’，但收购估值不便宜且超市自有品牌正在崛起。你会为这个降本故事买单吗？
+industry: 包装食品 / 调味品与快消
+raw_tags_zh:
+- 品牌护城河误判
+- 高价收购
+- 渠道变革
+mindset_summary: '**思维模型**：再好的公司，支付过高价格也会变成糟糕投资；品牌护城河必须经受零售商自有品牌与消费变迁的检验；成本削减不可替代长期品牌投入。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 强品牌消费品（给高估值）
+  master_anchor: 稳定需求的永续持有
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 高溢价并购 + 成本削减
+  master_anchor: 未充分计入渠道变革风险
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待零售商
+  market_anchor: 可被品牌力压制
+  master_anchor: 高估自身议价能力
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/18-巴菲特-卡夫亨氏-2013.md

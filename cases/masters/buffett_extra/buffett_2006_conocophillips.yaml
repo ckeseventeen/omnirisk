@@ -1,0 +1,139 @@
+case_id: buffett_2006_conocophillips
+title: 巴菲特 × 康菲石油（2006）：油价顶点的择时之殇——亏约 26 亿美元
+investor: warren_buffett
+asset:
+  name: 康菲石油（ConocoPhillips，COP.N）
+  ticker: COP.N
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 周期顶部误判
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：2008 年约 8,490 万股，成本约 70 亿美元，曾为前五大持仓
+  scope_note: 入库自 巴菲特/17-巴菲特-康菲石油-2006.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2006（股价约 65 美元，油价约 70 美元上方）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2006-2008 年全球经济过热，油价从 70 美元一路冲至 2008 年 7 月的 147 美元历史峰值；随后金融危机爆发，油价在半年内跌至 40 美元下方，波动极其剧烈。
+      **渗透率与空间**：不适用；石油是典型大宗商品，价格由全球供需与宏观周期决定，周期拐点难以预测。 **竞争格局**：康菲是全球最大的独立勘探与生产公司之一，纯上游业务使其业绩高度依赖油价——这种“大宗商品型”特征与巴菲特偏好的品牌/特许经营型企业截然不同。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 石油天然气 / 上游勘探与生产（E&P） — **行业地位**：康菲石油由康诺科与菲利普斯石油 2002 年合并而成，总部位于休斯顿，是全球顶级独立 E&P 公司。 **商业模式与护城河**：护城河薄弱。油价上涨时利润丰厚，油价下跌时压力巨大；缺乏品牌溢价与客户黏性，本质是大宗商品价格敞口。
+      **当时财务剖析**：2006 年股价约 65 美元，巴菲特认为“油价不跌，股价永远不贵”；随着油价攀升不断加仓，至 2008 年持有约 8,490 万股，成本约 70 亿美元（成本价口径约…
+  forced_sellers: '**宏观环境**：2006-2008 年全球经济过热，油价从 70 美元一路冲至 2008 年 7 月的 147 美元历史峰值；随后金融危机爆发，油价在半年内跌至 40 美元下方，波动极其剧烈。
+    **渗透率与空间**：不适用；石油是典型大宗商品，价格由全球供需与宏观周期决定，周期拐点难以预测。 **竞争格局**：康菲是全球最大的独立勘探与生产公司之一，纯上…'
+  micro_facts:
+    entry_window_overview:
+      value: 2006（股价约 65 美元，油价约 70 美元上方）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 17-巴菲特-康菲石油-2006.md
+      note: null
+    industry_and_position_t0:
+      value: 石油天然气 / 上游勘探与生产（E&P）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：康菲石油由康诺科与菲利普斯石油 2002 年合并而成，总部位于休斯顿，是全球顶级独立 E&P 公司。 **商业模式与护城河**：护城河薄弱。油价上涨时利润丰厚，油价下跌时压力巨大；缺乏品牌溢价与客户黏性，本质是大宗商品价格敞口。
+        **当时财务剖析**：2006 年股价约 65 美元，巴菲特认为“油价不跌，股价永远不贵”；随着油价攀升不断加…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场处于油价狂热之中，普遍相信新兴市场需求将长期推高油价，“用完即贵”成为主流叙事。 **定价逻辑对比**：'
+  non_consensus_thesis: （反向教训）**：①业绩差——高油价不可持续，金融危机令需求骤降；②久期差——把短周期顶点当作长期常态；③证伪差——巴菲特自承“没有能力预测油价”，却在油价近顶时做了大规模择时判断，违背自身原则。
+  ground_truth_check: 投资逻辑是否建立在对大宗商品价格的预测上（应回避）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“世界经济升温推高油价，康菲值得增持”。2006 年小幅建仓约 1,800 万股，此后越涨越买；此次投资没有与芒格或他人商量，埋下决策缺陷。 **持有期跟踪**：油价一路冲高带来账面浮盈，强化了信心；但油价在
+    147 美元见顶后急转直下，市场由“一个非理性转向另一个非理性”。 **卖出退出**：2008 年底股价跌破 50 美元时割肉，巨亏约 26 亿美元。巴菲特在 2008 年股东信中写道：“我在油气价格接近顶峰时买入大量康菲股票，完全没有预料到下半年能源价格的大幅下跌。”并总结：“…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场处于油价狂热之中，普遍相信新兴市场需求将长期推高油价，“用完即贵”成为主流叙事。 **定价逻辑对比**： **核心预期差（反向教训）**：①业绩差——高油价不可持续，金融危机令需求骤降；②久期差——把短周期顶点当作长期常态；③证伪差——巴菲特自承“没有能力预测油价”，却在油价近顶时做了大规模择时判断，违背自身原则。'
+  position_sizing:
+    value: 2008 年约 8,490 万股，成本约 70 亿美元，曾为前五大持仓
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 17-巴菲特-康菲石油-2006.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 2-3 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2006（股价约 65 美元，油价约 70 美元上方） | 退出: 2008 年底至 2009（股价跌破 50 美元时割肉）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：2008 年底股价跌破 50 美元时割肉，巨亏约 26 亿美元。巴菲特在 2008 年股东信中写道：“我在油气价格接近顶峰时买入大量康菲股票，完全没有预料到下半年能源价格的大幅下跌。”并总结：“悲观是你的朋友，兴奋是你的敌人。”
+  return_summary:
+    value: 巨亏约 26 亿美元（浮亏转实亏，另一口径为持仓减记）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 17-巴菲特-康菲石油-2006.md
+    note: null
+  failure_taxonomy:
+  - cycle_top_entry_or_overpay
+reusable_checks:
+- id: buffett_2006_conocophillips_chk_1
+  trigger_tags:
+  - 周期顶部误判
+  - commodity_cycle
+  - 宏观择时失误
+  - 非强制性错误
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 投资逻辑是否建立在对大宗商品价格的预测上（应回避）？
+  falsification_signal: 对照检验不满足：投资逻辑是否建立在对大宗商品价格的预测上（应回避）？
+- id: buffett_2006_conocophillips_chk_2
+  trigger_tags:
+  - 周期顶部误判
+  - commodity_cycle
+  - 宏观择时失误
+  - 非强制性错误
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 是否处于行业景气/价格的历史高位，且“这次不一样”叙事盛行？
+  falsification_signal: 对照检验不满足：是否处于行业景气/价格的历史高位，且“这次不一样”叙事盛行？
+- id: buffett_2006_conocophillips_chk_3
+  trigger_tags:
+  - 周期顶部误判
+  - commodity_cycle
+  - 宏观择时失误
+  - 非强制性错误
+  - warren_buffett
+  - cycle_top_entry_or_overpay
+  audit_question: 重大决策是否经过独立第二意见的制衡？
+  falsification_signal: 对照检验不满足：重大决策是否经过独立第二意见的制衡？
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_2019_occidental
+  rationale: 巴菲特能源投资的惨痛进化：2006 油价高点裸买康菲普通股巨亏，2019 西方石油改用 8% 优先股+权证保底、出清后再买普通股
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：巨亏约 26 亿美元（浮亏转实亏，另一口径为持仓减记）
+blind_prompt_hint: 【所属行业：石油天然气 / 上游勘探与生产（E&P）】背景：**宏观环境**：2006-2008 年全球经济过热，油价从 70 美元一路冲至 2008 年 7 月的 147 美元历史峰值；随后金融危机爆发，油价在半年内跌至
+  40 美元下方，波动极其剧烈。 **渗透率与空间**：不适用；石油是典型大宗商品，价格由全球供需与宏观周期决定，周期拐点难以预测。 **竞争格局**：康菲是全球最大的独立勘探与生产公司之一，纯上… 市场当时共识：**当时市场预期（Consensus）**：市场处于油价狂热之中，普遍相信新兴市场需求将长期推高油价，“用完即贵”成为主流叙事。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 石油天然气 / 上游勘探与生产（E&P）
+raw_tags_zh:
+- 周期顶部误判
+- 宏观择时失误
+- 非强制性错误
+mindset_summary: '**思维模型**：不要对无法预测的大宗商品价格做择时；对商品型公司，“低 PE 高盈利”往往正是周期顶点的陷阱信号。重大决策应有芒格式制衡。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 高景气周期股
+  master_anchor: 油价不跌则“永远不贵”
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 估值体系
+  market_anchor: 跟随油价 give high PE
+  master_anchor: 线性外推高油价
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+- dimension: 看待风险
+  market_anchor: 忽视均值回归
+  master_anchor: 未充分预期价格暴跌
+  headers: 维度 | 市场当时的定价锚 | 巴菲特当时的定价锚
+source_doc_path: 大师交易复盘/巴菲特/17-巴菲特-康菲石油-2006.md

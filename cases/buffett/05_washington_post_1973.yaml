@@ -1,0 +1,125 @@
+case_id: buffett_1973_washington_post
+title: 华盛顿邮报 1973（4折买入特许经营，持有 41 年）
+investor: warren_buffett
+asset:
+  name: The Washington Post Company
+  ticker: WPO
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: franchise_moat
+  outcome_class: big_winner
+  capital_constraint: 保险浮存金支撑长期持股，无需因短期 25% 账面浮亏被迫止损
+  scope_note: 1973–1985 年回报可据股东信推算，全程 41 年总回报无一手单一数字
+state_at_entry:
+  entry_window: 1973-mid
+  macro_regime:
+    status: partial
+    summary: 1973–1974 年美国滞胀与漂亮 50 崩盘超级熊市，叠加水门事件政治风波，估值遭到系统性杀跌；待补当时 10Y 美债与 CPI 精确值
+    rate_cycle: null
+    liquidity_state: bear_market_panic
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 首都垄断性日报 + Newsweek + 电视台牌照构成的区域特许经营权
+  forced_sellers: 1973–74 熊市情绪极度悲观，华尔街普遍知晓其内在价值 $4–5 亿却因害怕继续下跌无人敢买
+  micro_facts:
+    purchase_cost_usd_m:
+      value: 10.6
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: 伯克希尔 1985 年信
+      note: 买入 467,150 股 B 类股
+    ownership_pct_initial:
+      value: 9.0
+      tier: disputed
+      unit: '%'
+      alternatives:
+      - 12.0
+      source: null
+      note: 初始占比 9% vs 12% 口径冲突；后因公司回购被动升至 18.4%
+    market_cap_at_entry_usd_m:
+      value: 100.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 市值由约 $1.75–1.80 亿跌至 $8000 万–$1 亿
+    estimated_intrinsic_value_usd_m:
+      value: 400-500
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: 1985 年信
+      note: 按电视台 + Newsweek + 首都日报分部加总估算，买价不超过每股企业价值四分之一
+consensus_vs_variant:
+  market_priced_in: 熊市恐慌与短期政治/广告周期担忧导致二级市场报价长期脱离资产清算与特许经营价值
+  non_consensus_thesis: 优势不在独门洞见，而在态度与久期——在市场报价低于分部加总内在价值四分之一时买好生意，并忍受后续再跌 25%
+  ground_truth_check: 独立分部加总（SOTP）测算电视台牌照、杂志与报纸的私人市场成交价，并持续观察经营基本面而非股价报价
+payoff_structure:
+  downside_protection: 极深安全边际（不超过内在价值 25%）+ 公司低位持续回购被动推升持股比例（9%→18.4%）
+  upside_convexity: 估值向内在价值回归 × 41 年特许经营盈利复利 × 回购乘数
+  position_sizing:
+    value: $1060 万（约占当时公司 9%-12%）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 41
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1973 年中至 2014-06
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 2014-06 免税分拆退出，以 1,620,190 股换取迈阿密电视台 WPLG + 伯克希尔股票 + $3.277 亿现金
+  return_summary:
+    value: 1973–1985 回报约 20.8 倍（年化约 27%）；41 年全程无单一一手总回报数字
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: 1985 年底赎回所得+市值合计 $2.21 亿为一手；年化为估算
+  failure_taxonomy: []
+reusable_checks:
+- id: sotp_discount_vs_mr_market_drawdown
+  trigger_tags:
+  - bear_market_panic
+  - sotp_discount
+  - post_entry_drawdown
+  - share_buyback
+  audit_question: 买入后若公司经营依然良好但股价再跌 25%，我的资金久期和止损纪律是会让我被洗出去，还是能拿住等价值回归？
+  falsification_signal: 下跌并非单纯熊市杀估值，而是核心特许经营权出现结构性替代（如后来互联网瓦解传统报业广告）
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: buffett_1962_berkshire_textile
+  rationale: 同样是市场极度折价买入，华盛顿邮报买的是高壁垒特许经营资产，纺织买的是资本吞噬型衰退产业
+unverified_notes:
+- 初始持股占比 9% vs 12% 冲突
+- 41 年全程总回报无一手单一数字
+blind_prompt_hint: 1973年大熊市中，一家拥有首都垄断报纸、知名周刊与电视台牌照的媒体公司分部加总值4–5亿美元，股市只给1亿美元市值。你买入后1974年底它又跌了25%至800万，但公司经营照常良好。你会止损还是拿住？
+industry: 传媒 / 报纸、杂志与电视广播
+raw_tags_zh:
+- 危机折价
+- 特许经营权重估
+- 垄断定价权
+mindset_summary: '**思维模型**：把“政治 / 题材风险”与“经济特许权”分开。市场常因非经济因素（政治报复、行业标签）错杀资产，而真正的价值来自能否持续提价的特许权。用股东盈余折现，而非用股价趋势判断。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 受政治报复、牌照堪忧的困境媒体股
+  master_anchor: 拥有本地垄断提价权的特许经营资产
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 看当期股价下跌趋势与政治风险
+  master_anchor: 用股东盈余 / 无风险利率折现，SOTP 重估
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: 电视台牌照、水门事件后续
+  master_anchor: 垄断定价权、利润率修复空间
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/07-巴菲特-华盛顿邮报-1973.md

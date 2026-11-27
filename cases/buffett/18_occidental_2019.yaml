@@ -1,0 +1,96 @@
+case_id: buffett_2019_occidental
+title: "西方石油 2019 优先股 + 2022 普通股（从贷款人到大股东两步走）"
+investor: warren_buffett
+asset:
+  name: "Occidental Petroleum"
+  ticker: "OXY"
+  market: "US"
+  instrument: "pref_plus_warrant"
+
+meta:
+  era_stage: "structured_lender_to_major_shareholder"
+  outcome_class: "ongoing"
+  capital_constraint: "千亿现金池再次发挥危机/并购‘最后贷款人’垄断议价力，先拿 8% 优先股+权证，等行业出清与资产负债表修复后再加仓普通股"
+  scope_note: "数据截止 2024 年底；2026-01 收购 OxyChem 仅作范围外注脚；普通股总成本无单一一手数字"
+
+state_at_entry:
+  entry_window: "2019-04 (preferred) & 2022-03+ (common)"
+  macro_regime:
+    status: "partial"
+    summary: "2019 年油气并购杠杆扩张期（随后 2020 负油价冲击几乎击穿 OXY）；2022 年俄乌冲突叠加全球能源资本开支长期不足引发高油价通胀周期；待补 WTI 油价曲线与通胀一手值"
+    rate_cycle: "2022_inflation_hiking_cycle"
+    liquidity_state: "commodity_supply_tightness"
+  industry_penetration:
+    stage: "mature"
+    note: "美国二叠纪盆地（Permian Basin）核心低成本页岩油气资产，大宗商品周期属性强，生死线在于盈亏平衡油价"
+  forced_sellers: "2019 年 OXY 为击败 Chevron 竞购 Anadarko 急需 $100 亿现金过桥，‘OXY 需要伯克希尔远多于伯克希尔需要 OXY’"
+  micro_facts:
+    preferred_principal_2019_usd_b:
+      value: 10.0
+      unit: "USD_B"
+      tier: "primary"
+      source: "2019 公告 / 股东信"
+      note: "8% 累积永续优先股（年股息 $8 亿）+ 认股权证 8000 万股 @ $62.50（反稀释调整后 83.86M 股 @ $59.62）"
+    common_shares_2024_end:
+      value: 264941431
+      unit: "shares"
+      tier: "primary"
+      source: "SEC Form 4 / 2024 底披露"
+      note: "占约 27–28%，2024 底市值约 $120 亿，FERC 批准可增持至 50%；普通股均价无单一一手数字"
+    fy2021_fcf_usd_b:
+      value: 7.564
+      unit: "USD_B"
+      tier: "secondary"
+      source: "SEC 10-K 次级汇总"
+      note: "FY2021 收入 $259.56 亿、净利润 $23.22 亿"
+    fy2022_fcf_usd_b:
+      value: 12.313
+      unit: "USD_B"
+      tier: "secondary"
+      source: "SEC 10-K 次级汇总"
+      note: "油价飙升年：收入 $366.34 亿、净利润 $133.04 亿"
+    common_avg_cost:
+      value: "无单一一手数字"
+      tier: "unverified"
+
+consensus_vs_variant:
+  market_priced_in: "2019 担忧 OXY 高杠杆收购吞象；2022 担忧能源转型长期终结油气与油价周期见顶"
+  non_consensus_thesis: "第一步不赌油价，靠 8% 优先股+权证做贷款人收息保底；第二步等 2020 危机活下来、2022 资产负债表大幅降杠杆且美国二叠纪低成本资源战略价值凸显后，再公开市场大举建仓普通股"
+  ground_truth_check: "把大宗商品股买入价与‘盈亏平衡油价（约 $40/桶）’及自由现金流还债速度挂钩，而不是按上季度高油价盈利线性外推"
+
+payoff_structure:
+  downside_protection: "2019 阶段靠 8% 累积永续优先股扛过 2020 负油价破产边缘（普通股腰斩时优先股仍收息）；2022 阶段在债务显著下降后才买普通股"
+  upside_convexity: "8386 万股认股权证 + 约 28% 普通股共同绑定通胀/能源供给约束的长期右尾"
+  position_sizing:
+    value: "$100 亿优先股（部分赎回）+ 约 2.65 亿普通股（2024 底市值约 $120 亿，占 27–28%）"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 5.5
+    unit: "years"
+    tier: "primary"
+    note: "2019 年至今（截至 2024 底）进行中，未卖出普通股"
+  exit_type: "ongoing"
+  exit_reason: "进行中，长期核心能源持仓（2026-01 收购 OxyChem $97 亿仅作范围外注脚）"
+  return_summary:
+    value: "进行中（优先股每年收息 $8 亿基数；普通股总成本与收益无单一一手数字）"
+    tier: "secondary"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "two_step_lender_then_equity_and_breakeven_price"
+    trigger_tags: ["commodity_cycle", "structured_deal", "preferred_warrant", "balance_sheet_repair", "inflation_hedge"]
+    audit_question: "买周期/大宗商品标的时，我的安全边际是锚定在‘行业盈亏平衡成本线’与资产负债表修复，还是被上季度景气高点利润骗进去？能否分两步先保底再加杠杆/权益？"
+    falsification_signal: "在高负债尚未修复、油价处于周期高位时盲目按低 PE 线性外推买进普通股"
+
+relations:
+  - type: "REUSES_PAYOFF_PLAYBOOK"
+    target_case_id: "buffett_2011_bank_of_america"
+    rationale: "再次精准复用‘8% 高息优先股 + 长期认股权证’结构化模板，并在资产负债表修复后进入第二步普通股重仓"
+
+unverified_notes:
+  - "普通股总成本与平均成本未在一手来源中找到单一数字"
+  - "2026-01-02 以 $97 亿收购 OxyChem 超出 2024 年底范围，仅作注脚"
+
+blind_prompt_hint: "2019年一家油气公司为竞购对手大幅举债、急需100亿美元现金，你拿到了8%优先股+认股权证。2020年负油价它险些破产，但活了下来并在2022年油价飙升后狂赚123亿自由现金流快速还债。你会从‘贷款人’切换成28%普通股大股东吗？锚定什么指标？"

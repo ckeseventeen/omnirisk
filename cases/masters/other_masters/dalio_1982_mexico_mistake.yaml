@@ -1,0 +1,139 @@
+case_id: dalio_1982_mexico_mistake
+title: 达利欧 × 墨西哥债务危机（1982）：惨败催生的系统化转身
+investor: ray_dalio
+asset:
+  name: 美国股票、债券等风险资产（押注美国经济崩溃）
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 宏观误判
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：高度集中的单向押注（具体未公开）
+  scope_note: 入库自 其他大师/07-达利欧-墨西哥债务-1982.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1982 年（墨西哥债务违约前后）
+  macro_regime:
+    status: partial
+    summary: 1982 年，墨西哥宣布无力偿还巨额外债，引发拉美债务危机。当时美国经济正处于沃尔克执掌美联储下的激进加息抗通胀末期，基准利率一度高达约 15%~20%，经济深度衰退、失业率高企。年少的达利欧据此推演：拉美债务违约将拖垮美国银行体系，进而引发类似
+      1929 年的大萧条。 这是一个逻辑上"合理"的推演，但忽略了关键变量：美联储与里根政府有强烈的政治意愿与政策工具去阻断危机传导。1982 年后美联储大幅降息、监管宽容、 debt restructuring 推进，美国经济不仅没有崩溃，反而开启了长达二十年的繁荣。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 宏观对冲 / 国家信用风险 — - **制度地位与话语权**：美元与美国国债是全球避险资产的核心，美国拥有全球最强的政策应对能力与资本市场监管体系。 - **商业模式与结构**：美国银行体系虽受拉美坏账冲击，但资本充足、有联邦储备体系作为最后贷款人。
+      - **当时财务与估值**：美股估值处于历史低位，经济虽衰退但基本面韧性远超新兴市场。 - **核心矛盾 / 危机**：达利欧看到的"银行坏账"确实存在，但他错误地将"局部问题"外推为"体系崩溃"，低估了政策的缓冲作用。
+  forced_sellers: 1982 年，墨西哥宣布无力偿还巨额外债，引发拉美债务危机。当时美国经济正处于沃尔克执掌美联储下的激进加息抗通胀末期，基准利率一度高达约 15%~20%，经济深度衰退、失业率高企。年少的达利欧据此推演：拉美债务违约将拖垮美国银行体系，进而引发类似
+    1929 年的大萧条。 这是一个逻辑上"合理"的推演，但忽略了关键变量：美联储与里根政府有强烈的政治意愿与政策…
+  micro_facts:
+    entry_window_overview:
+      value: 1982 年（墨西哥债务违约前后）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 07-达利欧-墨西哥债务-1982.md
+      note: null
+    industry_and_position_t0:
+      value: 宏观对冲 / 国家信用风险
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **制度地位与话语权**：美元与美国国债是全球避险资产的核心，美国拥有全球最强的政策应对能力与资本市场监管体系。 - **商业模式与结构**：美国银行体系虽受拉美坏账冲击，但资本充足、有联邦储备体系作为最后贷款人。
+        - **当时财务与估值**：美股估值处于历史低位，经济虽衰退但基本面韧性远超新兴市场。 - **核心矛盾 / 危机**：达利欧看到的"银行…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场极度悲观，"大萧条重现"论调流行，这与达利欧的判断一致——但一致预期本身往往酝酿反转。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：达利欧高估了拉美债务对美国银行体系的冲击，低估了美国经济的韧性。 2. **久期预期差**：他押注危机立即爆发，但政策传导需要时间，过早做空导致在黎明前倒下。
+    3. **证伪/反转预期差（反向教训）**：美联储降息与经济复苏证伪了他的崩溃论，市场反转让空头损失惨重。
+  ground_truth_check: 一致性反转信号：当"崩溃论"成为市场一致预期时，须警惕政策看跌期权与情绪反转。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"拉美债务违约 → 美国银行体系崩溃 → 大萧条"。达利欧进行了高度集中的单向做空押注，并公开宣扬这一观点。安全边际被"危机必然性"的信念掩盖，缺乏对反向情景的准备。
+    **持有期跟踪**：1982 年末美联储大幅降息、里根政府推动危机化解，美国经济开始复苏，股市触底回升。达利欧的空头持续浮亏，但他仍坚持原有判断，未能及时止损。 **卖出退出**：随着美国经济强劲复苏、股市开启长牛，达利欧的判断被彻底证伪，被迫止损离场，个人财务遭受重创，据记载几乎失去一切，甚至一度靠借钱…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场极度悲观，"大萧条重现"论调流行，这与达利欧的判断一致——但一致预期本身往往酝酿反转。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：达利欧高估了拉美债务对美国银行体系的冲击，低估了美国经济的韧性。 2. **久期预期差**：他押注危机立即爆发，但政策传导需要时间，过早做空导致在黎明前倒下。
+    3. **证伪/反转预…'
+  position_sizing:
+    value: 高度集中的单向押注（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 07-达利欧-墨西哥债务-1982.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 数月
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1982 年（墨西哥债务违约前后） | 退出: 1982 年（判断失误后被迫止损）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：随着美国经济强劲复苏、股市开启长牛，达利欧的判断被彻底证伪，被迫止损离场，个人财务遭受重创，据记载几乎失去一切，甚至一度靠借钱度日。这次惨败成为他职业生涯的转折点。
+  return_summary:
+    value: 惨败，损失惨重（个人财务受重创），此后转向系统化、分散化
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 07-达利欧-墨西哥债务-1982.md
+    note: null
+  failure_taxonomy:
+  - thesis_or_timing_error
+reusable_checks:
+- id: dalio_1982_mexico_mistake_chk_1
+  trigger_tags:
+  - 宏观误判
+  - 黑天鹅反向
+  - tail_risk
+  - 策略转型起点
+  - ray_dalio
+  - thesis_or_timing_error
+  audit_question: 一致性反转信号：当"崩溃论"成为市场一致预期时，须警惕政策看跌期权与情绪反转。
+  falsification_signal: 对照检验不满足：一致性反转信号：当"崩溃论"成为市场一致预期时，须警惕政策看跌期权与情绪反转。
+- id: dalio_1982_mexico_mistake_chk_2
+  trigger_tags:
+  - 宏观误判
+  - 黑天鹅反向
+  - tail_risk
+  - 策略转型起点
+  - ray_dalio
+  - thesis_or_timing_error
+  audit_question: 政策应对能力：评估当局是否有意愿与工具（降息、注资、监管宽容）阻断危机传导。
+  falsification_signal: 对照检验不满足：政策应对能力：评估当局是否有意愿与工具（降息、注资、监管宽容）阻断危机传导。
+- id: dalio_1982_mexico_mistake_chk_3
+  trigger_tags:
+  - 宏观误判
+  - 黑天鹅反向
+  - tail_risk
+  - 策略转型起点
+  - ray_dalio
+  - thesis_or_timing_error
+  audit_question: 仓位分散度：单一情景押注占比过高是致命隐患，需确保组合在反向情景下仍可生存。
+  falsification_signal: 对照检验不满足：仓位分散度：单一情景押注占比过高是致命隐患，需确保组合在反向情景下仍可生存。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：宏观对冲 / 国家信用风险】背景：1982 年，墨西哥宣布无力偿还巨额外债，引发拉美债务危机。当时美国经济正处于沃尔克执掌美联储下的激进加息抗通胀末期，基准利率一度高达约 15%~20%，经济深度衰退、失业率高企。年少的【某主体】据此推演：拉美债务违约将拖垮美国银行体系，进而引发类似
+  1929 年的大萧条。 这是一个逻辑上"合理"的推演，但忽略了关键变量：美联储与里根政府有强烈的政治意愿与政策… 市场当时共识：**当时市场预期（Consensus）**：市场极度悲观，"大萧条重现"论调流行，这与【某主体】的判断一致——但一致预期本身往往酝酿反转。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 宏观对冲 / 国家信用风险
+raw_tags_zh:
+- 宏观误判
+- 黑天鹅反向
+- 策略转型起点
+mindset_summary: '**思维模型**：这次失败让达利欧领悟到三个核心原则：① 即使判断方向正确，时机错误也会致命；② 过度集中的押注会因一次误判而毁灭；③ 决策应源于系统化规则而非个人观点。此后他创立桥水的"风险平价"与"分散化"方法，追求在不同宏观情景下都能生存的组合，从"预测型"转向"应对型"。
+  **可复用'
+pricing_anchor_table:
+- dimension: 美国经济
+  market_anchor: 拉美违约拖垮银行 → 大萧条
+  master_anchor: 政策制定者有工具与意愿阻断传导
+  headers: 维度 | 达利欧当时的定价锚 | 被忽视的定价锚
+- dimension: 估值方法
+  market_anchor: 危机线性外推
+  master_anchor: 政策看跌期权（Fed put）与制度韧性
+  headers: 维度 | 达利欧当时的定价锚 | 被忽视的定价锚
+- dimension: 时间维度
+  market_anchor: 危机即时爆发
+  master_anchor: 宽松政策的时滞与传导
+  headers: 维度 | 达利欧当时的定价锚 | 被忽视的定价锚
+source_doc_path: 大师交易复盘/其他大师/07-达利欧-墨西哥债务-1982.md

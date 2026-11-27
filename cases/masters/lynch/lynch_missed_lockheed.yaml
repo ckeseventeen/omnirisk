@@ -1,0 +1,136 @@
+case_id: lynch_missed_lockheed
+title: 彼得·林奇 × 错过洛克希德（1973–1986）：1美元到60美元的十倍股，为何被亲手错过
+investor: peter_lynch
+asset:
+  name: 洛克希德（Lockheed，军工巨头）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 错过案例
+  outcome_class: early_exit_regret
+  capital_constraint: 仓位与资金约束：0
+  scope_note: 入库自 林奇/23-林奇-错过洛克希德.md（统一复盘模板）
+state_at_entry:
+  entry_window: 未建仓（1973年约1美元、1977年约4美元均有买入窗口）
+  macro_regime:
+    status: partial
+    summary: 1970年代初，洛克希德陷入严重困境——明星项目（如L-1011三星客机）失利、债务高企、订单萎缩，股价一度跌至约1美元，市场认为这家军工巨头可能扛不过去。宏观上，越战后美国军费开支调整、航空业景气波动，军工与民航双重承压。但洛克希德具有"大而不能倒"的系统性重要性：作为美国核心国防承包商，政府不可能坐视其破产。这正是林奇后来归纳的"出资挽救我们，否则后果自负"（bail-us-out-or-else）型困境反转——政府贷款担保成为关键转机。历史证明，1977年政府出手救助后，仍可以约4美元买入，而到1986年股价升至约60美元，从1977年算起约15倍、从1973年低点算起约60倍。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 国防军工 / 航空航天 — 洛克希德的"地利"在于其不可替代的战略地位：作为美国国防部的核心承包商，它在军用运输机、战斗机、导弹与航天领域拥有深厚的技术积累与政府关系。这种"大而不能倒"的特质，恰是"出资挽救我们"型反转的核心前提——公司的生死取决于政府是否兜底，而政府基于国防安全必须兜底。当贷款担保落地、财务窘境缓解，公司凭借既有技术与订单储备迅速恢复。财务上从巨亏转向盈利（估算），订单与利润在1980年代持续增长。林奇后来反思，他看懂了克莱斯勒的同类逻辑并赚…
+  forced_sellers: 1970年代初，洛克希德陷入严重困境——明星项目（如L-1011三星客机）失利、债务高企、订单萎缩，股价一度跌至约1美元，市场认为这家军工巨头可能扛不过去。宏观上，越战后美国军费开支调整、航空业景气波动，军工与民航双重承压。但洛克希德具有"大而不能倒"的系统性重要性：作为美国核心国防承包商，政府不可能坐视其破产。这正是林奇后来归纳的"出资挽救我们，否则后果…
+  micro_facts:
+    entry_window_overview:
+      value: 未建仓（1973年约1美元、1977年约4美元均有买入窗口）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 23-林奇-错过洛克希德.md
+      note: null
+    industry_and_position_t0:
+      value: 国防军工 / 航空航天
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 洛克希德的"地利"在于其不可替代的战略地位：作为美国国防部的核心承包商，它在军用运输机、战斗机、导弹与航天领域拥有深厚的技术积累与政府关系。这种"大而不能倒"的特质，恰是"出资挽救我们"型反转的核心前提——公司的生死取决于政府是否兜底，而政府基于国防安全必须兜底。当贷款担保落地、财务窘境缓解，公司凭借既有技术与订单储备迅速恢复。财务上从巨亏转向盈利（估算）…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场把洛克希德当作"步履维艰的困境巨头"，按最坏情形定价（约1美元），对其政府兜底价值与长期订单缺乏信心。 **定价逻辑对比（Valuation
+    Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了政府救助后订单与利润的恢复速度。 - **久期预期差**：市场按"永久困境"定价，而"大而不能倒"赋予公司漫长的修复久期。
+    - **证伪/反转预期差**：政府贷款担保是决定性催化，与克莱斯勒同构——林奇本应识别这一信号。
+  ground_truth_check: 是否为"大而不能倒"的系统性重要企业（政府有兜底动机）？
+payoff_structure:
+  downside_protection: '**买入执行（未发生）**：林奇完全错过了这个机会——1973年约1美元、1977年约4美元两个窗口均未介入。核心教训：他虽在克莱斯勒上成功运用了"出资挽救我们"框架，却未将同一框架迁移到洛克希德这一同构标的上。
+    **错过原因拆解**：其一，对困境反转的细分类型认知虽成体系，但迁移应用不及时；其二，政府救助这一关键信号未被第一时间捕捉；其三，军工长周期的爆发力估计不足；其四，麦哲伦持股上千只，注意力被其他机会分散。 **卖后复盘（后视）**：洛克希德1986年涨至约60美元，成为又一个经典十倍股。林奇在著作中坦言…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场把洛克希德当作"步履维艰的困境巨头"，按最坏情形定价（约1美元），对其政府兜底价值与长期订单缺乏信心。 **定价逻辑对比（Valuation
+    Framework）**： **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了政府救助后订单与利润的恢复速度。 - **久期预期差**：市场按"永久困境"定价，而"大而不能倒"赋予公司漫长的修复久期。…'
+  position_sizing:
+    value: '0'
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 23-林奇-错过洛克希德.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 0（错失全程）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 未建仓（1973年约1美元、1977年约4美元均有买入窗口） | 退出: 不适用（从未持有）'
+  exit_type: early_exit
+  exit_reason: '**买入执行（未发生）**：林奇完全错过了这个机会——1973年约1美元、1977年约4美元两个窗口均未介入。核心教训：他虽在克莱斯勒上成功运用了"出资挽救我们"框架，却未将同一框架迁移到洛克希德这一同构标的上。
+    **错过原因拆解**：其一，对困境反转的细分类型认知虽成体系，但迁移应用不及时；其二，政府救助这一关键信号未被第一时间捕捉；其三，军工长周期的爆发力估计不足；其四，麦哲伦持股上千只，注意力被其他机会分散。 **卖后复盘（后视）**：洛克希德1986年涨至约60美元，成为又一个经典十倍股。林奇在著作中坦言"遗憾的是我错过了这只股票"，将其列为代表性失误——与GCA类陷阱并列，入选"标…'
+  return_summary:
+    value: 1977年约4美元→1986年约60美元，约15倍；林奇完全错过（1973年1美元起算约60倍）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 23-林奇-错过洛克希德.md
+    note: null
+  failure_taxonomy:
+  - missed_outlier_opportunity
+reusable_checks:
+- id: lynch_missed_lockheed_chk_1
+  trigger_tags:
+  - 错过案例
+  - 困境反转
+  - turnaround
+  - '"出资挽救我们"型'
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 是否为"大而不能倒"的系统性重要企业（政府有兜底动机）？
+  falsification_signal: 对照检验不满足：是否为"大而不能倒"的系统性重要企业（政府有兜底动机）？
+- id: lynch_missed_lockheed_chk_2
+  trigger_tags:
+  - 错过案例
+  - 困境反转
+  - turnaround
+  - '"出资挽救我们"型'
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 是否出现政府贷款担保/救助等关键催化信号？
+  falsification_signal: 对照检验不满足：是否出现政府贷款担保/救助等关键催化信号？
+- id: lynch_missed_lockheed_chk_3
+  trigger_tags:
+  - 错过案例
+  - 困境反转
+  - turnaround
+  - '"出资挽救我们"型'
+  - peter_lynch
+  - missed_outlier_opportunity
+  audit_question: 是否把已验证的有效框架主动迁移到同构的其他标的上？
+  falsification_signal: 对照检验不满足：是否把已验证的有效框架主动迁移到同构的其他标的上？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：国防军工 / 航空航天】背景：1970年代初，【某主体】陷入严重困境——明星项目（如L-1011三星客机）失利、债务高企、订单萎缩，股价一度跌至约1美元，市场认为这家【某主体】可能扛不过去。宏观上，越战后美国军费开支调整、航空业景气波动，军工与民航双重承压。但【某主体】具有"大而不能倒"的系统性重要性：作为美国核心国防承包商，政府不可能坐视其破产。这正是【某主体】后来归纳的"出资挽救我们，否则后果…
+  市场当时共识：**当时市场预期（Consensus）**：市场把【某主体】当作"步履维艰的困境巨头"，按最坏情形定价（约1美元），对其政府兜底价值与长期订单缺乏信心。 **定价逻辑对比（Valuation Framework）**：
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 国防军工 / 航空航天
+raw_tags_zh:
+- 错过案例
+- 困境反转
+- '"出资挽救我们"型'
+mindset_summary: '**思维模型提炼**：错过往往不是因为看不懂，而是因为"框架没有迁移"——同一个"出资挽救我们"逻辑，在克莱斯勒上赚了大钱，却没在洛克希德上复用。这提醒投资者：当你验证了一个有效的模式，要主动在全市场寻找同构标的，而非固守已赚过的那只。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 困境军工股
+  master_anchor: '"大而不能倒"的反转标的'
+  headers: 维度 | 市场当时的定价锚 | 林奇本应采用的定价锚
+- dimension: 估值体系
+  market_anchor: 破产折价
+  master_anchor: 政府兜底+订单储备重估
+  headers: 维度 | 市场当时的定价锚 | 林奇本应采用的定价锚
+- dimension: 关键变量
+  market_anchor: 当期亏损
+  master_anchor: 政府救助信号+长期订单
+  headers: 维度 | 市场当时的定价锚 | 林奇本应采用的定价锚
+source_doc_path: 大师交易复盘/林奇/23-林奇-错过洛克希德.md

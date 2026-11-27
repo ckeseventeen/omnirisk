@@ -1,0 +1,165 @@
+case_id: ltcm_1998_collapse
+title: LTCM × 套利崩塌（1998）：模型正确也会归零
+investor: ltcm
+asset:
+  name: 固定收益套利（国债利差、波动率套利、股票套利等市场中性策略）
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: quant_stat_arb
+meta:
+  era_stage: 套利崩塌
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：20~28 倍杠杆；40 亿美元资本支撑约 1,250 亿表内资产 + 约 1 万亿美元名义衍生品
+  scope_note: 入库自 其他大师/19-LTCM-套利崩塌-1998.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1994 年（LTCM 成立运作）
+  macro_regime:
+    status: partial
+    summary: 1990 年代，金融工程与数理模型大行其道。LTCM 由所罗门兄弟明星交易员梅里韦瑟创立，团队包括诺贝尔经济学奖得主默顿与斯科尔斯，被誉为"梦幻团队"。其核心策略是寻找各类固定收益证券之间的微小利差，通过高杠杆放大收益——在利差收敛的正常年份，年化回报高达约
+      40%。 然而，这种策略隐含一个致命假设：利差最终会收敛，且市场流动性充足、各资产相关性正常。1998 年 8 月俄罗斯债务违约成为导火索：全球投资者恐慌性抛售，资金涌向最安全的美国国债，导致利差不仅没有收敛，反而急剧扩大（"flight
+      to liquidity"）。模型完全失效，LTCM 在 6 个月内巨亏约 50 亿美元。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 量化套利 / 固定收益衍生品 — - **市场地位与话语权**：LTCM 规模与声誉鼎盛，交易对手遍布全球主要投行，其头寸大到"大而不能倒"。 - **商业模式与结构**：通过复杂数学模型寻找套利机会，用
+      20~28 倍杠杆将微小利差放大为高回报；40 亿美元资本支撑约 1,250 亿表内资产与约 1 万亿美元名义衍生品。 - **当时财务与业绩**：1994-1997 年化约 40%，但高杠杆使资本极其脆弱，一次极端波动即可吞噬多年利润。
+      - **核心矛盾 / 危机…
+  forced_sellers: 1990 年代，金融工程与数理模型大行其道。LTCM 由所罗门兄弟明星交易员梅里韦瑟创立，团队包括诺贝尔经济学奖得主默顿与斯科尔斯，被誉为"梦幻团队"。其核心策略是寻找各类固定收益证券之间的微小利差，通过高杠杆放大收益——在利差收敛的正常年份，年化回报高达约
+    40%。 然而，这种策略隐含一个致命假设：利差最终会收敛，且市场流动性充足、各资产相关性正常。19…
+  micro_facts:
+    entry_window_overview:
+      value: 1994 年（LTCM 成立运作）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 19-LTCM-套利崩塌-1998.md
+      note: null
+    industry_and_position_t0:
+      value: 量化套利 / 固定收益衍生品
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：LTCM 规模与声誉鼎盛，交易对手遍布全球主要投行，其头寸大到"大而不能倒"。 - **商业模式与结构**：通过复杂数学模型寻找套利机会，用 20~28 倍杠杆将微小利差放大为高回报；40
+        亿美元资本支撑约 1,250 亿表内资产与约 1 万亿美元名义衍生品。 - **当时财务与业绩**：1994-1997 年化约 40%，但…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：LTCM 内部相信模型与历史数据，认为利差终将收敛、极端事件概率极低；市场也对其传奇业绩顶礼膜拜。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：模型基于历史正常年份，低估极端事件的频率与幅度。 2. **久期预期差**：高杠杆 + 衍生品使头寸对短期流动性极度敏感，无法"熬"到利差收敛。
+    3. **证伪/反转预期差（反向教训）**：外部黑天鹅（俄违约）证伪模型假设，LTCM 从传奇走向崩塌。
+  ground_truth_check: 杠杆可量化：杠杆倍数越高，对模型假设错误的容错度越低，须设定硬性上限。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"利用模型发现的微小定价偏差，通过高杠杆放大为稳定收益"。LTCM 以约 40 亿美元资本，运用 20~28 倍杠杆，建立起约 1,250
+    亿美元表内资产与约 1 万亿美元名义衍生品的庞大头寸。安全边际完全依赖"历史规律会重演"的假设。 **持有期跟踪**：1994-1997 年策略运行良好，年化约 40%，即使在 1997 年亚洲危机中仍获利，声誉达顶峰。但杠杆与规模的持续扩张，使系统在极端事件面前极其脆弱。
+    **卖出退出**：1998 年 8 月俄罗斯债务违约引发全…'
+  upside_convexity: '**当时市场预期（Consensus）**：LTCM 内部相信模型与历史数据，认为利差终将收敛、极端事件概率极低；市场也对其传奇业绩顶礼膜拜。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：模型基于历史正常年份，低估极端事件的频率与幅度。 2. **久期预期差**：高杠杆 + 衍生品使头寸对短期流动性极度敏感，无法"熬"到利差收敛。 3.
+    **证伪/反转预期差（…'
+  position_sizing:
+    value: 20~28 倍杠杆；40 亿美元资本支撑约 1,250 亿表内资产 + 约 1 万亿美元名义衍生品
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 19-LTCM-套利崩塌-1998.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6 年（1998 年崩塌）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1994 年（LTCM 成立运作） | 退出: 2000 年（美联储主导救助后清算）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：1998 年 8 月俄罗斯债务违约引发全球流动性危机，利差异常扩大，LTCM 在 6 个月内亏损约 50 亿美元，濒临破产。美联储担心系统性风险，协调 14 家金融机构注资约 36 亿美元接管其
+    90% 股权。2000 年 LTCM 清算，投资者 1 美元仅剩约 23 美分——尽管其模型在正常情况下"正确"，但杠杆与相关性突变最终使其归零。
+  return_summary:
+    value: 1994-1997 年化约 40%（另有扣费前后口径）；1998 年 8 月起 6 个月亏约 50 亿美元；美联储协调 14 家机构注资约 36 亿接管 90% 股权；2000 年清算，1 美元剩约 23
+      美分
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 19-LTCM-套利崩塌-1998.md
+    note: null
+  failure_taxonomy:
+  - leverage_and_ruin_risk
+  - correlation_breakdown_under_stress
+reusable_checks:
+- id: ltcm_1998_collapse_chk_1
+  trigger_tags:
+  - 套利崩塌
+  - stat_arb
+  - 杠杆毁灭
+  - leverage_risk
+  - 相关性突变（反面教材）
+  - fake_diversification
+  - ltcm
+  - leverage_and_ruin_risk
+  - correlation_breakdown_under_stress
+  audit_question: 杠杆可量化：杠杆倍数越高，对模型假设错误的容错度越低，须设定硬性上限。
+  falsification_signal: 对照检验不满足：杠杆可量化：杠杆倍数越高，对模型假设错误的容错度越低，须设定硬性上限。
+- id: ltcm_1998_collapse_chk_2
+  trigger_tags:
+  - 套利崩塌
+  - stat_arb
+  - 杠杆毁灭
+  - leverage_risk
+  - 相关性突变（反面教材）
+  - fake_diversification
+  - ltcm
+  - leverage_and_ruin_risk
+  - correlation_breakdown_under_stress
+  audit_question: 尾部与相关性风险：历史正常的相关性在危机中会趋近 1，须为"所有资产同向波动"预留安全垫。
+  falsification_signal: 对照检验不满足：尾部与相关性风险：历史正常的相关性在危机中会趋近 1，须为"所有资产同向波动"预留安全垫。
+- id: ltcm_1998_collapse_chk_3
+  trigger_tags:
+  - 套利崩塌
+  - stat_arb
+  - 杠杆毁灭
+  - leverage_risk
+  - 相关性突变（反面教材）
+  - fake_diversification
+  - ltcm
+  - leverage_and_ruin_risk
+  - correlation_breakdown_under_stress
+  audit_question: 流动性缓冲：极端事件中能否不被强制平仓、活到均值回归那天，取决于充足的流动性储备。
+  falsification_signal: 对照检验不满足：流动性缓冲：极端事件中能否不被强制平仓、活到均值回归那天，取决于充足的流动性储备。
+relations:
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: soros_1998_russia_loss
+  rationale: 1998-08 俄罗斯债务违约触发全球追逐流动性（Flight to Liquidity），同时重创索罗斯与 25 倍杠杆的 LTCM
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: taleb_2008_subprime_tail
+  rationale: LTCM 用 25 倍杠杆赌高斯分布与历史相关性收敛归零，塔勒布把相关性趋近 1 的肥尾当成核心盈利来源
+- type: CONTRASTS_WITH
+  target_case_id: simons_1990_2008_medallion
+  rationale: 同样是顶尖数理量化团队，LTCM 靠低频高杠杆押宏观利差收敛崩盘，大奖章靠短周期高频统计与严苛风控穿越 2008
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：1994-1997 年化约 40%（另有扣费前后口径）；1998 年 8 月起 6 个月亏约 50 亿美元；美联储协调 14 家机构注资约 36 亿接管 90% 股权；2000
+  年清算，1 美元剩约 23 美分
+blind_prompt_hint: 【所属行业：量化套利 / 固定收益衍生品】背景：1990 年代，金融工程与数理模型大行其道。【某主体】 由所罗门兄弟明星交易员【某主体】创立，团队包括诺贝尔经济学奖得主【某主体】与【某主体】，被誉为"梦幻团队"。其核心策略是寻找各类固定收益证券之间的微小利差，通过高杠杆放大收益——在利差收敛的正常年份，年化回报高达约
+  40%。 然而，这种策略隐含一个致命假设：利差最终会收敛，且市场流动性充足、各资产相关性正常。19… 市场当时共识：**当时市场预期（Consensus）**：【某主体】 内部相信模型与历史数据，认为利差终将收敛、极端事件概率极低；市场也对其传奇业绩顶礼膜拜。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 量化套利 / 固定收益衍生品
+raw_tags_zh:
+- 套利崩塌
+- 杠杆毁灭
+- 相关性突变（反面教材）
+mindset_summary: '**思维模型**：LTCM 是"模型正确但被杠杆与尾部风险毁灭"的终极案例。它揭示了两层真理：① 历史规律在极端事件中会失灵，相关性突变（趋近 1）会让分散化与对冲失效；② 再正确的模型，若叠加过高杠杆，也会因短期波动而被强制平仓、永远等不到"均值回归"。这与达利欧
+  2020Q1 的相关性失效、伯里 CDS 与期权的工具差异遥相呼应——**生存优先于正确**。 **可复用'
+pricing_anchor_table:
+- dimension: 利差行为
+  market_anchor: 历史规律决定利差终将收敛
+  master_anchor: 恐慌中"追逐流动性"使利差急剧扩大
+  headers: 维度 | LTCM 的定价锚 | 1998 年现实的定价锚
+- dimension: 风险管理
+  market_anchor: VaR 模型基于历史波动与相关性
+  master_anchor: 极端事件中相关性趋近 1，模型失效
+  headers: 维度 | LTCM 的定价锚 | 1998 年现实的定价锚
+- dimension: 杠杆观
+  market_anchor: 高杠杆放大稳定收益
+  master_anchor: 高杠杆放大尾部亏损直至归零
+  headers: 维度 | LTCM 的定价锚 | 1998 年现实的定价锚
+source_doc_path: 大师交易复盘/其他大师/19-LTCM-套利崩塌-1998.md

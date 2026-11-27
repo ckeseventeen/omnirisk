@@ -1,0 +1,146 @@
+case_id: dalio_2020_q1_drawdown
+title: 达利欧 × 2020Q1 疫情冲击：风险平价的相关性失效
+investor: ray_dalio
+asset:
+  name: 全球股票（多头）+ 国债（空头/相对空头）等风险平价组合
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 相关性失效
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：全天候/风险平价组合的常态化配置
+  scope_note: 入库自 其他大师/11-达利欧-2020Q1.md（统一复盘模板）
+state_at_entry:
+  entry_window: 长期配置（2020 年前维持股票多头、债券空头结构）
+  macro_regime:
+    status: partial
+    summary: 2020 年初，新冠疫情全球扩散，经济活动骤停。3 月油价战叠加疫情冲击，全球股市暴跌并多次熔断。与 2008 年不同的是，本次危机中投资者为换取现金"抛售一切"，连传统避险资产美国国债也未能幸免，股债相关性罕见地趋近
+      +1。 达利欧的风险平价（全天候）策略建立在"股债负相关、风险均衡"的假设之上——经济好时股票涨、经济差时债券涨。但当流动性危机导致股债同跌时，这一核心假设失效，桥水旗下基金在 3 月前两周亏损超 13%，全年普遍亏损。这是风险平价策略
+      famously 的一次公开挫折。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 资产配置 / 风险平价 / 宏观对冲 — - **股票**：疫情导致盈利预期断崖式下修，全球股市暴跌。 - **国债**：恐慌初期因流动性需求被抛售，价格下跌（异常），随后在央行宽松下反弹。 - **风险平价组合**：以风险均衡为目标，配置股票多头与债券对冲；当相关性结构突变时，对冲失效、风险叠加。
+      - **核心矛盾 / 危机**：模型基于历史相关性，而极端流动性危机中相关性结构性突变，这是量化配置策略的"阿喀琉斯之踵"。
+  forced_sellers: 2020 年初，新冠疫情全球扩散，经济活动骤停。3 月油价战叠加疫情冲击，全球股市暴跌并多次熔断。与 2008 年不同的是，本次危机中投资者为换取现金"抛售一切"，连传统避险资产美国国债也未能幸免，股债相关性罕见地趋近
+    +1。 达利欧的风险平价（全天候）策略建立在"股债负相关、风险均衡"的假设之上——经济好时股票涨、经济差时债券涨。但当流动性危机导致股债同…
+  micro_facts:
+    entry_window_overview:
+      value: 长期配置（2020 年前维持股票多头、债券空头结构）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 11-达利欧-2020Q1.md
+      note: null
+    industry_and_position_t0:
+      value: 资产配置 / 风险平价 / 宏观对冲
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **股票**：疫情导致盈利预期断崖式下修，全球股市暴跌。 - **国债**：恐慌初期因流动性需求被抛售，价格下跌（异常），随后在央行宽松下反弹。 - **风险平价组合**：以风险均衡为目标，配置股票多头与债券对冲；当相关性结构突变时，对冲失效、风险叠加。
+        - **核心矛盾 / 危机**：模型基于历史相关性，而极端流动性危机中相关性结构性突变，这是量化配…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场低估疫情的全球冲击速度与流动性危机的传导，也未预料股债会同步下跌。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：疫情对经济的冲击速度远超常规模型假设。 2. **久期预期差**：流动性危机的传导极快，风险平价缺乏对"相关结构性突变"的防护。
+    3. **证伪/反转预期差（反向教训）**：达利欧自己创立的策略在最需要它的时候失效，证明了任何模型都有"假设边界"。
+  ground_truth_check: 相关性监控：股债滚动相关性异常抬升（趋近 +1）时，警惕分散化失效。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"维持股债风险均衡，依靠负相关实现全天候"。组合为长期配置，股票多头与债券空头/对冲腿按风险平价权重分布。 **持有期跟踪**：3
+    月疫情与油价战引发股市熔断，股债同步下跌，组合的分散化红利消失，反而因杠杆与风险叠加放大亏损，前两周亏超 13%。桥水被迫抛售资产去杠杆。 **卖出退出**：美联储推出无限量宽松后市场触底反弹，桥水逐步调整仓位。2020
+    年全年旗下基金普遍亏损。达利欧公开撰文反思：风险平价在股债同跌、相关性趋近 1 时会失效，需为"流动性危机+相关性突变"…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场低估疫情的全球冲击速度与流动性危机的传导，也未预料股债会同步下跌。 **定价逻辑对比**： **核心预期差（Variant Perception）**：
+    1. **业绩/基本面预期差**：疫情对经济的冲击速度远超常规模型假设。 2. **久期预期差**：流动性危机的传导极快，风险平价缺乏对"相关结构性突变"的防护。 3. **证伪/反转预期差（反向教训）**：达利欧自己创立的策略在最需要…'
+  position_sizing:
+    value: 全天候/风险平价组合的常态化配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 11-达利欧-2020Q1.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 长期配置遭遇短期极端冲击
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 长期配置（2020 年前维持股票多头、债券空头结构） | 退出: 2020 年 3 月（市场暴跌后被动调整）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：美联储推出无限量宽松后市场触底反弹，桥水逐步调整仓位。2020 年全年旗下基金普遍亏损。达利欧公开撰文反思：风险平价在股债同跌、相关性趋近 1 时会失效，需为"流动性危机+相关性突变"预留防护。
+  return_summary:
+    value: 2020 年 3 月前两周亏超 13%；全年旗下基金普遍亏损
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 11-达利欧-2020Q1.md
+    note: null
+  failure_taxonomy:
+  - correlation_breakdown_under_stress
+reusable_checks:
+- id: dalio_2020_q1_drawdown_chk_1
+  trigger_tags:
+  - 相关性失效
+  - fake_diversification
+  - 流动性危机
+  - crisis_mispricing
+  - liquidity_shock
+  - 风险平价反例
+  - ray_dalio
+  - correlation_breakdown_under_stress
+  audit_question: 相关性监控：股债滚动相关性异常抬升（趋近 +1）时，警惕分散化失效。
+  falsification_signal: 对照检验不满足：相关性监控：股债滚动相关性异常抬升（趋近 +1）时，警惕分散化失效。
+- id: dalio_2020_q1_drawdown_chk_2
+  trigger_tags:
+  - 相关性失效
+  - fake_diversification
+  - 流动性危机
+  - crisis_mispricing
+  - liquidity_shock
+  - 风险平价反例
+  - ray_dalio
+  - correlation_breakdown_under_stress
+  audit_question: 流动性指标：融资市场利差、买卖价差异常走阔，预示"抛售一切"的风险。
+  falsification_signal: 对照检验不满足：流动性指标：融资市场利差、买卖价差异常走阔，预示"抛售一切"的风险。
+- id: dalio_2020_q1_drawdown_chk_3
+  trigger_tags:
+  - 相关性失效
+  - fake_diversification
+  - 流动性危机
+  - crisis_mispricing
+  - liquidity_shock
+  - 风险平价反例
+  - ray_dalio
+  - correlation_breakdown_under_stress
+  audit_question: 尾部防护：组合是否配置了在相关性突变中仍能受益的尾部对冲（如期权、现金）。
+  falsification_signal: 对照检验不满足：尾部防护：组合是否配置了在相关性突变中仍能受益的尾部对冲（如期权、现金）。
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：资产配置 / 风险平价 / 宏观对冲】背景：2020 年初，新冠疫情全球扩散，经济活动骤停。3 月油价战叠加疫情冲击，全球股市暴跌并多次熔断。与 2008 年不同的是，本次危机中投资者为换取现金"抛售一切"，连传统避险资产美国【某主体】也未能幸免，股债相关性罕见地趋近
+  +1。 【某主体】的风险平价（全天候）策略建立在"股债负相关、风险均衡"的假设之上——经济好时股票涨、经济差时债券涨。但当流动性危机导致股债同… 市场当时共识：**当时市场预期（Consensus）**：市场低估疫情的全球冲击速度与流动性危机的传导，也未预料股债会同步下跌。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 资产配置 / 风险平价 / 宏观对冲
+raw_tags_zh:
+- 相关性失效
+- 流动性危机
+- 风险平价反例
+mindset_summary: '**思维模型**：这是"模型假设边界"的经典案例。风险平价依赖历史相关性与流动性正常的前提，一旦相关性结构突变（趋近 +1）、流动性枯竭，分散化就会在最需要时失灵。达利欧的反思强化了"认识并防守模型边界"的重要性——任何策略都需为极端情景预留安全垫。
+  **可复用'
+pricing_anchor_table:
+- dimension: 股债关系
+  market_anchor: 负相关、天然的稳定器
+  master_anchor: 流动性危机中相关性趋近 +1
+  headers: 维度 | 风险平价的定价锚 | 2020Q1 现实的定价锚
+- dimension: 风险分散
+  market_anchor: 跨资产风险均衡
+  master_anchor: 所有风险资产同步抛售
+  headers: 维度 | 风险平价的定价锚 | 2020Q1 现实的定价锚
+- dimension: 债券角色
+  market_anchor: 股市下跌时的对冲
+  master_anchor: 也需抛售换取现金
+  headers: 维度 | 风险平价的定价锚 | 2020Q1 现实的定价锚
+source_doc_path: 大师交易复盘/其他大师/11-达利欧-2020Q1.md

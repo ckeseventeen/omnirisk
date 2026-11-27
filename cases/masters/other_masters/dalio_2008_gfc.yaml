@@ -1,0 +1,140 @@
+case_id: dalio_2008_gfc
+title: 达利欧 × 2008 全球金融危机：风险平价的封神之战
+investor: ray_dalio
+asset:
+  name: 美国国债（多）、美元（空）、黄金（多）、信用债（空）
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 危机 alpha
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：Pure Alpha 旗舰基金为主要载体（具体仓位未公开）
+  scope_note: 入库自 其他大师/08-达利欧-2008危机.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2007 年（危机前布局）
+  macro_regime:
+    status: partial
+    summary: 2006 年美国房价见顶，次贷危机在 2007 年爆发，2008 年 9 月雷曼兄弟破产将危机推向全球。美联储从 2007 年开始降息，美债收益率大幅下行，美元进入贬值通道，黄金作为避险资产大涨。标普
+      500 在 2008 年暴跌约 37%，是全球投资者的至暗时刻。 达利欧早在 2007 年就通过债务周期模型识别出危机信号，并在公开文章《如何改善当前的经济形势》中阐述观点。他构建了"做多美债、做空美元、买入黄金、做空信用资产"的危机对冲组合，在股债相关性正常的年份里，这类配置受益匪浅。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 宏观对冲 / 风险平价 / 资产配置 — - **美国国债**：全球避险资产核心，危机中资金涌入推高价格，收益率下行。 - **美元**：危机初期因美元融资平仓短暂走强，但宽松预期下中期走弱，做空美元受益。
+      - **黄金**：避险与抗通胀需求推动价格从约 700 美元升至 1,000 美元以上。 - **信用资产**：次贷相关 CDO 与信用利差暴涨，做空信用资产获利丰厚。 - **核心矛盾**：危机中"流动性枯竭
+      + 去杠杆"导致风险资产全面抛售，而优质国债与黄金成为赢家。
+  forced_sellers: 2006 年美国房价见顶，次贷危机在 2007 年爆发，2008 年 9 月雷曼兄弟破产将危机推向全球。美联储从 2007 年开始降息，美债收益率大幅下行，美元进入贬值通道，黄金作为避险资产大涨。标普
+    500 在 2008 年暴跌约 37%，是全球投资者的至暗时刻。 达利欧早在 2007 年就通过债务周期模型识别出危机信号，并在公开文章《如何改善当前的经济…
+  micro_facts:
+    entry_window_overview:
+      value: 2007 年（危机前布局）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 08-达利欧-2008危机.md
+      note: null
+    industry_and_position_t0:
+      value: 宏观对冲 / 风险平价 / 资产配置
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **美国国债**：全球避险资产核心，危机中资金涌入推高价格，收益率下行。 - **美元**：危机初期因美元融资平仓短暂走强，但宽松预期下中期走弱，做空美元受益。 - **黄金**：避险与抗通胀需求推动价格从约
+        700 美元升至 1,000 美元以上。 - **信用资产**：次贷相关 CDO 与信用利差暴涨，做空信用资产获利丰厚。 - **核心矛盾**：…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2007 年前市场仍沉浸于"大缓和"的乐观中，低估次贷风险；危机爆发后又陷入极度恐慌，未能把握政策宽松带来的结构性机会。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场低估次贷危机对全球金融体系的传染深度。 2. **久期预期差**：央行降息与量化宽松对长久期美债的推升作用被低估。
+    3. **证伪/反转预期差**：达利欧提前布局危机对冲，在"大缓和"共识中被验证，实现危机 alpha。
+  ground_truth_check: 债务周期位置：私人/公共部门杠杆率处于历史高位且开始去化。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"债务周期末端 + 泡沫破裂 → 通缩/去杠杆，利好国债与黄金、利空美元与信用"。达利欧在 2007 年逐步建仓危机对冲组合，分散化配置以降低单点风险。
+    **持有期跟踪**：2008 年危机深化，雷曼破产、标普暴跌，美债与黄金上涨，美元中期走弱，组合各腿同步兑现预期，危机 alpha 充分释放。 **卖出退出**：2009 年市场在政策刺激下复苏，达利欧逐步止盈。桥水
+    Pure Alpha 基金 2008 年获得约 +9.4%~10% 的正收益，在市场暴跌约 37% 的…'
+  upside_convexity: '**当时市场预期（Consensus）**：2007 年前市场仍沉浸于"大缓和"的乐观中，低估次贷风险；危机爆发后又陷入极度恐慌，未能把握政策宽松带来的结构性机会。 **定价逻辑对比**：
+    **核心预期差（Variant Perception）**： 1. **业绩/基本面预期差**：市场低估次贷危机对全球金融体系的传染深度。 2. **久期预期差**：央行降息与量化宽松对长久期美债的推升作用被低估。
+    3. **证伪/反转预期差**：…'
+  position_sizing:
+    value: Pure Alpha 旗舰基金为主要载体（具体仓位未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 08-达利欧-2008危机.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 1~2 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2007 年（危机前布局） | 退出: 2009 年（危机后逐步获利了结）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：2009 年市场在政策刺激下复苏，达利欧逐步止盈。桥水 Pure Alpha 基金 2008 年获得约 +9.4%~10% 的正收益，在市场暴跌约 37% 的背景下堪称奇迹，风险平价与达利欧的"经济机器"方法论声名大噪。
+  return_summary:
+    value: 全年约 +9.4%~10%（标普 500 约 -37%）；大幅跑赢市场
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 08-达利欧-2008危机.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: dalio_2008_gfc_chk_1
+  trigger_tags:
+  - 危机 alpha
+  - crisis_mispricing
+  - 宏观对冲
+  - 风险平价验证
+  - ray_dalio
+  audit_question: 债务周期位置：私人/公共部门杠杆率处于历史高位且开始去化。
+  falsification_signal: 对照检验不满足：债务周期位置：私人/公共部门杠杆率处于历史高位且开始去化。
+- id: dalio_2008_gfc_chk_2
+  trigger_tags:
+  - 危机 alpha
+  - crisis_mispricing
+  - 宏观对冲
+  - 风险平价验证
+  - ray_dalio
+  audit_question: 政策空间：利率已降至低位、央行重启宽松（降息/量化宽松），利好久期资产。
+  falsification_signal: 对照检验不满足：政策空间：利率已降至低位、央行重启宽松（降息/量化宽松），利好久期资产。
+- id: dalio_2008_gfc_chk_3
+  trigger_tags:
+  - 危机 alpha
+  - crisis_mispricing
+  - 宏观对冲
+  - 风险平价验证
+  - ray_dalio
+  audit_question: 相关性结构：评估股债相关性是否处于历史低位（危机中可能失效，需注意 2020 年的反例）。
+  falsification_signal: 对照检验不满足：相关性结构：评估股债相关性是否处于历史低位（危机中可能失效，需注意 2020 年的反例）。
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: dalio_2020_q1_drawdown
+  rationale: 同一套宏观债务周期与分散化框架：2008 通过提前识别去杠杆逆势获利，2020Q1 在突发性外生休克中遭遇相关性飙升回撤
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：宏观对冲 / 风险平价 / 资产配置】背景：2006 年美国房价见顶，次贷危机在 2007 年爆发，2008 年 9 月雷曼兄弟破产将危机推向全球。美联储从 2007 年开始降息，美债收益率大幅下行，【某主体】进入贬值通道，【某主体】作为避险资产大涨。标普
+  500 在 2008 年暴跌约 37%，是全球投资者的至暗时刻。 【某主体】早在 2007 年就通过债务周期模型识别出危机信号，并在公开文章《如何改善当前的经济… 市场当时共识：**当时市场预期（Consensus）**：2007
+  年前市场仍沉浸于"大缓和"的乐观中，低估次贷风险；危机爆发后又陷入极度恐慌，未能把握政策宽松带来的结构性机会。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 宏观对冲 / 风险平价 / 资产配置
+raw_tags_zh:
+- 危机 alpha
+- 宏观对冲
+- 风险平价验证
+mindset_summary: '**思维模型**：危机 alpha 的本质是"在别人被迫去杠杆时，持有受益于去杠杆的资产"。达利欧的成功源于将债务周期模型转化为分散化的资产配置，而非单一方向押注。这与他 1982 年的惨败形成鲜明对照——从"预测单一情景"进化为"构建全天候组合"。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 股市代表增长、债券低风险收益
+  master_anchor: 债务周期末端需要非线性危机对冲
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+- dimension: 估值方法
+  market_anchor: 历史相关性假设
+  master_anchor: 去杠杆与流动性危机的情景推演
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+- dimension: 黄金/美元
+  market_anchor: 边缘资产
+  master_anchor: 危机中的货币贬值与避险核心
+  headers: 维度 | 市场当时的定价锚 | 达利欧重构的定价锚
+source_doc_path: 大师交易复盘/其他大师/08-达利欧-2008危机.md

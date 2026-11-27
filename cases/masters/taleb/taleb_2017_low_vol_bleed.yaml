@@ -1,0 +1,154 @@
+case_id: taleb_2017_low_vol_bleed
+title: 塔勒布 × 低波动率期（2017）：VIX 历史低位持续买廉价看跌，2018-02 波动率暴涨兑现
+investor: nassim_taleb
+asset:
+  name: 廉价看跌期权（做多波动率 / 尾部对冲）
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 尾部对冲
+  outcome_class: mixed
+  capital_constraint: 仓位与资金约束：低成本尾部配置（具体未公开）
+  scope_note: 入库自 塔勒布/06-塔勒布-低波动率期-2017.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2017 年（VIX 处历史低位时持续买入）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2017 年全球经济同步复苏、央行宽松，美股走出"史上最长慢牛"之一，VIX 长期处于历史低位（多次低于 15），市场形成"低波动新常态"共识。做空波动率（short vol）策略盛行，XIV
+      等反向 VIX 产品规模膨胀。 **渗透率与工具空间**：在持续低波动下，看跌期权因隐含波动率极低而异常便宜——这是"买保险"的最佳窗口，却也是最少人愿意买的时候。Universa 反常识地在 2017 全年持续买入廉价看跌，等于用极低成本积累尾部暴露。
+      **竞争格局与情绪**：市场沉浸于"波动率已被永久压低"的幻觉，做空波动率被视为稳赚；2018-02-05 VIX 暴涨（单日一度翻倍以上），做空波动率的 XIV ETN 暴跌 87%、多只相关基金净值回撤 90%
+      以上——"一夜之间损失过去两年累积…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险 — 本案例为对冲基金策略，"地利"体现为逆向工具选择： - **工具本质**：低波动期的廉价看跌期权 = 极低成本的凸性；波动率一旦均值回归，期权价格暴涨。 - **结构优势**：Universa
+      把尾部对冲制度化，能在低波动期"机械地、持续地"买入，避免人性对"买看跌打水漂"的排斥。 - **当时财务剖析**：全年持续小额支出（保险费），在 2018-02 波动率暴涨中兑现——典型的"平时小额亏、事件一次赚"。具体收益数字未统一披露，不…
+  forced_sellers: '**宏观环境**：2017 年全球经济同步复苏、央行宽松，美股走出"史上最长慢牛"之一，VIX 长期处于历史低位（多次低于 15），市场形成"低波动新常态"共识。做空波动率（short
+    vol）策略盛行，XIV 等反向 VIX 产品规模膨胀。 **渗透率与工具空间**：在持续低波动下，看跌期权因隐含波动率极低而异常便宜——这是"买保险"的最佳窗口，却也是最…'
+  micro_facts:
+    entry_window_overview:
+      value: 2017 年（VIX 处历史低位时持续买入）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 06-塔勒布-低波动率期-2017.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为对冲基金策略，"地利"体现为逆向工具选择： - **工具本质**：低波动期的廉价看跌期权 = 极低成本的凸性；波动率一旦均值回归，期权价格暴涨。 - **结构优势**：Universa 把尾部对冲制度化，能在低波动期"机械地、持续地"买入，避免人性对"买看跌打水漂"的排斥。
+        - **当时财务剖析**：全年持续小额支出（保险费），在 2018-02…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2017 年主流相信"低波动新常态"，认为买入看跌期权大概率打水漂；做空波动率被视为低风险高胜率的"收租"策略。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：2017 年主流相信"低波动新常态"，认为买入看跌期权大概率打水漂；做空波动率被视为低风险高胜率的"收租"策略。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场只看低波动期看跌的持续亏损，忽视一次波动率暴涨即可覆盖多年成本。 2. **久期预期差**：市场按"低波动将持续"短期外推，Universa 按"波动率终将回归"长久期布局。
+    3. **证伪/反转预期差**：2018-02 波动率暴涨证伪"低波动新常态"，做空波动率策略集体爆仓。'
+  ground_truth_check: 波动率是否处历史低位：VIX 是否长期低于历史均值（本例低于 15）？看跌期权是否因而异常便宜？
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：波动率越低，看跌期权越便宜，越应该持续买入——用极低成本积累"波动率均值回归"的凸性暴露。
+    - **安全边际测算**：低隐含波动率意味着期权被低估，成本极低、损失封顶；波动率暴涨时收益开放。 - **建仓节奏与仓位逻辑**：2017 全年持续、机械地买入，不择时、不预测，靠纪律克服"买看跌打水漂"的人性排斥。
+    ### 6.2 持有期跟踪（如何拿得住） - **最大回撤与心理考验**：全年持续权利金损耗 + "低波动将永…'
+  upside_convexity: '**当时市场预期（Consensus）**：2017 年主流相信"低波动新常态"，认为买入看跌期权大概率打水漂；做空波动率被视为低风险高胜率的"收租"策略。 **定价逻辑对比**：
+    **三大核心预期差**： 1. **业绩预期差**：市场只看低波动期看跌的持续亏损，忽视一次波动率暴涨即可覆盖多年成本。 2. **久期预期差**：市场按"低波动将持续"短期外推，Universa 按"波动率终将回归"长久期布局。
+    3. **证伪/反转预期…'
+  position_sizing:
+    value: 低成本尾部配置（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-塔勒布-低波动率期-2017.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约数月至一年（跨 2017→2018-02）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2017 年（VIX 处历史低位时持续买入） | 退出: 2018-02 波动率暴涨后兑现（部分了结，组合滚动）'
+  exit_type: ongoing
+  exit_reason: 退出（如何落袋为安） - **退出触发条件**：2018-02 VIX 暴涨、看跌期权价格飙升，是兑现窗口；组合保持滚动。 - **卖后复盘**：获利丰厚但具体数字未统一披露——这正是尾部策略的典型特征：兑现往往"安静"且不公开，只有长期复合回报（成立以来约
+    11.5%）才是可验证的锚。切忌用单一事件夸大为"精准预测"。
+  return_summary:
+    value: 获利丰厚，但具体数字未统一披露（估算为可观正回报，需核实）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 06-塔勒布-低波动率期-2017.md
+    note: null
+  failure_taxonomy:
+  - thesis_or_timing_error
+reusable_checks:
+- id: taleb_2017_low_vol_bleed_chk_1
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 做多波动率
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - thesis_or_timing_error
+  audit_question: 波动率是否处历史低位：VIX 是否长期低于历史均值（本例低于 15）？看跌期权是否因而异常便宜？
+  falsification_signal: 对照检验不满足：波动率是否处历史低位：VIX 是否长期低于历史均值（本例低于 15）？看跌期权是否因而异常便宜？
+- id: taleb_2017_low_vol_bleed_chk_2
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 做多波动率
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - thesis_or_timing_error
+  audit_question: 是否有"新常态"共识：市场是否相信"低波动将永久持续"、做空波动率盛行？（本例 XIV 膨胀，是脆弱性信号）
+  falsification_signal: 对照检验不满足：是否有"新常态"共识：市场是否相信"低波动将永久持续"、做空波动率盛行？（本例 XIV 膨胀，是脆弱性信号）
+- id: taleb_2017_low_vol_bleed_chk_3
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 做多波动率
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  - thesis_or_timing_error
+  audit_question: 能否承受全年损耗：是否有纪律在"买入即亏"的低波动期持续布局，直到事件兑现？
+  falsification_signal: 对照检验不满足：能否承受全年损耗：是否有纪律在"买入即亏"的低波动期持续布局，直到事件兑现？
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: taleb_2020_covid_crash
+  rationale: 尾部对冲的一体两面：低波动常态年份忍受持续权利金磨损，才换来黑天鹅单月非线性爆发
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险】背景：**宏观环境**：2017 年全球经济同步复苏、央行宽松，美股走出"史上最长慢牛"之一，VIX 长期处于历史低位（多次低于 15），市场形成"低波动新常态"共识。做空波动率（short
+  vol）策略盛行，XIV 等反向 VIX 产品规模膨胀。 **渗透率与工具空间**：在持续低波动下，看跌期权因隐含波动率极低而异常便宜——这是"买保险"的最佳窗口，却也是最… 市场当时共识：**当时市场预期（Consensus）**：2017
+  年主流相信"低波动新常态"，认为买入看跌期权大概率打水漂；做空波动率被视为低风险高胜率的"收租"策略。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险
+raw_tags_zh:
+- 尾部对冲
+- 做多波动率
+- 正凸性
+mindset_summary: '**思维模型提炼**：本笔交易的核心是**逆向利用"低波动=便宜保险"的定价错位**。关键洞察是：期权价格与波动率正相关，当所有人都认为"低波动永久化"时，看跌期权最便宜、凸性最划算——这是逆向布局的黄金窗口。真正的难点不是理解这个道理，而是在"全年买入都在亏、被嘲浪费"中坚持到波动率回归那一天。
+  ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 看跌期权=注定归零
+  master_anchor: 极便宜的波动率保险
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 估值方法
+  market_anchor: 低波动外推
+  master_anchor: 波动率均值回归 + 肥尾
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 关键变量
+  market_anchor: 波动率能否维持低位
+  master_anchor: VIX 超调风险、脆弱性积累
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 结论
+  market_anchor: 买看跌打水漂
+  master_anchor: 低位持续买入、等待兑现
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/06-塔勒布-低波动率期-2017.md

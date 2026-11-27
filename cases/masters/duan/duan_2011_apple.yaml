@@ -1,0 +1,149 @@
+case_id: duan_2011_apple
+title: 段永平 × 苹果（2011）：好公司不必最早买——"买晚了，但没太晚"
+investor: duan_yongping
+asset:
+  name: 苹果 AAPL.O
+  ticker: AAPL.O
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 护城河成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：巅峰期占海外账户约 95%（估算）
+  scope_note: 入库自 段永平/03-段永平-苹果-2011.md（统一复盘模板）
+state_at_entry:
+  entry_window: '2011'
+  macro_regime:
+    status: partial
+    summary: 2011 年，全球从金融危机中恢复，低利率环境支撑风险资产。智能手机正处在渗透率从约 10% 向 30% 加速的爆发前夜，功能机向智能机迁移的浪潮刚刚开启。 苹果自 2007 年第一代 iPhone
+      发布以来股价已涨近 3 倍，市值站上约 3000 亿美元，是人尽皆知的好公司。段永平早就留意，却因"已经涨了很多"迟迟未深入研究。真正的触发点不是便宜，而是"关键人风险"——乔布斯健康恶化。这构成典型的"好公司
+      + 系统性担忧"的入场窗口。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 消费电子 / 智能手机生态 — 建仓时苹果市值约 3000 亿美元、账上约 1000 亿美元净现金、年利润接近 200 亿美元。扣掉现金后，相当于用约 2000 亿美元买一家仍在智能手机普及浪潮中的龙头——段永平估算未来几年利润有望做到约
+      500 亿美元（2019 年自述"猜 500 亿，去年 595 亿"），对应扣现金 PE 约 8.75 倍，是"低 PE + 高增长"的罕见组合。 护城河来自"产品 + 平台 + 供应链 + 企业文化"的系统性优势。段永平以做消费…
+  forced_sellers: 2011 年，全球从金融危机中恢复，低利率环境支撑风险资产。智能手机正处在渗透率从约 10% 向 30% 加速的爆发前夜，功能机向智能机迁移的浪潮刚刚开启。 苹果自 2007 年第一代 iPhone
+    发布以来股价已涨近 3 倍，市值站上约 3000 亿美元，是人尽皆知的好公司。段永平早就留意，却因"已经涨了很多"迟迟未深入研究。真正的触发点不是便宜，而是"…
+  micro_facts:
+    entry_window_overview:
+      value: '2011'
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 03-段永平-苹果-2011.md
+      note: null
+    industry_and_position_t0:
+      value: 消费电子 / 智能手机生态
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 建仓时苹果市值约 3000 亿美元、账上约 1000 亿美元净现金、年利润接近 200 亿美元。扣掉现金后，相当于用约 2000 亿美元买一家仍在智能手机普及浪潮中的龙头——段永平估算未来几年利润有望做到约
+        500 亿美元（2019 年自述"猜 500 亿，去年 595 亿"），对应扣现金 PE 约 8.75 倍，是"低 PE + 高增长"的罕见组合。 护…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：苹果是好公司但"太贵、涨太多"；乔布斯辞任后，市场担忧创新见顶、库克守成，"鬼故事"是失去灵魂人物后的平庸化。'
+  non_consensus_thesis: '**：①业绩预期差——市场难信利润能翻倍，段永平凭产业经验判断"大概率涨很多"；②久期预期差——市场看几个季度的销量，段永平看 5 年利润中枢；③证伪预期差——"苹果离不开乔布斯"被产品/体系韧性证伪。这是典型的"定价范式切换"：从硬件股估值切换到生态消费品估值。'
+  ground_truth_check: 扣除净现金后的真实市值/利润（EV/E）是否被市场忽略？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"用 2000 亿净市值买一家年赚近 200 亿、未来能赚 500 亿的好生意"。安全边际来自约 1000 亿美元净现金与低扣现金 PE。起初准备投
+    10%，后"越看越明白"仓位越来越重；长期通过卖 put 在低位加仓。 **持有期跟踪**：2012 年秋至 2013 年春，苹果从高位回撤四成以上，市场质疑库克与创新见顶——这是最大心理考验。段永平回头只写一句："买的理由一条也没变过。"逻辑未变，故继续持有并卖
+    put 加仓。 **卖出退出**：至今未退出，为第一大重仓、持有最久。苹果…'
+  upside_convexity: '**当时市场预期**：苹果是好公司但"太贵、涨太多"；乔布斯辞任后，市场担忧创新见顶、库克守成，"鬼故事"是失去灵魂人物后的平庸化。 **核心预期差**：①业绩预期差——市场难信利润能翻倍，段永平凭产业经验判断"大概率涨很多"；②久期预期差——市场看几个季度的销量，段永平看
+    5 年利润中枢；③证伪预期差——"苹果离不开乔布斯"被产品/体系韧性证伪。这是典型的"定价范式切换"：从硬件股估值切换到生态消费品估值。'
+  position_sizing:
+    value: 巅峰期占海外账户约 95%（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 03-段永平-苹果-2011.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 15 年以上、持有最久
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2011 | 退出: 至今持有（第一大重仓）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：至今未退出，为第一大重仓、持有最久。苹果后来成为全球首家市值破 1 万亿、再到 5 万亿美元的公司。他自评"买晚了，但没有太晚"——好的生意不必买在最早，买在"看懂之后"即可。
+  return_summary:
+    value: 长期巨额浮盈（未完全兑现，具体倍数随口径变化）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 03-段永平-苹果-2011.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2011_apple_chk_1
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 定价逻辑切换
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 扣除净现金后的真实市值/利润（EV/E）是否被市场忽略？
+  falsification_signal: 对照检验不满足：扣除净现金后的真实市值/利润（EV/E）是否被市场忽略？
+- id: duan_2011_apple_chk_2
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 定价逻辑切换
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 护城河是否来自"体系"而非单一关键人（能否扛住关键人风险）？
+  falsification_signal: 对照检验不满足：护城河是否来自"体系"而非单一关键人（能否扛住关键人风险）？
+- id: duan_2011_apple_chk_3
+  trigger_tags:
+  - 护城河成长
+  - franchise_moat
+  - high_growth_expansion
+  - 定价逻辑切换
+  - 生态消费品
+  - consumer_brand
+  - consumer_ecosystem
+  - duan_yongping
+  audit_question: 我是否具备看懂这门生意的产业经验（而非只靠财报）？
+  falsification_signal: 对照检验不满足：我是否具备看懂这门生意的产业经验（而非只靠财报）？
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2016_apple
+  rationale: 段永平比巴菲特早 5 年看懂苹果消费生态与商业文化，两者共享极简‘买公司即买未来现金流’内核
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2011_ibm
+  rationale: 同在 2011 年买科技巨头：段永平看清 iPhone 生态范式崛起重仓苹果，巴菲特同年重仓 IBM 却错判云范式颠覆
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：消费电子 / 智能手机生态】背景：2011 年，全球从金融危机中恢复，低利率环境支撑风险资产。智能手机正处在渗透率从约 10% 向 30% 加速的爆发前夜，功能机向智能机迁移的浪潮刚刚开启。
+  【某主体】自 2007 年第一代 iPhone 发布以来股价已涨近 3 倍，市值站上约 3000 亿美元，是人尽皆知的好公司。【某主体】早就留意，却因"已经涨了很多"迟迟未深入研究。真正的触发点不是便宜，而是"… 市场当时共识：**当时市场预期**：【某主体】是好公司但"太贵、涨太多"；乔布斯辞任后，市场担忧创新见顶、库克守成，"鬼故事"是失去灵魂人物后的平庸化。
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 消费电子 / 智能手机生态
+raw_tags_zh:
+- 护城河成长
+- 定价逻辑切换
+- 生态消费品
+mindset_summary: '**思维模型**："懂"带来的确定性可以对抗"买晚了"的焦虑。好公司的衡量标准是"能长期获利 + 利润能回到股东"，用净现金调整后的真实市值看估值，往往比表面 PE 便宜得多。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 硬件科技股(给周期 PE)
+  master_anchor: 高粘性消费生态(给成长 PE)
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 市值/利润约 15 倍
+  master_anchor: 扣净现金后约 8.75 倍 + 利润翻倍预期
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 乔布斯个人、短期销量
+  master_anchor: 生态锁定、供应链、长期利润
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/03-段永平-苹果-2011.md

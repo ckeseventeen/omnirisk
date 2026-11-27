@@ -1,0 +1,143 @@
+case_id: soros_2000_dotcom_loss
+title: 索罗斯 × 互联网股票（2000）：泡沫顶部的追高之痛
+investor: george_soros
+asset:
+  name: 美国互联网/科技股（以纳斯达克新经济公司为主）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 成长泡沫
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：科技股成为量子基金重要敞口（具体未公开）
+  scope_note: 入库自 其他大师/05-索罗斯-网股-2000.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1999 年（泡沫后期追高）
+  macro_regime:
+    status: partial
+    summary: 1990 年代末，互联网商业化引发"新经济"叙事：市场的共识是"网络改变一切，传统的估值方法已失效"。1998 年亚洲金融危机后美联储降息，流动性极度充裕，大量资金涌入科技股。纳斯达克指数从 1998
+      年约 2,200 点一路飙升至 2000 年 3 月约 5,000 点以上，无数无盈利的网股获得市梦率估值。 索罗斯一向擅长识别反身性泡沫， famously 提出"泡沫在自我强化中成长，直至被外部力量刺破"。然而颇具讽刺的是，这一次他本人却在泡沫后期选择追高买入科技股——或许是担心错过新经济，或许是对反身性的过度自信。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 科技成长 / 互联网（新经济泡沫） — - **行业地位与话语权**：互联网被视为下一代基础设施，先发公司享有网络效应与用户增长的故事，但多数缺乏盈利护城河。 - **商业模式与护城河**：多数网股依赖广告与烧钱换增长，护城河薄弱，盈利模式尚未验证；少数有真实护城河的公司被泡沫整体估值绑架。
+      - **当时业绩与财务剖析**：营收高增长但普遍巨额亏损，盈利公司占比极低，估值与基本面严重脱节。 - **当时的核心矛盾 / 危机**：价值投资者早已警告泡沫，但"这一次不一样"的叙…
+  forced_sellers: 1990 年代末，互联网商业化引发"新经济"叙事：市场的共识是"网络改变一切，传统的估值方法已失效"。1998 年亚洲金融危机后美联储降息，流动性极度充裕，大量资金涌入科技股。纳斯达克指数从
+    1998 年约 2,200 点一路飙升至 2000 年 3 月约 5,000 点以上，无数无盈利的网股获得市梦率估值。 索罗斯一向擅长识别反身性泡沫， famousl…
+  micro_facts:
+    entry_window_overview:
+      value: 1999 年（泡沫后期追高）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 05-索罗斯-网股-2000.md
+      note: null
+    industry_and_position_t0:
+      value: 科技成长 / 互联网（新经济泡沫）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **行业地位与话语权**：互联网被视为下一代基础设施，先发公司享有网络效应与用户增长的故事，但多数缺乏盈利护城河。 - **商业模式与护城河**：多数网股依赖广告与烧钱换增长，护城河薄弱，盈利模式尚未验证；少数有真实护城河的公司被泡沫整体估值绑架。
+        - **当时业绩与财务剖析**：营收高增长但普遍巨额亏损，盈利公司占比极低，估值与基本面严重脱节。 -…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流相信新经济范式，认为传统 PE 估值不再适用，改用"市销率""用户价值""点击量"等指标为无盈利公司定价，形成典型的叙事驱动定价。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：市场高估网股盈利兑现能力，多数公司在资本开支见顶后迅速陷入亏损。 2. **久期预期差**：美联储连续加息提升了远期现金流的折现率，长久期成长股对利率极度敏感。
+    3. **证伪/反转预期差（反向教训）**：索罗斯这次站在了泡沫一侧，当"新经济"叙事被证伪，估值与盈利双杀，他成了自己理论的反例。
+  ground_truth_check: 估值可量化：当代表公司 PE 达数百倍或无法用盈利支撑、改用另类指标定价时，泡沫特征显著。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"新经济代表未来，互联网股有长期成长空间"。安全边际被叙事与动量掩盖，缺乏基于盈利的估值支撑。索罗斯在 1999 年泡沫后期追高建仓，并随指数上涨而加仓。
+    **持有期跟踪**：1999 年末至 2000 年初指数持续上涨，头寸一度浮盈；但 2000 年 3 月美联储加息累积效应显现，纳斯达克在 3 月 10 日见顶后暴跌，泡沫开始破裂。 **卖出退出**：网股连续暴跌，索罗斯未能及时全身而退，2000
+    年亏损约 30 亿美元。这次失败与其 1992 年做空英镑的精准形成…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流相信新经济范式，认为传统 PE 估值不再适用，改用"市销率""用户价值""点击量"等指标为无盈利公司定价，形成典型的叙事驱动定价。 **定价逻辑对比**：
+    **核心预期差（Variant Perception）**： 1. **业绩/基本面预期差**：市场高估网股盈利兑现能力，多数公司在资本开支见顶后迅速陷入亏损。 2. **久期预期差**：美联储连续加息提升了远期现金流的折现率，长久期…'
+  position_sizing:
+    value: 科技股成为量子基金重要敞口（具体未公开）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 05-索罗斯-网股-2000.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 1 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1999 年（泡沫后期追高） | 退出: 2000 年（泡沫破裂后大幅减仓止损）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：网股连续暴跌，索罗斯未能及时全身而退，2000 年亏损约 30 亿美元。这次失败与其 1992 年做空英镑的精准形成鲜明对比——说明即便深谙反身性，当自己成为叙事的参与者时，同样会沦为泡沫的牺牲品。
+  return_summary:
+    value: 2000 年亏损约 30 亿美元（另有口径为泡沫破裂期间累计损失）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 05-索罗斯-网股-2000.md
+    note: null
+  failure_taxonomy:
+  - thesis_or_timing_error
+reusable_checks:
+- id: soros_2000_dotcom_loss_chk_1
+  trigger_tags:
+  - 成长泡沫
+  - high_growth_expansion
+  - 追高失误
+  - 反身性误判
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 估值可量化：当代表公司 PE 达数百倍或无法用盈利支撑、改用另类指标定价时，泡沫特征显著。
+  falsification_signal: 对照检验不满足：估值可量化：当代表公司 PE 达数百倍或无法用盈利支撑、改用另类指标定价时，泡沫特征显著。
+- id: soros_2000_dotcom_loss_chk_2
+  trigger_tags:
+  - 成长泡沫
+  - high_growth_expansion
+  - 追高失误
+  - 反身性误判
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 盈利兑现度：营收增长但亏损持续扩大、盈利公司占比极低时，叙事与基本面背离达到危险水平。
+  falsification_signal: 对照检验不满足：盈利兑现度：营收增长但亏损持续扩大、盈利公司占比极低时，叙事与基本面背离达到危险水平。
+- id: soros_2000_dotcom_loss_chk_3
+  trigger_tags:
+  - 成长泡沫
+  - high_growth_expansion
+  - 追高失误
+  - 反身性误判
+  - george_soros
+  - thesis_or_timing_error
+  audit_question: 利率与流动性：央行进入加息周期、流动性边际收紧时，长久期成长股的首当其冲风险须高度警惕。
+  falsification_signal: 对照检验不满足：利率与流动性：央行进入加息周期、流动性边际收紧时，长久期成长股的首当其冲风险须高度警惕。
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: dalio_1982_mexico_mistake
+  rationale: 两位顶级宏观大师的傲慢教训：过度自信押注宏观/泡沫拐点时点，触发巨额回撤并迫使体系重构
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：2000 年亏损约 30 亿美元（另有口径为泡沫破裂期间累计损失）
+blind_prompt_hint: 【所属行业：科技成长 / 互联网（新经济泡沫）】背景：1990 年代末，互联网商业化引发"新经济"叙事：市场的共识是"网络改变一切，传统的估值方法已失效"。1998 年亚洲金融危机后美联储降息，流动性极度充裕，大量资金涌入【某主体】。纳斯达克指数从
+  1998 年约 2,200 点一路飙升至 2000 年 3 月约 5,000 点以上，无数无盈利的网股获得市梦率估值。 【某主体】一向擅长识别反身性泡沫， famousl… 市场当时共识：**当时市场预期（Consensus）**：主流相信新经济范式，认为传统
+  PE 估值不再适用，改用"市销率""用户价值""点击量"等指标为无盈利公司定价，形成典型的叙事驱动定价。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 科技成长 / 互联网（新经济泡沫）
+raw_tags_zh:
+- 成长泡沫
+- 追高失误
+- 反身性误判
+mindset_summary: '**思维模型**：这是"知与行鸿沟"的经典案例。索罗斯提出了反身性理论，却在泡沫中亲自追高，印证了"知道泡沫是泡沫，仍可能在泡沫中亏损"。它提醒我们：识别泡沫与做对交易是两回事，情绪与 FOMO（错失恐惧）会侵蚀纪律。
+  **可复用'
+pricing_anchor_table:
+- dimension: 科技股属性
+  market_anchor: '"新经济"代表、传统估值失效'
+  master_anchor: 终究是企业，需盈利与现金流支撑
+  headers: 维度 | 市场当时的定价锚 | 被忽视的定价锚
+- dimension: 估值方法
+  market_anchor: 市销率/用户价值/市梦率
+  master_anchor: DCF 与盈利能力、资本开支回报
+  headers: 维度 | 市场当时的定价锚 | 被忽视的定价锚
+- dimension: 时间维度
+  market_anchor: 无限期增长叙事
+  master_anchor: 利率上行与资本开支周期见顶
+  headers: 维度 | 市场当时的定价锚 | 被忽视的定价锚
+source_doc_path: 大师交易复盘/其他大师/05-索罗斯-网股-2000.md

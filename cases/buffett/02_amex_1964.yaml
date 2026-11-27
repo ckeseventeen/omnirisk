@@ -1,0 +1,152 @@
+case_id: buffett_1964_amex_salad_oil
+title: 美国运通 1964（色拉油丑闻首次买入）
+investor: warren_buffett
+asset:
+  name: American Express
+  ticker: AXP
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: cigar_butt_to_franchise
+  outcome_class: big_winner
+  capital_constraint: 合伙人时期资金体量小，允许将 40% 仓位压在单一高确定性危机错定价标的
+  scope_note: 数据截止 2024 年底；均价、总金额与索赔额存在多口径冲突
+state_at_entry:
+  entry_window: '1964'
+  macro_regime:
+    status: partial
+    summary: 1963 年末美国正处于肯尼迪遇刺后的全国悲痛与市场震荡，1963-11-22 股价单日从约 60 美元跌至 49.5 美元，随后半年一路跌至约 35 美元。宏观上美国经济仍处战后繁荣期，信用卡与旅行支票正处于渗透率快速提升的
+      S 曲线加速段（信用卡渗透率约 10%，估算）。行业竞争格局中，美国运通是旅行支票绝对龙头与信用卡先驱，以高净值客群和高商户手续费著称。危机的导火索是子公司为投机商 Anthony De Angelis 签发虚假色拉油仓储收据，后者用海水冒充色拉油抵押贷款并投机失败，债权人索赔约
+      1.5 亿美元——相当于运通 1964 年收益的约 10 倍，市场一度认为会卷走全部股东权益。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 旅行支票与信用卡网络高速扩张：受理商户由 1958 年 32,000 家增至 1964 年 122,000 家
+  forced_sellers: 机构信托部门因丑闻与破产担忧触发合规红线被迫集中抛售
+  micro_facts:
+    stock_drawdown_pct:
+      value: -43.0
+      tier: secondary
+      unit: '%'
+      alternatives: []
+      source: null
+      note: 股价由 $61.81 跌至 $35.31
+    avg_cost:
+      value: 41.22
+      tier: disputed
+      unit: USD/share
+      alternatives:
+      - 30.0
+      - 40.0
+      source: null
+      note: 三口径冲突（$30 / $40 / $41.22）
+    total_investment_usd_m:
+      value: 13.0
+      tier: disputed
+      unit: USD_M
+      alternatives:
+      - 20.0
+      source: null
+      note: $1300 万 vs $2000 万口径冲突，约占公司 5%
+    salad_oil_claims_usd_m:
+      value: 150.0
+      tier: disputed
+      unit: USD_M
+      alternatives:
+      - 135.0
+      - 175.0
+      source: null
+      note: 子公司担保假豆油仓单索赔额，最终和解上限约 $4500 万
+    shareholders_equity_usd_m:
+      value: 78.0
+      tier: secondary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: null
+    travelers_check_float_usd_m:
+      value: 526.0
+      tier: secondary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 未兑付旅行支票余额为股东权益 6.3 倍（巨额免费浮存金）
+    roe_1964_pct:
+      value: 15.5
+      tier: secondary
+      unit: '%'
+      alternatives: []
+      source: null
+      note: 1964 年净利润 $1250 万、EPS $2.81、P/E 约 14.2 倍，仅经次级整理未逐页核对原件
+consensus_vs_variant:
+  market_priced_in: 巨额索赔将击穿 $7800 万股东权益导致破产，且丑闻会摧毁运通的商业信用
+  non_consensus_thesis: 这是一次性、可封顶的可支付负债，而核心特许经营权（旅行支票与卡网络）毫发无损，且市场卖压来自被迫抛售的信托机构
+  ground_truth_check: 巴菲特实地走访餐厅与商店，观察顾客是否仍在使用运通旅行支票、商户是否仍愿受理
+payoff_structure:
+  downside_protection: 评估和解上限（约 $4500 万，约权益一半）远低于核心主业盈利能力与 $5.26 亿免费浮存金托底
+  upside_convexity: 丑闻恐慌消退后的估值重估 + 扩张期网络特许经营盈利增长
+  position_sizing:
+    value: 约占合伙人资产 40%（当时最大仓位）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 2.5
+    tier: secondary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1964–1967 年前后
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 丑闻修复、估值回归至约 $92.50 后获利退出
+  return_summary:
+    value: +124%（年化约 36%）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: 属估算口径
+  failure_taxonomy: []
+reusable_checks:
+- id: measure_wound_not_panic
+  trigger_tags:
+  - scandal_drawdown
+  - forced_selling
+  - contingent_liability
+  - crisis_mispricing
+  audit_question: 量伤口、别量恐慌：或有负债的真实上限是多少？与不受影响的盈利能力和免费浮存金相比能否承受？
+  falsification_signal: 丑闻爆发后 90 天内，核心产品真实使用量或商户受理率出现持续下滑
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: buffett_1989_wells_fargo
+  rationale: 运通 1964 是外部局部丑闻未伤及客户信任，富国银行 2016 假账户则是内部激励扭曲直接侵蚀核心存款护城河
+unverified_notes:
+- 均价 $30 / $40 / $41.22、总金额 $1300 万 vs $2000 万、索赔额 $1.35 亿 / $1.5 亿 / $1.75 亿均存在冲突
+- 1964 年报财务数字仅经次级整理，未逐页核对年报原件
+blind_prompt_hint: 一家支付与旅行支票网络公司因子公司仓单欺诈丑闻面临1.35–1.75亿美元索赔（股东权益仅7800万），股价暴跌43%，信托机构被迫清仓。但实地走访发现餐厅和商户照常受理其支票，且手握5.26亿美元免费浮存金。你怎么测算伤口上限并决策？
+industry: 金融 / 信用卡与旅行支票
+raw_tags_zh:
+- 困境反转
+- 品牌护城河验证
+- 一次性损失隔离
+mindset_summary: '**思维模型**：把“一次性损失”与“永久性损害”分开。危机中真正的分水岭不是损失金额大小，而是特许经营权是否被摧毁。收银机调查的本质，是用一手证据验证“客户行为是否改变”这一决定性问题。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 因丑闻可能存在资不抵债的金融机构
+  master_anchor: 品牌与网络完好、仅受一次性损失的优质企业
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 按潜在索赔与挤兑风险折价
+  master_anchor: 按持续经营的特许权价值与浮存金估值
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: 索赔金额、法律连带责任
+  master_anchor: 客户行为是否改变、核心业务是否受损
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/04-巴菲特-美国运通-1964.md

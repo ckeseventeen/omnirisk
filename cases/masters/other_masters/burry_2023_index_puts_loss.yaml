@@ -1,0 +1,147 @@
+case_id: burry_2023_index_puts_loss
+title: 伯里 × 指数看跌期权（2023）：同一洞察，不同工具的胜负手
+investor: michael_burry
+asset:
+  name: 标普 500 指数 ETF（SPY）与纳斯达克 100 ETF（QQQ）看跌期权
+  ticker: ETF
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 逆向做空
+  outcome_class: structural_mistake
+  capital_constraint: 仓位与资金约束：名义 8.86 亿 + 7.38 亿美元看跌期权，合计占组合约 93.59%
+  scope_note: 入库自 其他大师/15-伯里-指数看跌期权-2023.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2023Q2（13F 披露）
+  macro_regime:
+    status: partial
+    summary: 2023 年，美国经济在激进加息后展现韧性，通胀逐步回落但利率仍处高位。市场从 2022 年的熊市中反弹，随后由生成式 AI 叙事驱动，英伟达等科技巨头股价暴涨，带动标普 500 与纳斯达克持续走高。
+      伯里延续其一贯的逆向立场，认为市场高估、存在回调风险，通过 13F 披露了大量标普 500 ETF（SPY）与纳斯达克 100 ETF（QQQ）的看跌期权，名义金额约 8.86 亿 + 7.38 亿美元，合计占其组合约
+      93.59%。然而这一次，市场没有下跌，AI 行情反而创新高，看跌期权在方向与时机的双重错误中价值流失。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 指数期权 / 宏观逆向做空 — - **市场地位与话语权**：标普 500 与纳斯达克 100 是全球最受关注的指数，SPY/QQQ 是流动性最强的 ETF。 - **商业模式与结构**：看跌期权赋予持有者在到期日以约定价格卖出标的的权利，代价是支付权利金并承担时间价值损耗。
+      - **当时财务与估值**：指数估值在 AI 叙事下抬升，伯里认为透支，但市场持续给予更高定价。 - **核心矛盾 / 危机**：逆向判断需要"在正确的时间"兑现，而期权有到期日，时间站在多头…
+  forced_sellers: 2023 年，美国经济在激进加息后展现韧性，通胀逐步回落但利率仍处高位。市场从 2022 年的熊市中反弹，随后由生成式 AI 叙事驱动，英伟达等科技巨头股价暴涨，带动标普 500 与纳斯达克持续走高。
+    伯里延续其一贯的逆向立场，认为市场高估、存在回调风险，通过 13F 披露了大量标普 500 ETF（SPY）与纳斯达克 100 ETF（QQQ）的看跌期权，…
+  micro_facts:
+    entry_window_overview:
+      value: 2023Q2（13F 披露）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 15-伯里-指数看跌期权-2023.md
+      note: null
+    industry_and_position_t0:
+      value: 指数期权 / 宏观逆向做空
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '- **市场地位与话语权**：标普 500 与纳斯达克 100 是全球最受关注的指数，SPY/QQQ 是流动性最强的 ETF。 - **商业模式与结构**：看跌期权赋予持有者在到期日以约定价格卖出标的的权利，代价是支付权利金并承担时间价值损耗。
+        - **当时财务与估值**：指数估值在 AI 叙事下抬升，伯里认为透支，但市场持续给予更高定价。 - **核心矛…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2023 年市场从"衰退担忧"转向"AI 驱动的新一轮增长"，乐观情绪升温，与伯里的看空判断相左。 **定价逻辑对比**：'
+  non_consensus_thesis: （Variant Perception）**： 1. **业绩/基本面预期差**：伯里低估了 AI 叙事对科技巨头盈利预期的提振。 2. **久期预期差（核心教训）**：CDS
+    无到期日 vs 期权有到期日——同一逆向洞察，工具差异导致天壤之别。 3. **证伪/反转预期差**：这次是伯里的判断被市场证伪，期权在时间损耗中失效。
+  ground_truth_check: 催化剂时间匹配：预期事件（如泡沫破裂）的时间窗口是否与工具期限匹配。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑（Thesis）是"市场高估、指数将回调"。伯里在 2023Q2 通过 13F 披露重仓 SPY 与 QQQ 看跌期权，仓位占组合约 93.59%。安全边际被认为来自估值透支，但缺乏对时间价值的保护。
+    **持有期跟踪**：2023 年三季度 AI 行情启动，指数持续上涨，看跌期权在方向与时机的双重压力下浮亏扩大。与 2005-2007 年不同，这次没有出现催化剂（违约潮）在期权有效期内兑现。 **卖出退出**：市场持续上涨，看跌期权价值流失，伯里被迫调整/止损。这次失败与
+    2007 年…'
+  upside_convexity: '**当时市场预期（Consensus）**：2023 年市场从"衰退担忧"转向"AI 驱动的新一轮增长"，乐观情绪升温，与伯里的看空判断相左。 **定价逻辑对比**： **核心预期差（Variant
+    Perception）**： 1. **业绩/基本面预期差**：伯里低估了 AI 叙事对科技巨头盈利预期的提振。 2. **久期预期差（核心教训）**：CDS 无到期日 vs 期权有到期日——同一逆向洞察，工具差异导致天壤之别。
+    3. *…'
+  position_sizing:
+    value: 名义 8.86 亿 + 7.38 亿美元看跌期权，合计占组合约 93.59%
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 15-伯里-指数看跌期权-2023.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 1 个季度至数月
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2023Q2（13F 披露） | 退出: 2023 年内（AI 股创新高后标的期权受挫）'
+  exit_type: thesis_broken
+  exit_reason: 退出**：市场持续上涨，看跌期权价值流失，伯里被迫调整/止损。这次失败与 2007 年 CDS 做空的成功形成鲜明对比——**同一个逆向洞察，用无到期日的 CDS 能"熬"到兑现，用有到期日的期权则会被时间价值击败**。
+  return_summary:
+    value: 随后 AI 股创新高，看跌期权受时间价值损耗而亏损/失效
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 15-伯里-指数看跌期权-2023.md
+    note: null
+  failure_taxonomy:
+  - option_theta_bleed_or_timing_mismatch
+reusable_checks:
+- id: burry_2023_index_puts_loss_chk_1
+  trigger_tags:
+  - 逆向做空
+  - crisis_mispricing
+  - macro_short
+  - 期权时间价值
+  - 工具有效性反例
+  - michael_burry
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 催化剂时间匹配：预期事件（如泡沫破裂）的时间窗口是否与工具期限匹配。
+  falsification_signal: 对照检验不满足：催化剂时间匹配：预期事件（如泡沫破裂）的时间窗口是否与工具期限匹配。
+- id: burry_2023_index_puts_loss_chk_2
+  trigger_tags:
+  - 逆向做空
+  - crisis_mispricing
+  - macro_short
+  - 期权时间价值
+  - 工具有效性反例
+  - michael_burry
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 工具期限选择：长期看空优先无到期日或长久期工具，避免短期期权的时间价值损耗。
+  falsification_signal: 对照检验不满足：工具期限选择：长期看空优先无到期日或长久期工具，避免短期期权的时间价值损耗。
+- id: burry_2023_index_puts_loss_chk_3
+  trigger_tags:
+  - 逆向做空
+  - crisis_mispricing
+  - macro_short
+  - 期权时间价值
+  - 工具有效性反例
+  - michael_burry
+  - option_theta_bleed_or_timing_mismatch
+  audit_question: 仓位集中度：单一期权合约占比如此之高（约 93.59%）时，须警惕不能承受判断时滞的风险。
+  falsification_signal: 对照检验不满足：仓位集中度：单一期权合约占比如此之高（约 93.59%）时，须警惕不能承受判断时滞的风险。
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: burry_2005_short_subprime_cds
+  rationale: 同一个人的工具结构正反教材：2005 用低磨损长久期 CDS 熬到次贷崩盘，2023 用高时间损耗看跌期权做空强动量指数迅速认赔
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：【某主体】期权 / 宏观逆向做空】背景：2023 年，美国经济在激进加息后展现韧性，通胀逐步回落但利率仍处高位。市场从 2022 年的熊市中反弹，随后由生成式 AI 叙事驱动，英伟达等科技巨头股价暴涨，带动【某主体】
+  【某主体】 【某主体】持续走高。 【某主体】延续其一贯的逆向立场，认为市场高估、存在回调风险，通过 13F 披露了大量【某主体】 【某主体】 【某主体】（【某主体】）【某主体】 【某主体】 【某主体】（【某主体】）的【某主体】，…
+  市场当时共识：**当时市场预期（Consensus）**：2023 年市场从"衰退担忧"转向"AI 驱动的新一轮增长"，乐观情绪升温，与【某主体】的看空判断相左。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 指数期权 / 宏观逆向做空
+raw_tags_zh:
+- 逆向做空
+- 期权时间价值
+- 工具有效性反例
+mindset_summary: '**思维模型**：这是"杠杆与期限比选股更能决定结果"的经典例证。伯里 2007 年赢在 CDS 无到期日、2023 年输在期权有到期日——证明了同一个正确判断，用不同资金结构持有，结果可能相差巨大。做空不仅需要判断正确，还需要工具能"活到催化剂兑现的那天"。
+  **可复用'
+pricing_anchor_table:
+- dimension: 指数前景
+  market_anchor: 估值透支、回调在即
+  master_anchor: AI 驱动盈利增长、估值合理
+  headers: 维度 | 伯里的定价锚 | 市场当时的定价锚
+- dimension: 做空工具
+  market_anchor: 有到期日的指数看跌期权
+  master_anchor: '-'
+  headers: 维度 | 伯里的定价锚 | 市场当时的定价锚
+- dimension: 时间角色
+  market_anchor: 需要快速兑现
+  master_anchor: 时间价值站在多头一侧
+  headers: 维度 | 伯里的定价锚 | 市场当时的定价锚
+source_doc_path: 大师交易复盘/其他大师/15-伯里-指数看跌期权-2023.md

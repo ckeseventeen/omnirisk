@@ -1,0 +1,139 @@
+case_id: buffett_2020_marubeni
+title: 巴菲特 × 丸红商事（2020）：从“问题儿童”到粮食与电力巨头的估值重生
+investor: warren_buffett
+asset:
+  name: 丸红商事（Marubeni Corporation，8002.T）
+  ticker: null
+  market: JP
+  instrument: quant_stat_arb
+meta:
+  era_stage: 困境反转
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：约占公司股本 9% 左右（五大商社组合合计成本约 138 亿美元）
+  scope_note: 入库自 巴菲特/12-巴菲特-丸红-2020.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2019-07（2020-08 首次公开披露约 5%）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：日本长期低利率使日元融资成本约 1%，而商社股息率约 4%，利差稳定存在。2020 年疫情一度令大宗商品价格暴跌，反而压低了商社估值，为逆势加仓提供了窗口。 **渗透率与空间**：以“困境反转完成度”衡量，丸红在
+      2019 年尚处于 S 曲线底部（<10%），ROE 不足 8%、PB 约 0.7 倍，修复空间在五家商社中最大。 **竞争格局**：五大商社寡头并存，但丸红粮食业务与嘉吉、邦吉、中粮等全球粮商直接竞争，护城河来自全球采购网络与物流体系；电力业务则受益于海外IPP资产的稳定现金流。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 综合商社 / 粮食贸易与电力能源（食品、电力、能源、金属、机械） — **行业地位**：丸红是全球前三的粮食贸易商之一，在大豆、玉米等农产品国际贸易中举足轻重；同时在海外电力、能源领域有大量股权投资。 **商业模式与护城河**：粮食贸易的规模优势与信息网络构成护城河，客户转换成本较高；电力与能源资产提供相对稳定的现金流，平滑了贸易业务的周期波动。
+      **当时财务剖析**：2011 年与 2016 年两度因资源投资失误巨亏，2016 财年净亏损约 1,116 亿日元，市场将其视为“问题儿童”。新管理层国部毅…
+  forced_sellers: '**宏观环境**：日本长期低利率使日元融资成本约 1%，而商社股息率约 4%，利差稳定存在。2020 年疫情一度令大宗商品价格暴跌，反而压低了商社估值，为逆势加仓提供了窗口。 **渗透率与空间**：以“困境反转完成度”衡量，丸红在
+    2019 年尚处于 S 曲线底部（<10%），ROE 不足 8%、PB 约 0.7 倍，修复空间在五家商社中最大。 **竞争格…'
+  micro_facts:
+    entry_window_overview:
+      value: 2019-07（2020-08 首次公开披露约 5%）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 12-巴菲特-丸红-2020.md
+      note: null
+    industry_and_position_t0:
+      value: 综合商社 / 粮食贸易与电力能源（食品、电力、能源、金属、机械）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：丸红是全球前三的粮食贸易商之一，在大豆、玉米等农产品国际贸易中举足轻重；同时在海外电力、能源领域有大量股权投资。 **商业模式与护城河**：粮食贸易的规模优势与信息网络构成护城河，客户转换成本较高；电力与能源资产提供相对稳定的现金流，平滑了贸易业务的周期波动。
+        **当时财务剖析**：2011 年与 2016 年两度因资源投资失误巨亏，20…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流观点认为丸红是高杠杆、高波动的资源赌徒，历史亏损记录使其享有更深的估值折价，粮食与电力资产的价值被忽视。 **定价逻辑对比**：'
+  non_consensus_thesis: '**：①业绩差——市场按历史亏损线性外推，忽视了资产出清后利润从 1,600 亿迈向 4,600 亿日元的弹性；②久期差——市场给周期股短久期折价，巴菲特按永久现金流给长久期定价；③证伪差——市场认定丸红治理无法改善，而分红回购的增加逐步证伪了这一偏见。'
+  ground_truth_check: 是否完成过一次性大额减值/资产出清，历史包袱已卸下？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“用便宜的日元资金，买入已完成出清、隐含粮电资产价值远超市价的商社”。安全边际来自约 0.7 倍 PB 与稳定分红。2019 年 7 月起左侧分批建仓，2020
+    年 8 月披露约 5%，后增持至约 9%。 **持有期跟踪**：2020 年疫情令利润再度下滑，是最大心理考验；但巴菲特看的是资产出清后的常态化盈利能力。2023 年净利润创纪录约 4,600 亿日元，反转逻辑兑现，估值随之修复。
+    **卖出退出**：无退出计划。作为组合一员，巴菲特在 2025 年股东大会上明确表示未来 50…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流观点认为丸红是高杠杆、高波动的资源赌徒，历史亏损记录使其享有更深的估值折价，粮食与电力资产的价值被忽视。 **定价逻辑对比**： **核心预期差**：①业绩差——市场按历史亏损线性外推，忽视了资产出清后利润从
+    1,600 亿迈向 4,600 亿日元的弹性；②久期差——市场给周期股短久期折价，巴菲特按永久现金流给长久期定价；③证伪差——市场认定丸红治理无法改善，而分红回购的增加逐步证伪了这…'
+  position_sizing:
+    value: 约占公司股本 9% 左右（五大商社组合合计成本约 138 亿美元）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-巴菲特-丸红-2020.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6 年（2019 至今，持续持有中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2019-07（2020-08 首次公开披露约 5%） | 退出: 至今持有（未退出；组合层面称“未来 50 年都不会出售”）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：无退出计划。作为组合一员，巴菲特在 2025 年股东大会上明确表示未来 50 年不考虑出售，享受粮食与电力资产的长期复利。
+  return_summary:
+    value: 组合市值约 410 亿美元 vs 成本约 138 亿，浮盈近 200 亿（约/估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 12-巴菲特-丸红-2020.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: buffett_2020_marubeni_chk_1
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 是否完成过一次性大额减值/资产出清，历史包袱已卸下？
+  falsification_signal: 对照检验不满足：是否完成过一次性大额减值/资产出清，历史包袱已卸下？
+- id: buffett_2020_marubeni_chk_2
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 核心主业（如粮食、电力）是否具备全球竞争力和稳定现金流？
+  falsification_signal: 对照检验不满足：核心主业（如粮食、电力）是否具备全球竞争力和稳定现金流？
+- id: buffett_2020_marubeni_chk_3
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 估值范式切换
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 估值是否处于历史极低分位（PB < 1），且融资成本显著低于股息率？
+  falsification_signal: 对照检验不满足：估值是否处于历史极低分位（PB < 1），且融资成本显著低于股息率？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_2020_itochu
+  rationale: 同属日本五大商社超低息日元负债匹配高股息现金流套利组合
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：综合商社 / 粮食贸易与电力能源（食品、电力、能源、金属、机械）】背景：**宏观环境**：日本长期低利率使日元融资成本约 1%，而商社股息率约 4%，利差稳定存在。2020
+  年疫情一度令大宗商品价格暴跌，反而压低了商社估值，为逆势加仓提供了窗口。 **渗透率与空间**：以“困境反转完成度”衡量，丸红在 2019 年尚处于 S 曲线底部（<10%），ROE 不足 8%、PB 约 0.7 倍，修复空间在五家商社中最大。
+  **竞争格… 市场当时共识：**当时市场预期（Consensus）**：主流观点认为丸红是高杠杆、高波动的资源赌徒，历史亏损记录使其享有更深的估值折价，粮食与电力资产的价值被忽视。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 综合商社 / 粮食贸易与电力能源（食品、电力、能源、金属、机械）
+raw_tags_zh:
+- 困境反转
+- 估值范式切换
+- 利差套利
+mindset_summary: '**思维模型**：困境反转的关键不是“跌了多少”，而是“最坏的情况是否已经出清”。当一家公司完成资产瘦身、主业稳健却仍被按破产价定价时，时间是最好的盟友。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 问题周期股（低 PE、看 PB）
+  master_anchor: 粮食与电力现金流资产（看 DCF）
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 5–6 倍 PE，约 0.7 倍 PB
+  master_anchor: 以利差 + 反转弹性重估内在价值
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待历史亏损
+  market_anchor: 治理不可信的证据
+  master_anchor: 一次性出清后的低基数
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/12-巴菲特-丸红-2020.md

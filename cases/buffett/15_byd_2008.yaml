@@ -1,0 +1,87 @@
+case_id: buffett_2008_byd
+title: "比亚迪 2008（芒格力荐小仓位押注 → 2022–2025 退出）"
+investor: warren_buffett
+asset:
+  name: "BYD Company Limited"
+  ticker: "1211.HK"
+  market: "HK"
+  instrument: "common_equity"
+
+meta:
+  era_stage: "asymmetric_small_bet_outside_circle"
+  outcome_class: "big_winner"
+  capital_constraint: "$2.3 亿对伯克希尔仅是极小仓位（可承受的错误成本），允许在能力圈边缘用小仓位博取 30 倍级非对称期权"
+  scope_note: "2008 年报数据为一手；2025 年完全清仓为 2024 年底范围外补充；减持原因未公开"
+
+state_at_entry:
+  entry_window: "2008-09 (signed) / 2009-07 (closed)"
+  macro_regime:
+    status: "partial"
+    summary: "2008 年 9 月雷曼破产全球金融危机最恐慌时刻，港股与新兴市场遭遇极端流动性杀跌；待补当时恒指估值与美元流动性一手值"
+    liquidity_state: "global_financial_crisis_panic"
+  industry_penetration:
+    stage: "early_s_curve"
+    note: "主业仍是手机电池与部件，汽车业务高增（+77%）且刚推出全球首款插电混动 F3DM，新能源渗透率尚处极早期"
+  forced_sellers: "2008-09 全球危机流动性枯竭，市场不给中国制造与早期新能源车溢价"
+  micro_facts:
+    purchase_cost_usd_m:
+      value: 230.0
+      unit: "USD_M"
+      tier: "disputed"
+      alternatives: [232.0]
+      note: "以每股 HK$8 认购 2.25 亿 H 股，占约 9.89–10%，$2.30–2.32 亿差异为汇率/四舍五入"
+    fy2008_revenue_rmb_b:
+      value: 26.788
+      unit: "RMB_B"
+      tier: "primary"
+      source: "比亚迪 2008 年报"
+      note: "同比 +26%，其中汽车收入 +77%"
+    fy2008_net_profit_rmb_b:
+      value: 1.021
+      unit: "RMB_B"
+      tier: "primary"
+      source: "比亚迪 2008 年报"
+      note: "归母净利润同比 -37%（2007 年 RMB 16.12 亿），毛利 RMB 52.19 亿（+23%），净资产 RMB 133.37 亿"
+
+consensus_vs_variant:
+  market_priced_in: "2008 年利润下滑 37% 的手机代工与低端燃油车厂，新能源车遥不可及"
+  non_consensus_thesis: "由芒格与李录推动：电池→汽车的垂直整合能力 + 王传福的工程执行力 + 中国新能源长期空间；巴菲特虽自称不懂电池，但用可承受的小仓位信任芒格与人"
+  ground_truth_check: "考察电池技术向汽车制造垂直迁移的真实工程能力与早期汽车收入增速（+77%），并用仓位规模直接控制‘能力圈外’的潜在损失上限"
+
+payoff_structure:
+  downside_protection: "靠**极小仓位（$2.3 亿）**实现塔勒布式下行截断——即便归零对伯克希尔整体净值也无伤大雅"
+  upside_convexity: "17 年长拿不动 + 新能源 S 曲线爆发，换来约 30 倍级别右尾大胜"
+  position_sizing:
+    value: "$2.3 亿认购约 10% H 股（对伯克希尔属极小探索仓位，期间未增持）"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 17
+    unit: "years"
+    tier: "primary"
+    note: "2008–2025 年（2022-08 起港交所披露减持，2025-03-31 filing 归零，属 2024 范围外补充）"
+  exit_type: "valuation_or_tax_rebalance"
+  exit_reason: "2022–2025 分批退出；巴菲特未公开解释减持理由，市场推测为估值、地缘与仓位（未核实）"
+  return_summary:
+    value: "成本 $2.3 亿 → 2022 中峰值市值约 $80 亿，估计总收益约 $70 亿（约 30 倍）"
+    tier: "secondary"
+    note: "属次级估算，无一手总收益数字"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "small_bet_convexity_outside_circle"
+    trigger_tags: ["early_s_curve", "outside_circle_of_competence", "small_position_option", "asymmetric_payoff"]
+    audit_question: "面对能力圈边缘、但潜在空间巨大的早期 S 曲线资产，我是否严格把仓位压在‘归零也毫发无伤’的期权预算内，而非重仓硬赌？"
+    falsification_signal: "对不懂的新技术/新赛道下了足以伤筋动骨的重仓，或在早期波动中频繁加减仓破坏非对称赔率"
+
+relations:
+  - type: "CONTRASTS_WITH"
+    target_case_id: "buffett_2011_ibm"
+    rationale: "能力圈外押注的正反教材：比亚迪小仓位博取 30 倍凸性，IBM 用 $109 亿重仓承担范式误判后果"
+
+unverified_notes:
+  - "总收益约 $70 亿 / 30 倍仅次级估算"
+  - "减持理由未公开，估值/地缘推测未核实；2025 年清仓超出 2024 年底范围已标注"
+
+blind_prompt_hint: "2008年9月金融危机最黑暗时刻，一家中国手机电池厂刚切入汽车业务（汽车收入+77%并推出首款插电混动），但当年整体净利润下滑37%。你并不懂电池技术，但信任引荐人与创始人的执行力。你会用什么仓位结构处理‘能力圈外的高弹性机会’？"

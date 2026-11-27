@@ -1,0 +1,152 @@
+case_id: taleb_2020_covid_crash
+title: 塔勒布 × 新冠崩盘（2020）：单月净回报 3612%——但这是"策略单元"，不是全基金年化
+investor: nassim_taleb
+asset:
+  name: 黑天鹅保护协议（BSPP）尾部风险策略单元
+  ticker: BSPP
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 尾部对冲
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：投资者约将组合 3.3% 配置尾部策略、其余被动配标普 500（斯皮茨纳格尔口径）
+  scope_note: 入库自 塔勒布/07-塔勒布-新冠崩盘-2020.md（统一复盘模板）
+state_at_entry:
+  entry_window: 长期滚动布局（BSPP 策略单元常态持有尾部对冲）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2020 年初新冠疫情全球蔓延，3 月美股一个月内四次熔断（史上罕见），标普 500 单月约 -12.35%、年内一度 -19.6%；美联储紧急降息至零并开启无限量 QE。全球对冲基金大多亏损（3
+      月全球对冲基金约 -7.25%），尾部策略基金却逆势暴涨。 **渗透率与工具空间**：投资者仅需将组合约 3.3% 配置 Universa 尾部策略、其余被动配置标普 500，即可在 3 月大跌中获得正收益——斯皮茨纳格尔把它类比为"买保险"：无需预测疾病、洪水、车祸是否发生，只需日常付小额保费。
+      **竞争格局与情绪**：多家黑天鹅基金同期获利（英国 36 South 2 月逾 25%、Saba 3-13 单日 175%），但 Universa 的 BSPP 单元 3612% 遥遥领先；媒体惊呼"…'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险 — 本案例为对冲基金策略单元，"地利"体现为工具结构与规模： - **工具本质**：BSPP 常态持有深度虚值看跌期权、VIX 工具、股指期货与动态对冲，押注"市场指数极端下跌"这一可量化尾部。
+      - **结构优势**：Universa 2007 年成立、第一个体系化尾部对冲机构；截至 2020-Q1 管理 13 只基金、规模超 40 亿美元，塔勒布任科学顾问。 - **关键财务剖析**：BSPP 单月 3612%、年内
+      4144% 是**…
+  forced_sellers: '**宏观环境**：2020 年初新冠疫情全球蔓延，3 月美股一个月内四次熔断（史上罕见），标普 500 单月约 -12.35%、年内一度 -19.6%；美联储紧急降息至零并开启无限量 QE。全球对冲基金大多亏损（3
+    月全球对冲基金约 -7.25%），尾部策略基金却逆势暴涨。 **渗透率与工具空间**：投资者仅需将组合约 3.3% 配置 Universa 尾…'
+  micro_facts:
+    entry_window_overview:
+      value: 长期滚动布局（BSPP 策略单元常态持有尾部对冲）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 07-塔勒布-新冠崩盘-2020.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为对冲基金策略单元，"地利"体现为工具结构与规模： - **工具本质**：BSPP 常态持有深度虚值看跌期权、VIX 工具、股指期货与动态对冲，押注"市场指数极端下跌"这一可量化尾部。 - **结构优势**：Universa
+        2007 年成立、第一个体系化尾部对冲机构；截至 2020-Q1 管理 13 只基金、规模超 40 亿美元，塔勒布任科学顾问。…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：2020 年初主流认为经济延续扩张、牛市持续；疫情初期多数人视为"短期冲击"，未做尾部保护。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：2020 年初主流认为经济延续扩张、牛市持续；疫情初期多数人视为"短期冲击"，未做尾部保护。 **定价逻辑对比**： **三大核心预期差**：
+    1. **业绩预期差**：市场看常态年份的小额亏损，忽视极端单元在崩盘中可达 3612% 的单月回报。 2. **久期预期差**：市场按季度/年度线性外推，尾部单元按"极端事件随时爆发"布局。 3. **证伪/反转预期差**：疫情全球熔断证伪"低波动、持续牛市"共识，让尾部保险在极端时刻价值暴涨。'
+  ground_truth_check: 数字量纲核对：看到的"倍数/百分比"是单月、单年、策略单元还是全基金年化？（本例 3612% 是单月策略单元，11.5% 才是长期年化）
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：不预测疫情，只持续用约 3.3% 的组合成本买"市场指数崩盘保险"，在系统性暴跌中让凸性集中兑现。
+    - **安全边际测算**：成本有限、损失封顶；崩盘中收益开放，极端单月可达数千个百分点。 - **建仓节奏与仓位逻辑**：常态滚动持有，事件前不追高、事件中不追跌——3 月底塔勒布提醒"现在才对冲为时已晚"。 ###
+    6.2 持有期跟踪（如何拿得住） - **最大回撤与心理考验**：常态年份（如 2009/2010 各约…'
+  upside_convexity: '**当时市场预期（Consensus）**：2020 年初主流认为经济延续扩张、牛市持续；疫情初期多数人视为"短期冲击"，未做尾部保护。 **定价逻辑对比**： **三大核心预期差**：
+    1. **业绩预期差**：市场看常态年份的小额亏损，忽视极端单元在崩盘中可达 3612% 的单月回报。 2. **久期预期差**：市场按季度/年度线性外推，尾部单元按"极端事件随时爆发"布局。 3. **证伪/反转预期差**：疫情全球熔断证伪"低波动…'
+  position_sizing:
+    value: 投资者约将组合 3.3% 配置尾部策略、其余被动配标普 500（斯皮茨纳格尔口径）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 07-塔勒布-新冠崩盘-2020.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 事件驱动；该单元回报为单月/年内口径
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 长期滚动布局（BSPP 策略单元常态持有尾部对冲） | 退出: 2020-03 崩盘中兑现（单元滚动，非一次性清仓）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出（如何落袋为安） - **退出触发条件**：波动率飙升、期权暴涨的崩盘高峰是兑现窗口；BSPP 单元保持滚动。 - **卖后复盘/口径澄清**：中国证券报 2020-04 披露——该 4144%
+    回报属 Universa 旗下一只基金/策略单元，全基金共 13 只、Q1 末规模超 40 亿美元。**必须把"单月 3612%"与"全基金年化约 11.5%"严格区分**：前者是极端样本，后者才是长期可复现的锚。
+  return_summary:
+    value: 2020-03 单月净回报 3612%、年内 4144%（约 40 倍）——策略单元口径，非全基金年化
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 07-塔勒布-新冠崩盘-2020.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: taleb_2020_covid_crash_chk_1
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 疫情黑天鹅
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 数字量纲核对：看到的"倍数/百分比"是单月、单年、策略单元还是全基金年化？（本例 3612% 是单月策略单元，11.5% 才是长期年化）
+  falsification_signal: 对照检验不满足：数字量纲核对：看到的"倍数/百分比"是单月、单年、策略单元还是全基金年化？（本例 3612% 是单月策略单元，11.5% 才是长期年化）
+- id: taleb_2020_covid_crash_chk_2
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 疫情黑天鹅
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 尾部成本是否小额可控：保护成本是否仅占组合约 3%，损失封顶？（本例 3.3%）
+  falsification_signal: 对照检验不满足：尾部成本是否小额可控：保护成本是否仅占组合约 3%，损失封顶？（本例 3.3%）
+- id: taleb_2020_covid_crash_chk_3
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 疫情黑天鹅
+  - 正凸性
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 是否有极端脆弱性温床：是否存在全球性、可传染的系统性风险？（本例疫情+高杠杆+流动性）
+  falsification_signal: 对照检验不满足：是否有极端脆弱性温床：是否存在全球性、可传染的系统性风险？（本例疫情+高杠杆+流动性）
+relations:
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: buffett_2016_airlines
+  rationale: 同一场 2020-03 全球外生流动性休克：尾部深度虚值期权凸性爆发 vs 高固定成本航空股凹性止损
+- type: CONTRASTS_WITH
+  target_case_id: dalio_2020_q1_drawdown
+  rationale: 2020-03 流动性枯竭日股债金全线承压时，桥水全天候遭遇相关性失效回撤，Universa 靠显式尾部凸性逆势大赚
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：2020-03 单月净回报 3612%、年内 4144%（约 40 倍）——策略单元口径，非全基金年化
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险】背景：**宏观环境**：2020 年初新冠疫情全球蔓延，3 月美股一个月内四次熔断（史上罕见），标普 500 单月约 -12.35%、年内一度 -19.6%；美联储紧急降息至零并开启无限量
+  QE。全球对冲基金大多亏损（3 月全球对冲基金约 -7.25%），尾部策略基金却逆势暴涨。 **渗透率与工具空间**：投资者仅需将组合约 3.3% 配置 【某主体】 尾… 市场当时共识：**当时市场预期（Consensus）**：2020
+  年初主流认为经济延续扩张、牛市持续；疫情初期多数人视为"短期冲击"，未做尾部保护。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险
+raw_tags_zh:
+- 尾部对冲
+- 疫情黑天鹅
+- 正凸性
+mindset_summary: '**思维模型提炼**：本笔交易的核心是**凸性的极端样本 + 口径纪律**。关键洞察有二层：其一，尾部策略的价值在极端事件中一次性兑现，单月数千个百分点的回报正是"损失有限、收益开放"的极致体现；其二，也是更重要的——**读懂数字的量纲**。把策略单元单月
+  3612% 误当作全基金年化，会导致对策略风险收益特征的严重误判。真正的长期回报锚是全基金成立以来复合年化约 11.5%。 ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 尾部保险=浪费钱
+  master_anchor: 组合的巨灾保险
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 估值方法
+  market_anchor: 短期盈利外推
+  master_anchor: 肥尾 + 极端传染
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 关键变量
+  market_anchor: 疫情能否控制
+  master_anchor: 系统性脆弱性与流动性
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+- dimension: 结论
+  market_anchor: 无需对冲
+  master_anchor: 3.3% 成本买保护
+  headers: 维度 | 市场当时的定价锚 | Universa 重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/07-塔勒布-新冠崩盘-2020.md

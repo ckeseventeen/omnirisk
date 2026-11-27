@@ -1,0 +1,114 @@
+case_id: druckenmiller_2022_nvidia_ai_wave
+title: 德鲁肯米勒 × 英伟达（2022–2024）：看未来 18 个月 AI 算力范式，高估值早介入与见拥挤兑现
+investor: stanley_druckenmiller
+asset:
+  name: 英伟达（Nvidia，NVDA）
+  ticker: NVDA
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 景气成长主升浪 / 宏观范式切换
+  outcome_class: big_winner
+  capital_constraint: Duquesne 家族办公室无外部赎回约束；单只核心趋势重仓可在确认催化后迅速加码，也可在拥挤时迅速减仓
+  scope_note: 基于 2024-05 CNBC Squawk Box 与 2024-10 Bloomberg TV 公开专访整理
+state_at_entry:
+  entry_window: 2022 年秋末首次建仓，2022 年 11 月 ChatGPT 发布后大幅加仓
+  macro_regime:
+    status: verified
+    summary: 2022 年美联储激进加息引发纳斯达克与半导体板块深幅杀估值，市场普遍沉浸在“加密货币挖矿退潮 + 游戏显卡去库存 + 宏观衰退”的悲观叙事中。但在 2022 年 11 月 ChatGPT 推出后，生成式 AI 从实验室瞬间跨入科技巨头军备竞赛，算力需求进入非线性拐点。
+    rate_cycle: 美联储激进加息尾声，高估值科技股刚经历大幅估值压缩
+    liquidity_state: 宏观流动性偏紧，但科技巨头资产负债表充裕并开启独立 AI Capex 周期
+    priced_in_frontrun: 2022 年秋末市场尚未对生成式 AI 算力爆发定价，仍把英伟达当周期性游戏/矿卡股
+  industry_penetration:
+    stage: early_s_curve
+    note: AI 训练与推理 GPU 渗透率处于早期奇点，CUDA 生态叠加数据中心 Capex 军备竞赛带来极强盈利非线性爆发
+  forced_sellers: 2022 年加息熊市中成长基金普遍砍仓高估值半导体股，市场按“矿卡泡沫破裂”定价
+  micro_facts:
+    entry_catalyst:
+      value: 2022 年秋末年轻合伙人推荐首次买入；2022-11 ChatGPT 发布后大幅加仓至核心重仓
+      tier: primary
+      source: 2024-05 CNBC Squawk Box 专访本人自述
+    price_move_ref:
+      value: 拆分前约 $150 涨至约 $900 区间（约 6 倍量级）
+      tier: secondary
+      source: 2024-05 CNBC 与 2024-10 Bloomberg 专访口述
+      note: 德鲁肯米勒本人专访提及“from 150 to 900”，属区间量级叙述而非逐笔成交均价审计
+    exit_window_and_reflection:
+      value: 2024 年 3 月末大幅减仓、2024 年 8 月 13F 显示清仓；2024-10 公开反思全部卖光是“大错误”
+      tier: primary
+      source: Duquesne 13F 披露与 2024-10 Bloomberg TV 专访
+consensus_vs_variant:
+  market_priced_in: 2022 年秋末市场盯着当下游戏显卡去库存与高利率压制，认为芯片行业处于下行周期、静态 PE 依然不便宜。
+  non_consensus_thesis: 德鲁肯米勒不看当季静态 PE，而是紧盯未来 18 个月产业拐点——一旦 ChatGPT 触发科技巨头 AI 算力军备竞赛，英伟达将从周期硬件切换为 AI 基础设施垄断卖铲人，盈利会非线性爆发。
+  ground_truth_check: 核查头部云厂商资本开支指引与数据中心 GPU 订单/交付是否出现连续季度大幅上修，而非纠结历史静态 PE。
+payoff_structure:
+  downside_protection: 轻仓试探切入，直到 ChatGPT 催化出现才大幅加仓；若趋势与订单不及预期，依靠宏观交易员的果断止损纪律撤退，绝不幻想“套牢就拿 10 年”。
+  upside_convexity: 在产业 S 曲线最陡峭的早期主升段吃足 EPS 爆发与估值重估双击，且在涨幅巨大、共识高度拥挤时主动分批落袋。
+  position_sizing:
+    value: 试探建仓 → 催化确认后加至组合头部核心重仓（具体逐笔比例以季度 13F 披露为准）
+    tier: secondary
+    source: Duquesne Family Office 公开 13F 及专访
+outcome_and_failure:
+  holding_years:
+    value: 约 1.5–2 年（2022 秋末 → 2024 年中清仓）
+    tier: primary
+    note: 2024-03 大幅减持，2024-08 披露全部清仓
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 股价从约 150 涨至 900 美元（拆分前）后，认为市场已广泛认识到 AI 逻辑、短期略有过热而大幅减仓并最终清仓；2024-10 复盘时坦承“AI 短期略有过热、长期仍被低估，全部卖光而非保留底仓是个错误”。
+  return_summary:
+    value: 主升浪捕获约数倍收益（专访口述自 150 涨至 800–950 区间分批兑现）
+    tier: secondary
+    source: 2024-05 CNBC & 2024-10 Bloomberg 公开专访
+  failure_taxonomy: []
+reusable_checks:
+- id: druckenmiller_2022_nvda_chk_1
+  trigger_tags:
+  - growth_momentum
+  - s_curve_penetration
+  - earnings_acceleration
+  - high_pe_leader
+  - ai_capex
+  - stanley_druckenmiller
+  audit_question: 你是在用“当季静态 PE 贵不贵”否定一只高成长龙头，还是在追踪未来 18 个月的核心大客户 Capex 与业绩上修节奏？
+  falsification_signal: 连续两季核心客户资本开支指引下修或龙头新业务订单未兑现为收入加速
+- id: druckenmiller_2022_nvda_chk_2
+  trigger_tags:
+  - growth_momentum
+  - crowded_fomo_peak
+  - position_management
+  - stanley_druckenmiller
+  audit_question: 当你的非共识判断变成全市场人尽皆知的拥挤共识时，你是“分批减仓保留底仓”，还是要么情绪追高、要么一键清仓？
+  falsification_signal: 全市场预期高度一致且估值大幅透支，却无任何仓位再平衡或利润保护机制
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: druckenmiller_2000_dotcom_fomo_loss
+  rationale: 同一位大师面对两次科技超级浪潮的终极对照：2022 趁非共识起点早介入并见拥挤兑现大赚，2000 在全民 FOMO 顶点情绪追高 6 周亏 30 亿美元
+- type: CONTRASTS_WITH
+  target_case_id: duan_2025_nvidia
+  rationale: 同样操作英伟达：德鲁肯米勒靠 18 个月前瞻景气成长吃早期主升并迅速兑现，段永平用生意确定性视角在产业验证后稳步布局与微调
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: ashare_2023_2024_innolight_ai_optical
+  rationale: 同一场全球 AI 算力 Capex 军备竞赛：美股 GPU 龙头与 A 股 800G 光模块龙头同步验证“真订单 + 季报盈利大加速 = 高估值主升浪”
+unverified_notes:
+- 专访中“150 到 900 美元”为拆分前股价区间口述，具体逐日成本与已实现总盈利未公开审计，按 secondary 标注
+blind_prompt_hint: 【所属行业：半导体 / 数据中心算力芯片】背景：激进加息熊市尾声，某显卡芯片公司因矿卡与消费电子去库存股价腰斩，静态 PE 仍超 30 倍。此时一个颠覆性通用 AI 对话应用突然爆火，年轻研究员强烈建议布局。市场共识仍把它当周期硬件股。站在 T0 盲态，你会因“PE 太贵”直接 PASS，还是先轻仓试探并盯紧后续云厂商资本开支？如果涨了 5 倍后全市场都在吹它，你怎么处理仓位？
+industry: 半导体 / AI 算力基础设施
+game_modes:
+- growth_momentum
+- trend_swing
+raw_tags_zh:
+- 景气成长主升
+- AI算力S曲线
+- 18个月前瞻
+- 见拥挤分批兑现
+mindset_summary: 德鲁肯米勒证明高估值成长股完全可以赚大钱——关键不是静态 PE 低，而是“在市场还没意识到范式变化时先手介入，在业绩连续超预期时敢拿，在共识彻底拥挤时按纪律兑现”。
+pricing_anchor_table:
+- dimension: 市场定价锚
+  market_anchor: 周期性游戏/矿卡硬件股，看当季去库存与高利率静态 PE
+  master_anchor: 未来 18 个月 AI 算力基础设施垄断卖铲人，看巨头 Capex 拐点
+  headers: 维度 | 当时市场定价锚 | 德鲁肯米勒重构锚
+- dimension: 风险与退出锚
+  market_anchor: 涨越多越 FOMO 追高，跌了装长持
+  master_anchor: 非共识期重仓，共识全面拥挤后主动降仓落袋
+  headers: 维度 | 当时市场定价锚 | 德鲁肯米勒重构锚
+source_doc_path: null

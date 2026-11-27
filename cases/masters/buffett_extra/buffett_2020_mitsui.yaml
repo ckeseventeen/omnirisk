@@ -1,0 +1,139 @@
+case_id: buffett_2020_mitsui
+title: 巴菲特 × 三井物产（2020）：铁矿石与能源帝国的价值重估
+investor: warren_buffett
+asset:
+  name: 三井物产（Mitsui & Co.，8031.T）
+  ticker: null
+  market: JP
+  instrument: quant_stat_arb
+meta:
+  era_stage: 估值范式切换
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：约占公司股本 9% 左右（五家商社组合合计成本约 138 亿美元）
+  scope_note: 入库自 巴菲特/14-巴菲特-三井物产-2020.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2019-07（2020-08 首次公开披露约 5%）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情导致铁矿石、能源等大宗商品价格剧烈波动，三井这类资源型商社估值被压缩，形成布局窗口。 **渗透率与空间**：以“估值修复完成度”衡量，2019
+      年三井不足 10%，PE 约 7 倍、PB 约 0.9 倍，处于 S 曲线导入期；其后净利润峰值逼近 9,000 亿日元，修复空间可观。 **竞争格局**：五强并立，三井在铁矿石领域与淡水河谷深度绑定，是全球最重要的铁矿石贸易商之一；LNG、能源与医疗健康构成多元化补充。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 综合商社 / 铁矿石与能源资源（金属、能源、食品、医疗、机械） — **行业地位**：三井物产是日本五大商社中资源属性最强的代表之一，铁矿石贸易居全球前列，能源、金属、食品、医疗多元布局。 **商业模式与护城河**：全球铁矿石与能源采购网络、与资源巨头的长期股权关系、项目投融资能力构成护城河；业务多元化平滑了单一商品波动。
+      **当时财务剖析**：建仓前 3 年营收约 10 万亿日元，2019 年净利润约 4,130 亿日元、ROE 约 12%，但 PE 仅约 7 倍、PB 约 0.9 倍。2020 年…
+  forced_sellers: '**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情导致铁矿石、能源等大宗商品价格剧烈波动，三井这类资源型商社估值被压缩，形成布局窗口。
+    **渗透率与空间**：以“估值修复完成度”衡量，2019 年三井不足 10%，PE 约 7 倍、PB 约 0.9 倍，处于 S 曲线导入期；其后净利润峰值逼近 9,00…'
+  micro_facts:
+    entry_window_overview:
+      value: 2019-07（2020-08 首次公开披露约 5%）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 14-巴菲特-三井物产-2020.md
+      note: null
+    industry_and_position_t0:
+      value: 综合商社 / 铁矿石与能源资源（金属、能源、食品、医疗、机械）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: '**行业地位**：三井物产是日本五大商社中资源属性最强的代表之一，铁矿石贸易居全球前列，能源、金属、食品、医疗多元布局。 **商业模式与护城河**：全球铁矿石与能源采购网络、与资源巨头的长期股权关系、项目投融资能力构成护城河；业务多元化平滑了单一商品波动。
+        **当时财务剖析**：建仓前 3 年营收约 10 万亿日元，2019 年净利润约 4,130 亿日元…'
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为铁矿石与能源价格已处高位，商社利润将回落，给予 6–7 倍 PE 与不足 1 倍 PB 的折价。 **定价逻辑对比**：'
+  non_consensus_thesis: '**：①业绩差——市场按周期见顶定价，三井净利润却在 2022 年逼近 9,000 亿日元；②久期差——市场给短久期周期折价，巴菲特按永久现金流定价；③证伪差——市场认定资源繁荣不可持续，而持续现金流与分红回购逐步证伪了悲观叙事。'
+  ground_truth_check: 标的是否持有全球稀缺资源权益，且估值不足 1 倍 PB？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是“以约 1% 的日元负债，买入股息率约 4%、资源资产严重低估的商社”。安全边际来自不足 1 倍 PB 与稳定分红。2019 年 7 月起左侧建仓，2020
+    年 8 月披露约 5%，后增持至约 9%。 **持有期跟踪**：2020 年疫情导致资源价格与利润双杀，是最大心理考验；巴菲特关注资源资产的长期现金流。2022 年净利润创纪录，验证了低估值买入的判断。 **卖出退出**：无退出计划。2025
+    年股东大会明确“未来 50 年都不会出售”，将其作为永久性配置。'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为铁矿石与能源价格已处高位，商社利润将回落，给予 6–7 倍 PE 与不足 1 倍 PB 的折价。 **定价逻辑对比**： **核心预期差**：①业绩差——市场按周期见顶定价，三井净利润却在
+    2022 年逼近 9,000 亿日元；②久期差——市场给短久期周期折价，巴菲特按永久现金流定价；③证伪差——市场认定资源繁荣不可持续，而持续现金流与分红回购逐步证伪了悲观叙事。'
+  position_sizing:
+    value: 约占公司股本 9% 左右（五家商社组合合计成本约 138 亿美元）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 14-巴菲特-三井物产-2020.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 6 年（2019 至今，持续持有中）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2019-07（2020-08 首次公开披露约 5%） | 退出: 至今持有（未退出；组合层面称“未来 50 年都不会出售”）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：无退出计划。2025 年股东大会明确“未来 50 年都不会出售”，将其作为永久性配置。
+  return_summary:
+    value: 组合市值约 410 亿美元 vs 成本约 138 亿，浮盈近 200 亿（约/估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 14-巴菲特-三井物产-2020.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: buffett_2020_mitsui_chk_1
+  trigger_tags:
+  - 估值范式切换
+  - 资源周期拐点
+  - commodity_cycle
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 标的是否持有全球稀缺资源权益，且估值不足 1 倍 PB？
+  falsification_signal: 对照检验不满足：标的是否持有全球稀缺资源权益，且估值不足 1 倍 PB？
+- id: buffett_2020_mitsui_chk_2
+  trigger_tags:
+  - 估值范式切换
+  - 资源周期拐点
+  - commodity_cycle
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 融资成本是否显著低于股息率（利差 > 2 个百分点）？
+  falsification_signal: 对照检验不满足：融资成本是否显著低于股息率（利差 > 2 个百分点）？
+- id: buffett_2020_mitsui_chk_3
+  trigger_tags:
+  - 估值范式切换
+  - 资源周期拐点
+  - commodity_cycle
+  - 利差套利
+  - stat_arb
+  - warren_buffett
+  audit_question: 市场对周期的叙事是否极度悲观，而现金流与分红仍在持续？
+  falsification_signal: 对照检验不满足：市场对周期的叙事是否极度悲观，而现金流与分红仍在持续？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_2020_itochu
+  rationale: 同属日本五大商社超低息日元负债匹配高股息现金流套利组合
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：综合商社 / 铁矿石与能源资源（金属、能源、食品、医疗、机械）】背景：**宏观环境**：日本长期超低利率使日元融资成本约 1%，商社股息率约 4%，利差稳定。2020 年疫情导致铁矿石、能源等大宗商品价格剧烈波动，三井这类资源型商社估值被压缩，形成布局窗口。
+  **渗透率与空间**：以“估值修复完成度”衡量，2019 年三井不足 10%，PE 约 7 倍、PB 约 0.9 倍，处于 S 曲线导入期；其后净利润峰值逼近 9,00… 市场当时共识：**当时市场预期（Consensus）**：主流认为铁矿石与能源价格已处高位，商社利润将回落，给予
+  6–7 倍 PE 与不足 1 倍 PB 的折价。 **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 综合商社 / 铁矿石与能源资源（金属、能源、食品、医疗、机械）
+raw_tags_zh:
+- 估值范式切换
+- 资源周期拐点
+- 利差套利
+mindset_summary: '**思维模型**：当优质资源资产被市场按“周期顶点”定价、估值跌至极端低位时，真正需要判断的不是商品价格方向，而是当前价格是否已经过度反映了悲观预期。 **可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 强周期资源股（低 PE、看 PB）
+  master_anchor: 全球资源权益组合（看 DCF + 分红）
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值体系
+  market_anchor: 6–7 倍 PE，不足 1 倍 PB
+  master_anchor: 利差 + 资源周期反转重估
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 看待资源价格
+  market_anchor: 周期见顶风险
+  master_anchor: 低估值已隐含极端悲观
+  headers: 维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/14-巴菲特-三井物产-2020.md

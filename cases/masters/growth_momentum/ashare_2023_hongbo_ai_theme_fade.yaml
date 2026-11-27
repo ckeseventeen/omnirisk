@@ -1,0 +1,114 @@
+case_id: ashare_2023_hongbo_ai_theme_fade
+title: A股景气周期 × 鸿博股份（2023–2024）：跨界 AI 算力概念暴炒 → 业绩预告由盈转亏大变脸与一字跌停
+investor: ashare_cycle_case
+asset:
+  name: 鸿博股份（002229.SZ）
+  ticker: 002229.SZ
+  market: CN
+  instrument: common_equity
+meta:
+  era_stage: A 股纯题材跨界炒作 / 业绩证伪崩塌（反面照妖镜）
+  outcome_class: structural_mistake
+  capital_constraint: 警示 A 股高换手题材股在年报审计窗口遭遇收入确认证伪与连续一字跌停（流动性锁死）的致命风险
+  scope_note: 基于鸿博股份 2024-01 业绩预告、2024-04 业绩修正公告、2023 年年度报告及监管警示函公开信息整理
+state_at_entry:
+  entry_window: 2023 年中 – 2023 年 8 月（跨界“英伟达 + AI 算力”概念炒作高潮，2023-08 创历史高点 45.29 元）
+  macro_regime:
+    status: verified
+    summary: 2023 年 ChatGPT 引爆 A 股 AI 主题狂潮，大量与主业无关的跨界概念股凭借合作框架协议、算力中心愿景成为游资与散户追逐焦点。在缺乏一手经审计利润兑现的阶段，高换手筹码博弈将市值迅速推离基本面。
+    rate_cycle: A 股存量资金博弈，主题情绪轮动剧烈
+    liquidity_state: 主题活跃期换手率极高，但一旦业绩证伪触发一字跌停则瞬间丧失全部卖出流动性
+    priced_in_frontrun: 市场将子公司英博数科的合作协议直接线性折现为“A 股算力大龙头”，严重透支尚未确认的合同利润
+  industry_penetration:
+    stage: early_s_curve
+    note: 传统主业为商业票据与安全印务，跨界切入智算中心租赁与设备采购；技术壁垒与真实利润兑现能力远弱于全球核心供应链龙头
+  forced_sellers: 2023 年 8 月高位追涨期全市场都是情绪接力买盘；2024 年 4 月业绩修正后演变为连续一字跌停卖不出的被迫踩踏
+  micro_facts:
+    peak_price_2023:
+      value: 2023 年 8 月股价创历史高点 45.29 元/股
+      tier: primary
+      source: 深交所公开交易行情
+    pre_announcement_jan2024:
+      value: 2024-01-11 首次预告 2023 年营收 8.5–9.98 亿元、归母净利盈利 3,740–5,610 万元（扭亏为盈）
+      tier: primary
+      source: 鸿博股份 2023 年度业绩预告公告
+    revision_and_audit_apr2024:
+      value: 2024-04-12 业绩修正由盈转亏；最终 2023 年报归母净利亏损 -5,444.29 万元（审计机构认定 10 亿元智算合同须全部部署完成后方可确认收入）
+      tier: primary
+      source: 鸿博股份 2023 年度业绩预告修正公告及 2023 年年度报告
+    regulatory_action:
+      value: 业绩预告“大变脸”后次日（2024-04-15）起连续一字跌停，深交所下发关注函、福建证监局出具警示函
+      tier: primary
+      source: 深交所与福建证监局公开监管文件
+consensus_vs_variant:
+  market_priced_in: 2023 年概念高潮期市场共识是“只要绑定英伟达和算力合同，传统印务小市值公司就能华丽转型翻十倍，看业绩就输在起跑线了”。
+  non_consensus_thesis: 景气成长模式绝不等于纵容纯题材炒作——缺乏核心技术壁垒的跨界合作协议、未经年报审计确认的合同收入、以及主业盈利羸弱，一旦撞上 4 月年报审计大考，一字跌停会让你连止损的机会都没有。
+  ground_truth_check: 强制核实：新业务是“框架协议/券商吹风”，还是“已通过审计准则确认的批量交付收入与真实毛利”？同时警惕 A 股跌停板流动性锁死风险。
+payoff_structure:
+  downside_protection: 几乎为零——传统主业无法支撑高市值，跨界算力利润高度依赖单一合同确认口径，一旦爆雷直接一字跌停连止损单都成交不了。
+  upside_convexity: 纯情绪博傻尾声的筹码接力，向上空间已被前期暴涨耗尽，向下是深不见底的估值回归。
+  position_sizing:
+    value: 反面教材：无一手经审计业绩支撑的高换手跨界概念股，绝不能当核心仓位重仓追高
+    tier: primary
+    source: A 股公开监管与复盘记录
+outcome_and_failure:
+  holding_years:
+    value: 2023-08 见顶至 2024-04 业绩修正连续跌停
+    tier: primary
+    note: 典型 A 股“概念期暴涨 → 年报季证伪暴跌”完整周期
+  exit_type: thesis_broken
+  exit_reason: 2024-04 年报审计认定关键智算合同尚未完成全部部署不得确认收入，业绩预告从预盈最高 5,610 万骤变为实际亏损 5,444 万，触发连续一字跌停与监管警示，概念泡沫彻底证伪。
+  return_summary:
+    value: 2023-08 高点 45.29 元以来深度回撤，2024-04 业绩由盈转亏引发连续一字跌停与监管警示函
+    tier: primary
+    source: 公司公告、深交所行情及福建证监局警示函
+  failure_taxonomy:
+  - theme_hype_no_earnings
+  - unverified_order_and_audit_risk
+  - limit_down_liquidity_trap
+reusable_checks:
+- id: ashare_hongbo_chk_1
+  trigger_tags:
+  - growth_momentum
+  - theme_hype_no_earnings
+  - unverified_order_and_audit_risk
+  - ashare_cycle_case
+  audit_question: 支撑当前高估值的新业务故事（如 AI 算力、人形机器人、液冷），是已经写进经审计财报的批量确认收入，还是仅停留在“合作协议 / 研报推测 / 送样爬坡”？
+  falsification_signal: 到了财报/年报审计窗口期仍无经确认的新业务营收与归母净利贡献，或发生业绩预告向下大修正
+- id: ashare_hongbo_chk_2
+  trigger_tags:
+  - growth_momentum
+  - theme_hype_no_earnings
+  - limit_down_liquidity_trap
+  - ashare_cycle_case
+  audit_question: 在 A 股涨跌停制度下，如果这只高估值概念股突然在财报季爆雷一字跌停、你的止损单根本卖不出去，当前仓位会不会对你造成伤筋动骨的打击？
+  falsification_signal: 缺乏一手业绩底垫却超配高换手概念股，把“假设能随时平价止损”当成了安全带
+relations:
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: ashare_2023_2024_innolight_ai_optical
+  rationale: 2023–2024 同一场 A 股 AI 算力浪潮的终极照妖镜：中际旭创是全球龙头真订单+归母净利翻倍，鸿博股份是跨界概念+收入确认争议导致业绩大变脸连续跌停
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: druckenmiller_2000_dotcom_fomo_loss
+  rationale: 缺乏扎实业绩兑现的高情绪叙事泡沫，在筹码拥挤后一旦遇财报或流动性证伪，下跌速度远超想象
+unverified_notes:
+- 财务与监管节点严格取自 2024-01 业绩预告、2024-04 修正公告、2023 年报及福建证监局警示函公开信息
+blind_prompt_hint: 【所属行业：A 股传统制造业跨界 AI 算力概念】背景：一家原本做传统印刷票据的小市值公司，因跨界宣布与海外算力芯片生态合作并签署约 10 亿元智算中心采购合同，半年内股价暴涨数倍成为市场总龙头。当前主业盈利微薄，新业务收入尚未经年报审计确认，但市场情绪沸腾。站在 T0 盲态，你认为它更像真业绩卖铲人还是纯概念博弈？如何设置仓位底线与年报证伪红线？
+industry: A股传统印务跨界 AI 算力概念
+game_modes:
+- growth_momentum
+raw_tags_zh:
+- 纯题材跨界炒作
+- 业绩预告大变脸
+- 审计收入确认风险
+- A股一字跌停流动性陷阱
+mindset_summary: 高估值本身不是 A 股成长股的死罪，“没有一手确认订单与经审计利润兑现的跨界高估值”才是死罪。在涨跌停板制度下，概念爆雷往往连认错止损的流动性都不会给你。
+pricing_anchor_table:
+- dimension: 新业务定价锚
+  market_anchor: 签了框架协议 + 贴上顶级算力标签 = 未来百亿市值
+  master_anchor: 必须区分“订单/合作意向”与“符合审计准则的已确认收入和真实净利”
+  headers: 维度 | 2023 主题狂热锚 | 红队证伪审计锚
+- dimension: 退出流动性锚
+  market_anchor: 觉得不对随时挂单止损跑路
+  master_anchor: 财报大变脸直接连续一字跌停，唯一有效保护是事前不重仓伪成长
+  headers: 维度 | 2023 主题狂热锚 | 红队证伪审计锚
+source_doc_path: null

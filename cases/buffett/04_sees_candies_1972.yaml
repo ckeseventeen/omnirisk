@@ -1,0 +1,136 @@
+case_id: buffett_1972_sees_candies
+title: See's 糖果 1972（风格转折点，持有超 50 年）
+investor: warren_buffett
+asset:
+  name: See's Candies
+  ticker: null
+  market: US
+  instrument: control_buyout
+meta:
+  era_stage: franchise_moat_pivot
+  outcome_class: big_winner
+  capital_constraint: 通过 Blue Chip Stamps 以 $2500 万全资收购，成为从格雷厄姆净资产折价转向高质量轻资产复利的标志
+  scope_note: 2015 年后无一手分拆数字，1972–2007 累计税前盈利来自伯克希尔股东信一手披露
+state_at_entry:
+  entry_window: 1972-01
+  macro_regime:
+    status: partial
+    summary: 1972 年美国经济处于战后繁荣后期，通胀开始抬头，消费者信心较强。盒装巧克力行业本身并不令人兴奋：美国人均消费量很低且几乎不增长，过去数十年只有少数公司赚到象征性利润。但喜诗所在的西海岸高端礼品糖果细分市场具有特殊性——它是节日送礼和家庭传统的代名词，消费者购买的不仅是巧克力，更是一种情感记忆。行业渗透率处于成熟存量期（>60%），驱动力不是销量增长而是提价能力。竞争格局上，尽管收入仅来自寥寥几个州，喜诗却占到整个行业近一半的利润，说明其品牌溢价与区域垄断地位极强。这种“低增长但高定价权”的生意，恰恰是传统格雷厄姆框架最难定价的类型。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 加州盒装糖果区域成熟市场，销量年均仅约 2%，但礼品场景带来极强品牌心智与定价权
+  forced_sellers: 家族控制人有意出售，卖方原要价 $3000 万（另有 $4000 万口径），最终以 $2500 万成交
+  micro_facts:
+    purchase_price_usd_m:
+      value: 25.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 买方另获公司约 $1000 万超额现金；卖方原要价存在 $3000 万 vs $4000 万口径冲突
+    seller_asking_price_usd_m:
+      value: 30.0
+      tier: disputed
+      unit: USD_M
+      alternatives:
+      - 40.0
+      source: null
+      note: null
+    sales_1972_usd_m:
+      value: 29.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: null
+    pretax_earnings_1972_usd_m:
+      value: 4.2
+      tier: disputed
+      unit: USD_M
+      alternatives:
+      - 4.0
+      source: null
+      note: null
+    tangible_net_assets_1972_usd_m:
+      value: 8.0
+      tier: primary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 税前有形资本回报率约 60%，买价相当于 3 倍账面、约 6.25 倍税前盈利
+consensus_vs_variant:
+  market_priced_in: 按传统格雷厄姆标准 3 倍账面价值显得很‘贵’，且糖果销量增速极慢
+  non_consensus_thesis: 在芒格推动下识别出强定价权与极低再投资需求的复利机器——每年 12 月 26 日可稳定提价且几乎无需追加资本
+  ground_truth_check: 持续跟踪提价后的顾客复购率、每磅税前盈利与增长所需追加有形资本（1972–2007 仅追加 $3200 万资本却产出 $13.5 亿税前盈利）
+payoff_structure:
+  downside_protection: 约 6.25 倍税前盈利估值合理、含超额现金、高资本回报率且抗通胀
+  upside_convexity: 无需留存利润即可持续将自由现金流汇回母公司再投资，成为伯克希尔现金牛发动机
+  position_sizing:
+    value: $2500 万全资收购 100%
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 52
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1972 年至今（截至 2024 年底），未卖出
+  exit_type: permanent_hold
+  exit_reason: 永久持有；1972–2007 年累计税前盈利 $13.5 亿，销量年均仅约 2% 却靠提价将税前利润从 $420 万做到 $8200 万
+  return_summary:
+    value: 1972–2007 累计税前盈利 $13.5 亿（追加资本仅 $3200 万）
+    tier: primary
+    unit: null
+    alternatives: []
+    source: null
+    note: 2015 年后无一手分拆数字，网传累计 $19 亿为次级汇总
+  failure_taxonomy: []
+reusable_checks:
+- id: pricing_power_and_incremental_capital
+  trigger_tags:
+  - pricing_power
+  - asset_light
+  - high_roic
+  - consumer_brand
+  - pb_looks_expensive
+  audit_question: 检验护城河的唯一标准是提价后顾客是否还回来：增长每多赚 1 元利润，需要追加多少有形资本？
+  falsification_signal: 一旦提价销量即大幅萎缩，或维持盈利需要持续大额资本开支与营销补贴
+relations:
+- type: EVOLVED_FROM
+  target_case_id: buffett_1962_berkshire_textile
+  rationale: 从买便宜的衰退纺织资产，彻底进化为以合理价格买极低追加资本的定价权机器
+- type: CONTRASTS_WITH
+  target_case_id: buffett_2013_kraft_heinz
+  rationale: 同样是美国经典消费品，See's 靠真实定价权长期提价复利，卡夫亨氏则因零售商议价力上升与削减品牌投入透支护城河
+unverified_notes:
+- 卖方原要价 $3000 万 vs $4000 万冲突
+- 2015 年后无一手分拆数字，累计 $19 亿为次级汇总
+blind_prompt_hint: 一家区域糖果公司有形净资产仅800万美元，销量年均增速仅约2%，但税前盈利420万美元（税前资本回报率约60%），要价2500万美元（3倍账面）。按传统低PB思维看它很贵，你会出3倍PB全资买下吗？
+industry: 消费 / 高端盒装巧克力与糖果零售
+raw_tags_zh:
+- 定价权
+- 无形资产重估
+- 估值范式切换
+mindset_summary: '**思维模型**：定价权是最好用的护城河检验器。判断一家企业是否优秀，最直接的测试是：能否在不流失客户的情况下提价。喜诗证明，无形资产（品牌、情感连接）的价值远超有形资产。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 缺乏增长的糖果制造商，按有形资产估值
+  master_anchor: 拥有强势品牌的特许经营企业
+  headers: 定价维度 | 市场 / 格雷厄姆框架的定价锚 | 巴菲特 / 芒格重构的定价锚
+- dimension: 估值方法
+  market_anchor: PB < 2/3 才安全，3 倍 PB 不可接受
+  master_anchor: 看股东盈余与资本回报率，DCF 视角
+  headers: 定价维度 | 市场 / 格雷厄姆框架的定价锚 | 巴菲特 / 芒格重构的定价锚
+- dimension: 关键变量
+  market_anchor: 账面净资产、当期利润
+  master_anchor: 提价能力、增量资本需求、品牌粘性
+  headers: 定价维度 | 市场 / 格雷厄姆框架的定价锚 | 巴菲特 / 芒格重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/06-巴菲特-喜诗糖果-1972.md

@@ -1,0 +1,116 @@
+case_id: druckenmiller_2000_dotcom_fomo_loss
+title: 德鲁肯米勒 × 科网泡沫顶点 FOMO（2000）：明知结束了却忍不住追高，6 周巨亏 30 亿美元
+investor: stanley_druckenmiller
+asset:
+  name: 纳斯达克互联网科技股一揽子（Dot-com Basket）
+  ticker: NDX
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 泡沫末端情绪 FOMO 追高
+  outcome_class: structural_mistake
+  capital_constraint: 时任索罗斯量子基金首席操盘手；巨额基金规模叠加外部同业业绩排名压力
+  scope_note: 基于德鲁肯米勒多次公开演讲及媒体专访本人复盘整理
+state_at_entry:
+  entry_window: 2000 年 3 月（纳斯达克互联网泡沫历史最高峰附近）
+  macro_regime:
+    status: verified
+    summary: 1999 年至 2000 年初美联储已重启加息周期收紧流动性，但互联网科技股在散户与基金经理相互追逐下进入彻底脱离盈利基本面的抛物线狂潮。德鲁肯米勒原本在 1999 年初做空科网股受损后退出观望，眼看年轻基金经理日进斗金，最终在 2000 年 3 月情绪防线彻底溃堤。
+    rate_cycle: 美联储连续加息收紧期（流动性已边际逆转）
+    liquidity_state: 央行正在抽离流动性，但市场情绪与资金拥挤度处于历史极值
+    priced_in_frontrun: 全民一致认为“旧估值体系已死、这次不一样”，极度拥挤
+  industry_penetration:
+    stage: paradigm_shift
+    note: 互联网长期确实是真革命，但在 2000 年初基础设施与商业变现远远落后于股价透支程度
+  forced_sellers: 建仓时几乎没有被迫卖方，相反全市场都是情绪失控的被迫追高买方（FOMO）
+  micro_facts:
+    buy_size_at_peak:
+      value: 约 $60 亿科技股（在 2000 年 3 月纳指顶点附近重仓买入）
+      tier: primary
+      source: 德鲁肯米勒公开演讲自述（"I bought $6 billion worth of tech stocks"）
+    six_week_loss:
+      value: 约 6 周内亏损约 $30 亿，随后离开量子基金
+      tier: primary
+      source: 德鲁肯米勒公开演讲自述（"in six weeks I had left Soros and I had lost $3 billion"）
+    emotional_confession:
+      value: "I didn't learn anything. I already knew that I wasn't supposed to do that. I was just an emotional basket case."
+      tier: primary
+      source: 德鲁肯米勒公开专访原话
+consensus_vs_variant:
+  market_priced_in: 市场已将互联网未来 10–20 年的乐观梦想一次性折现到当期股价，高换手、无盈利概念股鸡犬升天。
+  non_consensus_thesis: 当时其实已经没有任何“非共识优势”——德鲁肯米勒理性上完全知道泡沫已到尾声，但被嫉妒与踏空焦虑（FOMO）吞噬，在最高点违背自身全部纪律重仓买入。
+  ground_truth_check: 检查央行流动性方向（是否已在加息收紧）与自身下单动机（是因为看到赔率与业绩加速，还是因为受不了别人赚钱而踏空焦虑？）。
+payoff_structure:
+  downside_protection: 几乎为零——在估值极度泡沫化、流动性收紧的顶点一次性重仓 60 亿美元，毫无安全垫与分批试错保护。
+  upside_convexity: 已被提前透支殆尽，此时介入是典型的“向下凸性”（赚一点碎银子，亏掉半壁江山）。
+  position_sizing:
+    value: 单次重仓约 $60 亿（占基金极高权重，情绪失控加满）
+    tier: primary
+    source: 本人公开演讲自述
+outcome_and_failure:
+  holding_years:
+    value: 约 6 周
+    tier: primary
+    note: 2000 年 3 月顶点买入 → 6 周内崩盘重创离职
+  exit_type: thesis_broken
+  exit_reason: 纳斯达克在买入后立即见顶崩盘，6 周内暴亏约 30 亿美元，被迫清仓认赔并辞去量子基金职务。这笔交易成为全金融史最坦诚的“知道规则不等于能对抗情绪 FOMO”的照妖镜。
+  return_summary:
+    value: 约 6 周亏损约 30 亿美元（投入约 60 亿美元，回撤约 50%）
+    tier: primary
+    source: 德鲁肯米勒公开演讲及媒体专访
+  failure_taxonomy:
+  - crowded_fomo_peak
+  - emotional_discipline_breakdown
+  - liquidity_tightening_ignored
+reusable_checks:
+- id: druckenmiller_2000_fomo_chk_1
+  trigger_tags:
+  - growth_momentum
+  - trend_swing
+  - crowded_fomo_peak
+  - emotional_discipline_breakdown
+  - stanley_druckenmiller
+  audit_question: 你现在急着追买这只高估值热门股，是因为看到了还没被定价的业绩加速，还是因为“看它涨了半年、别人都在赚、我怕踏空”的情绪 FOMO？
+  falsification_signal: 下单理由中“别人都赚了/不买来不及了”占主导，且无法写出一手可验证的边际预期差
+- id: druckenmiller_2000_fomo_chk_2
+  trigger_tags:
+  - growth_momentum
+  - trend_swing
+  - crowded_fomo_peak
+  - liquidity_tightening_ignored
+  - stanley_druckenmiller
+  audit_question: 即使产业长期是真的（就像 2000 年的互联网），当前宏观流动性是否已在收紧、板块成交拥挤度与估值是否已透支未来多年？
+  falsification_signal: 宏观流动性拐头收紧叠加板块抛物线加速后放量滞涨，仍重仓押注“这次不一样”
+relations:
+- type: SHARES_REGIME_MECHANISM
+  target_case_id: soros_2000_dotcom_loss
+  rationale: 同一场 2000 年科网泡沫顶部的量子基金惨败：德鲁肯米勒与索罗斯共同吞下约 30 亿美元情绪追高恶果
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: druckenmiller_2022_nvidia_ai_wave
+  rationale: 景气成长股的生死对照：2022 买在渗透率与业绩爆发起点，2000 买在全民狂热与流动性收紧的绝对顶点
+- type: COUNTER_EXAMPLE_OF
+  target_case_id: oneil_1963_syntex_canslim
+  rationale: 同样买高估值成长股，欧奈尔要求严格突破买点与 7%–8% 止损，德鲁肯米勒 2000 在抛物线末段情绪重仓直接腰斩
+unverified_notes:
+- 60 亿美元建仓与 6 周亏 30 亿美元为德鲁肯米勒多次公开演讲本人自述口径，未拆解具体个股明细
+blind_prompt_hint: 【所属行业：高估值科技成长板块】背景：央行已开始连续加息，但某革命性新科技板块连续暴涨 18 个月，你身边几乎所有同行和散户都在晒翻倍收益。你此前谨慎观望甚至做空吃亏，心里非常焦躁，觉得“再不上车就彻底被时代抛弃了”。站在 T0 盲态，理智告诉你估值已经疯了，你会重仓追进去博最后一段，还是强制触发冷静期与轻仓上限？
+industry: 互联网 / 高估值科技成长
+game_modes:
+- growth_momentum
+- trend_swing
+raw_tags_zh:
+- 泡沫顶点FOMO
+- 情绪失控反面教材
+- 拥挤度见顶
+- 知行不一
+mindset_summary: 即使是 30 年零负回报的传奇大师，在同业炫耀与踏空焦虑面前也会瞬间崩防。“我知道不该买，但我管不住手”——这正是 OmniRisk 强制买前红队审问与 T0 冷静冻结账本存在的全部意义。
+pricing_anchor_table:
+- dimension: 情绪与拥挤度
+  market_anchor: 谁不买谁落伍，旧估值法则彻底失效
+  master_anchor: 事后铁律：当买单来自嫉妒与 FOMO 而非赔率时，立刻离场
+  headers: 维度 | 泡沫顶点市场共识 | 复盘纪律重构
+- dimension: 仓位与流动性
+  market_anchor: 忽略央行加息，顶点一次性重仓博傻
+  master_anchor: 流动性逆转叠加抛物线拥挤期，绝不重仓接最后一棒
+  headers: 维度 | 泡沫顶点市场共识 | 复盘纪律重构
+source_doc_path: null

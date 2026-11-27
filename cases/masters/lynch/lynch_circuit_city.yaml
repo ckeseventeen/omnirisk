@@ -1,0 +1,132 @@
+case_id: lynch_circuit_city
+title: 彼得·林奇 × 电路城（1980s）：电器数码连锁——从"卖家电"到"卖体验"的估值跃迁
+investor: peter_lynch
+asset:
+  name: Circuit City（电路城，当时独立上市的电器零售连锁）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦特定行业连锁配置
+  scope_note: 入库自 林奇/14-林奇-电路城.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1982–1985（估算）
+  macro_regime:
+    status: partial
+    summary: 1980年代是美国消费升级与电子技术普及的黄金期：彩电、录像机、音响、电脑等耐用消费品快速进入家庭，更新换代需求旺盛。电器数码零售连锁的行业渗透率处于加速期，专业化、规模化的连锁大卖场正替代零散的独立电器店。竞争格局上，价格战激烈、毛利偏低，谁能以规模换低价、以体验换客单，谁就能胜出。林奇把这类公司归为"特定行业连锁"——与餐饮、旅馆同属"一招鲜吃遍天"的复制逻辑。低毛利标签让市场给低估值，却忽视了周转率与规模效应下的利润弹性。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: paradigm_shift
+    note: 可选消费 / 电器与数码零售连锁 — 电路城的护城河在于**规模采购的成本优势+专业销售体验**：以大卖场模式提供丰富品类与更有竞争力的价格，配备训练有素的销售人员提升客单价，形成对独立电器店的降维打击。财务上营收与利润增速约18%–20%、净利率约4%–5%、ROE约14%–16%（均为估算）——净利率虽薄，但高周转与规模复制带来可观的总量增长。门店从区域向全国上百家铺开（估算）。核心矛盾是：市场按"低毛利零售"给约12–15倍估值，林奇却看到消费升级浪潮中"电器连锁复…
+  forced_sellers: 1980年代是美国消费升级与电子技术普及的黄金期：彩电、录像机、音响、电脑等耐用消费品快速进入家庭，更新换代需求旺盛。电器数码零售连锁的行业渗透率处于加速期，专业化、规模化的连锁大卖场正替代零散的独立电器店。竞争格局上，价格战激烈、毛利偏低，谁能以规模换低价、以体验换客单，谁就能胜出。林奇把这类公司归为"特定行业连锁"——与餐饮、旅馆同属"一招鲜吃遍天"的…
+  micro_facts:
+    entry_window_overview:
+      value: 约1982–1985（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 14-林奇-电路城.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 电器与数码零售连锁
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 电路城的护城河在于**规模采购的成本优势+专业销售体验**：以大卖场模式提供丰富品类与更有竞争力的价格，配备训练有素的销售人员提升客单价，形成对独立电器店的降维打击。财务上营收与利润增速约18%–20%、净利率约4%–5%、ROE约14%–16%（均为估算）——净利率虽薄，但高周转与规模复制带来可观的总量增长。门店从区域向全国上百家铺开（估算）。核心矛盾是…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为电器零售毛利薄、易受价格战冲击，是"辛苦钱"生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了规模效应与高周转下的利润总量增长。 - **久期预期差**：市场按成熟零售定价，林奇按电子技术普及的长周期定价。
+    - **证伪/反转预期差**：低毛利不等于低回报，复制扩张能放大股东回报。
+  ground_truth_check: 单店模型是否可复制、同店增长是否稳健（用运营数据验证）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——"买你了解的东西"：身边人对电器数码的旺盛需求肉眼可见，而市场只按一家低毛利电器店估值。安全边际来自稳健现金流与规模壁垒。林奇在约13–15倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店扩张与同店增长（估算约18%–20%），估值随消费升级上移。1987年股灾回调未改基本面，林奇以实地调研的认知对抗市场恐慌。 **卖出退出**：约1990年前后，当估值充分反映成长、逻辑被认同后逐步兑现（估算）。后视看，电路城在1990年代后期因电商冲击最终没落——这提醒投资者，…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为电器零售毛利薄、易受价格战冲击，是"辛苦钱"生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了规模效应与高周转下的利润总量增长。 - **久期预期差**：市场按成熟零售定价，林奇按电子技术普及的长周期定价。 - **证伪/反转预期差**：低毛利不等…'
+  position_sizing:
+    value: 未详，属麦哲伦特定行业连锁配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 14-林奇-电路城.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约4–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1982–1985（估算） | 退出: 约1980s末至1990初（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1990年前后，当估值充分反映成长、逻辑被认同后逐步兑现（估算）。后视看，电路城在1990年代后期因电商冲击最终没落——这提醒投资者，连锁成长股也需警惕业态被颠覆的长期风险，退出纪律同样重要。
+  return_summary:
+    value: 持有期内股价约数倍（估算），具体倍数口径不一
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 14-林奇-电路城.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_circuit_city_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 消费升级
+  - consumer_brand
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 单店模型是否可复制、同店增长是否稳健（用运营数据验证）？
+  falsification_signal: 对照检验不满足：单店模型是否可复制、同店增长是否稳健（用运营数据验证）？
+- id: lynch_circuit_city_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 消费升级
+  - consumer_brand
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 规模效应能否转化为真实的股东回报（看周转与总量而非单看毛利率）？
+  falsification_signal: 对照检验不满足：规模效应能否转化为真实的股东回报（看周转与总量而非单看毛利率）？
+- id: lynch_circuit_city_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 消费升级
+  - consumer_brand
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 是否有新技术/新渠道（如电商）正在颠覆该业态，需重估长期价值？
+  falsification_signal: 对照检验不满足：是否有新技术/新渠道（如电商）正在颠覆该业态，需重估长期价值？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：持有期内股价约数倍（估算），具体倍数口径不一
+blind_prompt_hint: 【所属行业：可选消费 / 电器与数码零售连锁】背景：1980年代是美国消费升级与电子技术普及的黄金期：彩电、录像机、音响、电脑等耐用消费品快速进入家庭，更新换代需求旺盛。电器数码零售连锁的行业渗透率处于加速期，专业化、规模化的连锁大卖场正替代零散的独立电器店。竞争格局上，价格战激烈、毛利偏低，谁能以规模换低价、以体验换客单，谁就能胜出。【某主体】把这类公司归为"特定行业连锁"——与餐饮、旅馆同属"一招鲜吃遍天"的…
+  市场当时共识：**当时市场预期（Consensus）**：主流认为电器零售毛利薄、易受价格战冲击，是"辛苦钱"生意，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 电器与数码零售连锁
+raw_tags_zh:
+- 连锁经营成长
+- 消费升级
+- 特定行业连锁
+mindset_summary: '**思维模型提炼**："特定行业连锁"同样遵循"一招鲜吃遍天"——低毛利不是问题，关键是周转与复制能否放大总利润。但任何连锁业态都有生命周期，需持续跟踪是否有新技术/新渠道正在颠覆它。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 低毛利零售
+  master_anchor: 消费升级连锁成长
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看净利率
+  master_anchor: 周转率×复制空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店毛利率
+  master_anchor: 同店增长×可开店数
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/14-林奇-电路城.md

@@ -1,0 +1,134 @@
+case_id: lynch_sci
+title: 彼得·林奇 × 国际服务公司（1980s）：殡仪连锁——"死亡也不打折"的隐形复制机
+investor: peter_lynch
+asset:
+  name: 国际服务公司（Service Corporation International，SCI，殡仪馆连锁）
+  ticker: SCI
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦特定行业连锁配置
+  scope_note: 入库自 林奇/18-林奇-国际服务公司.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1981–1983（估算）
+  macro_regime:
+    status: partial
+    summary: 1980年代的美国，殡葬服务是一个被华尔街"忌讳"而长期忽视的行业：需求完全刚性、不受经济周期影响，且行业极度分散、以家庭小店为主。随着婴儿潮一代步入中年、老龄化初现，行业整合的窗口打开。殡葬服务连锁化率处于导入期（<10%），SCI这样的整合者通过收购殡仪馆与墓地快速扩张。竞争格局上，几乎没有全国性对手，先发整合者享有巨大空间。这种"别人不愿看、需求又极稳"的行业，正是林奇"翻石头"哲学的最爱——他将其归入"特定行业连锁"，与电路城、Pep
+      Boys同属"一招鲜吃遍天"的复制逻辑。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 可选消费 / 殡葬服务连锁 — SCI的护城河在于**刚需+高进入壁垒+现金流预收+收购整合**：殡葬是绝对刚需、价格不敏感，社区关系与牌照构成壁垒，部分服务预收费带来强现金流，支撑持续收购扩张。财务上营收与利润增速约20%–25%、净利率约10%–12%、ROE约18%–20%（均为估算），现金流极强。公司通过收购把分散的殡仪馆整合成连锁网络，门店从上百家扩张至数百家（估算）。核心矛盾在于：市场因"忌讳"与"看不懂"而完全不覆盖，估值仅约12–15倍，而林奇看到的…
+  forced_sellers: 1980年代的美国，殡葬服务是一个被华尔街"忌讳"而长期忽视的行业：需求完全刚性、不受经济周期影响，且行业极度分散、以家庭小店为主。随着婴儿潮一代步入中年、老龄化初现，行业整合的窗口打开。殡葬服务连锁化率处于导入期（<10%），SCI这样的整合者通过收购殡仪馆与墓地快速扩张。竞争格局上，几乎没有全国性对手，先发整合者享有巨大空间。这种"别人不愿看、需求又极…
+  micro_facts:
+    entry_window_overview:
+      value: 约1981–1983（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 18-林奇-国际服务公司.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 殡葬服务连锁
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: SCI的护城河在于**刚需+高进入壁垒+现金流预收+收购整合**：殡葬是绝对刚需、价格不敏感，社区关系与牌照构成壁垒，部分服务预收费带来强现金流，支撑持续收购扩张。财务上营收与利润增速约20%–25%、净利率约10%–12%、ROE约18%–20%（均为估算），现金流极强。公司通过收购把分散的殡仪馆整合成连锁网络，门店从上百家扩张至数百家（估算）。核心矛盾…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流因行业忌讳而几乎不研究殡葬股，认为其"不体面、难增长、无想象空间"，给低估值与零关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了刚需行业的稳定性与收购整合的乘数效应。 - **久期预期差**：市场按"夕阳服务"折价，林奇按"永续需求+行业整合"定价。
+    - **证伪/反转预期差**："无人覆盖"本身就意味着定价无效，是超额收益的天然土壤。
+  ground_truth_check: 需求是否绝对刚性、不受经济周期影响？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——死亡是唯一100%确定需求，殡葬服务价格不敏感、行业极度分散，SCI是可复制的整合者。安全边际来自极强现金流与零机构竞争。林奇在约13–15倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证极为亮眼——1981–1984区间累计涨幅约443%（StatMuse口径），收购复制与利润率持续兑现。这印证了林奇"翻石头"的威力：最好的机会常在最不被关注的角落。 **卖出退出**：约1988年前后，当估值反映成长、逻辑被认同后逐步兑现（估算）。SCI此后成长为行业龙头，长期逻辑被充…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流因行业忌讳而几乎不研究殡葬股，认为其"不体面、难增长、无想象空间"，给低估值与零关注。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了刚需行业的稳定性与收购整合的乘数效应。 - **久期预期差**：市场按"夕阳服务"折价，林奇按"永续需求+行业整合"定价。
+    - **证伪/反…'
+  position_sizing:
+    value: 未详，属麦哲伦特定行业连锁配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 18-林奇-国际服务公司.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1981–1983（估算） | 退出: 约1980s末至1990初（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1988年前后，当估值反映成长、逻辑被认同后逐步兑现（估算）。SCI此后成长为行业龙头，长期逻辑被充分验证。
+  return_summary:
+    value: 1981–1984区间累计涨幅约443%（StatMuse口径，需核实原文）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 18-林奇-国际服务公司.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_sci_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 隐形护城河
+  - franchise_moat
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 需求是否绝对刚性、不受经济周期影响？
+  falsification_signal: 对照检验不满足：需求是否绝对刚性、不受经济周期影响？
+- id: lynch_sci_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 隐形护城河
+  - franchise_moat
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 行业是否极度分散、机构是否几乎不覆盖（定价失效）？
+  falsification_signal: 对照检验不满足：行业是否极度分散、机构是否几乎不覆盖（定价失效）？
+- id: lynch_sci_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 隐形护城河
+  - franchise_moat
+  - 特定行业连锁
+  - peter_lynch
+  audit_question: 公司是否具备可复制的收购/开店整合能力与强现金流？
+  falsification_signal: 对照检验不满足：公司是否具备可复制的收购/开店整合能力与强现金流？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：可选消费 / 殡葬服务连锁】背景：1980年代的美国，殡葬服务是一个被华尔街"忌讳"而长期忽视的行业：需求完全刚性、不受经济周期影响，且行业极度分散、以家庭小店为主。随着婴儿潮一代步入中年、老龄化初现，行业整合的窗口打开。殡葬服务连锁化率处于导入期（<10%），【某主体】这样的整合者通过收购殡仪馆与墓地快速扩张。竞争格局上，几乎没有全国性对手，先发整合者享有巨大空间。这种"别人不愿看、需求又极…
+  市场当时共识：**当时市场预期（Consensus）**：主流因行业忌讳而几乎不研究殡葬股，认为其"不体面、难增长、无想象空间"，给低估值与零关注。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 殡葬服务连锁
+raw_tags_zh:
+- 连锁经营成长
+- 隐形护城河
+- 特定行业连锁
+mindset_summary: '**思维模型提炼**：最被忽视的行业，往往藏着最稳的现金牛——需求刚性、机构忌讳、行业分散，三者叠加就是定价失效的沃土。林奇的方法是"翻石头"：不看热门，专找无人覆盖却可复制整合的生意。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 忌讳的零散服务业
+  master_anchor: 刚需整合型连锁
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看不懂
+  master_anchor: 需求永续×整合空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 单店收入
+  master_anchor: 收购复制×行业集中度
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/18-林奇-国际服务公司.md

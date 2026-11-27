@@ -1,0 +1,133 @@
+case_id: duan_2018_pdd
+title: 段永平 × 拼多多：争议持仓——"熟悉创始人"不等于"确定性投资"
+investor: duan_yongping
+asset:
+  name: 拼多多 PDD.O
+  ticker: PDD.O
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 争议持仓
+  outcome_class: ongoing
+  capital_constraint: 仓位与资金约束：未披露
+  scope_note: 入库自 段永平/07-段永平-拼多多.md（统一复盘模板）
+state_at_entry:
+  entry_window: 多年（具体时点需核实）
+  macro_regime:
+    status: partial
+    summary: 拼多多成立于 2015 年，依托社交裂变与低价策略在下沉市场快速崛起，成为中国电商三强之一。在消费分级与性价比需求上升的背景下，其"拼着买更便宜"的模式切中了价格敏感人群，用户规模迅速扩张。 电商行业渗透率已进入成熟期，格局从"增量竞争"转向"存量博弈"，阿里、京东、拼多多三强并立，竞争烈度高。段的持仓逻辑并非源于行业空间，而更多来自对创始人黄峥的信任——这与他"投人"的一贯风格一致，但也正是争议所在。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 电商 / 社交电商 — 拼多多的核心优势是低价供应链、社交裂变获客与下沉市场用户基本盘，形成了差异化的"社交电商"生态。但相较于网易、茅台、苹果，其护城河更依赖运营效率与创始人能力，确定性较弱。 段永平与黄峥相识多年（2006
+      年曾带黄峥同赴巴菲特午餐），多次公开表示"投黄峥是因为个人原因，他是我朋友，我了解他、相信他""黄峥是我知道的少见的很有悟性的人，关注事物本质"。正是这种"懂人"而非"懂生意"的逻辑，支撑了他连续加仓。但其本人也清醒地给这笔投资留了注…
+  forced_sellers: 拼多多成立于 2015 年，依托社交裂变与低价策略在下沉市场快速崛起，成为中国电商三强之一。在消费分级与性价比需求上升的背景下，其"拼着买更便宜"的模式切中了价格敏感人群，用户规模迅速扩张。
+    电商行业渗透率已进入成熟期，格局从"增量竞争"转向"存量博弈"，阿里、京东、拼多多三强并立，竞争烈度高。段的持仓逻辑并非源于行业空间，而更多来自对创始人黄峥的信任——…
+  micro_facts:
+    entry_window_overview:
+      value: 多年（具体时点需核实）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 07-段永平-拼多多.md
+      note: null
+    industry_and_position_t0:
+      value: 电商 / 社交电商
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 拼多多的核心优势是低价供应链、社交裂变获客与下沉市场用户基本盘，形成了差异化的"社交电商"生态。但相较于网易、茅台、苹果，其护城河更依赖运营效率与创始人能力，确定性较弱。 段永平与黄峥相识多年（2006
+        年曾带黄峥同赴巴菲特午餐），多次公开表示"投黄峥是因为个人原因，他是我朋友，我了解他、相信他""黄峥是我知道的少见的很有悟性的人，关注事物本质"。正是这种…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：拼多多被看作"低价补贴换增长"的高波动标的，竞争激烈、利润能否持续存疑，"鬼故事"是补贴退坡后增长失速。'
+  non_consensus_thesis: '**：①业绩预期差——市场过度关注短期补贴，段永平看长期生态；②久期预期差——市场看季度波动，段永平看团队长期进化；③证伪预期差——但此处"预期差"带有不确定性，因为"信任创始人"本身难以被公开数据证伪，这正是争议的本质。'
+  ground_truth_check: 我的确定性来自"资产/现金流"还是"对人的信任"？后者应打折。
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"投人"——信任黄峥的悟性与商业模式。安全边际在此案中并不来自净现金，而来自对创始人的判断，因此段永平自己定性为"风险投资"。近期 2026Q3 又增持近
+    300 万股（仍未验证），显示其持续加仓。 **持有期跟踪**：最大考验是电商竞争加剧与股价波动，能否"拿得住"依赖于对人的信任而非财务安全边际。 **卖出退出**：未退出。市场对其"越跌越买"有争议，段永平则以"风险投资"自评回应——这本身就是一种诚实的仓位定性。'
+  upside_convexity: '**当时市场预期**：拼多多被看作"低价补贴换增长"的高波动标的，竞争激烈、利润能否持续存疑，"鬼故事"是补贴退坡后增长失速。 **核心预期差**：①业绩预期差——市场过度关注短期补贴，段永平看长期生态；②久期预期差——市场看季度波动，段永平看团队长期进化；③证伪预期差——但此处"预期差"带有不确定性，因为"信任创始人"本身难以被公开数据证伪，这正是争议的本质。'
+  position_sizing:
+    value: 未披露
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 07-段永平-拼多多.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 多年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 多年（具体时点需核实） | 退出: 未退出（持续加仓，近期仍未验证）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：未退出。市场对其"越跌越买"有争议，段永平则以"风险投资"自评回应——这本身就是一种诚实的仓位定性。
+  return_summary:
+    value: 未披露；自评"风险投资，不是确定性投资"
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 07-段永平-拼多多.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2018_pdd_chk_1
+  trigger_tags:
+  - 争议持仓
+  - 创始人信任
+  - 生态成长
+  - consumer_ecosystem
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 我的确定性来自"资产/现金流"还是"对人的信任"？后者应打折。
+  falsification_signal: 对照检验不满足：我的确定性来自"资产/现金流"还是"对人的信任"？后者应打折。
+- id: duan_2018_pdd_chk_2
+  trigger_tags:
+  - 争议持仓
+  - 创始人信任
+  - 生态成长
+  - consumer_ecosystem
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 创始人是否持续展现出对商业本质的判断力（而非仅靠口才）？
+  falsification_signal: 对照检验不满足：创始人是否持续展现出对商业本质的判断力（而非仅靠口才）？
+- id: duan_2018_pdd_chk_3
+  trigger_tags:
+  - 争议持仓
+  - 创始人信任
+  - 生态成长
+  - consumer_ecosystem
+  - high_growth_expansion
+  - duan_yongping
+  audit_question: 近期持仓变动是否有公开一手披露佐证（避免依赖未验证数据）？
+  falsification_signal: 对照检验不满足：近期持仓变动是否有公开一手披露佐证（避免依赖未验证数据）？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：电商 / 社交电商】背景：【某主体】成立于 2015 年，依托社交裂变与低价策略在下沉市场快速崛起，成为中国电商三强之一。在消费分级与性价比需求上升的背景下，其"拼着买更便宜"的模式切中了价格敏感人群，用户规模迅速扩张。
+  电商行业渗透率已进入成熟期，格局从"增量竞争"转向"存量博弈"，阿里、京东、【某主体】三强并立，竞争烈度高。段的持仓逻辑并非源于行业空间，而更多来自对创始人黄峥的信任——… 市场当时共识：**当时市场预期**：【某主体】被看作"低价补贴换增长"的高波动标的，竞争激烈、利润能否持续存疑，"鬼故事"是补贴退坡后增长失速。
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 电商 / 社交电商
+raw_tags_zh:
+- 争议持仓
+- 创始人信任
+- 生态成长
+mindset_summary: '**思维模型**："懂人"是一种真实的能力圈，但"熟悉创始人 ≠ 确定性投资"。当安全边际来自人而非资产时，应主动降低仓位的确定性假设，承认其风险属性。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 高波动电商股
+  master_anchor: 创始人驱动的成长生态
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 短期利润与补贴效率
+  master_anchor: 长期用户价值与团队能力
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 竞争格局、补贴
+  master_anchor: 黄峥的判断力与商业模式
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/07-段永平-拼多多.md

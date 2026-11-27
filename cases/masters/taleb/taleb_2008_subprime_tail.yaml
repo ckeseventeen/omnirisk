@@ -1,0 +1,151 @@
+case_id: taleb_2008_subprime_tail
+title: 塔勒布 × 次贷危机（2008）：当标普 -38.5%， Universa 全年回报超 100%
+investor: nassim_taleb
+asset:
+  name: 尾部风险对冲组合：深度虚值股指看跌期权 + 大宗商品看涨期权等
+  ticker: null
+  market: GLOBAL_MACRO
+  instrument: otm_put_tail_hedge
+meta:
+  era_stage: 尾部对冲
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：约 1%（斯皮茨纳格尔口径）/ 另有 3%–5% 成本口径，需核实
+  scope_note: 入库自 塔勒布/03-塔勒布-次贷危机-2008.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2007–2008 危机前（提前布局做空/尾部对冲）
+  macro_regime:
+    status: partial
+    summary: '**宏观环境**：2007 年美国房地产泡沫见顶，"大缓和"叙事盛行，VIX 长期低位；2008 年次贷违约潮爆发，贝尔斯登、雷曼相继倒下，全球金融体系濒临崩溃。标普 500 全年 -38.5%，为
+      1937 年以来最差年份之一。 **渗透率与工具空间**：危机前，投资者几乎不为"系统性崩盘"付费——摩根大通研究显示，雷曼倒闭前购买尾部保险的资金不足 5 亿美元，而到 2011 年约 380 亿美元资产购买了此类保险。这种从"无人问津"到"争相购买"的转变，正是尾部策略的定价洼地所在。
+      **竞争格局与情绪**：危机前主流是"买入并持有"与追求夏普比率的现代投资组合理论；斯皮茨纳格尔尖锐批判 MPT——"降低波动率不等于降低风险"，认为分散化在极端相关性趋近 1 时失效。危机验证了这一批判。'
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: macro_event
+    note: 对冲基金 / 尾部风险保险（"黑天鹅保护"） — 本案例为对冲基金策略，"地利"体现为工具组合与制度设计： - **工具本质**：买入远在价外（far-out-of-the-money）的股指看跌期权与大宗商品看涨期权，行权价通常偏离现价约
+      20%、期限约 6 个月；不发生灾难则难赚钱，一旦崩盘则暴涨。 - **结构优势**：塔勒布与斯皮茨纳格尔自 1990 年代合作研究极端事件，2007 年把尾部对冲"正式化、制度化"，是业内第一个将该策略体系化的机构。
+      - **当时财务剖析**：…
+  forced_sellers: '**宏观环境**：2007 年美国房地产泡沫见顶，"大缓和"叙事盛行，VIX 长期低位；2008 年次贷违约潮爆发，贝尔斯登、雷曼相继倒下，全球金融体系濒临崩溃。标普 500 全年 -38.5%，为
+    1937 年以来最差年份之一。 **渗透率与工具空间**：危机前，投资者几乎不为"系统性崩盘"付费——摩根大通研究显示，雷曼倒闭前购买尾部保险的资金不足 5…'
+  micro_facts:
+    entry_window_overview:
+      value: 2007–2008 危机前（提前布局做空/尾部对冲）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 03-塔勒布-次贷危机-2008.md
+      note: null
+    industry_and_position_t0:
+      value: 对冲基金 / 尾部风险保险（"黑天鹅保护"）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 本案例为对冲基金策略，"地利"体现为工具组合与制度设计： - **工具本质**：买入远在价外（far-out-of-the-money）的股指看跌期权与大宗商品看涨期权，行权价通常偏离现价约 20%、期限约
+        6 个月；不发生灾难则难赚钱，一旦崩盘则暴涨。 - **结构优势**：塔勒布与斯皮茨纳格尔自 1990 年代合作研究极端事件，2007 年把尾部对冲"…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：危机前"大缓和"共识——经济稳定、央行可控、波动率低；买入并持有被广泛推崇，尾部保险被视为浪费。 **定价逻辑对比**：'
+  non_consensus_thesis: '**当时市场预期（Consensus）**：危机前"大缓和"共识——经济稳定、央行可控、波动率低；买入并持有被广泛推崇，尾部保险被视为浪费。 **定价逻辑对比**： **三大核心预期差**：
+    1. **业绩预期差**：市场只看常态年份的负回报（2009/2010 各 -4%），忽视危机年的一次性超 100% 回报。 2. **久期预期差**：市场按季度考核、追逐平滑净值；Universa 按长周期持有，等待相关性趋近
+    1 的极端时刻。 3. **证伪/反转预期差**：2008 年"分散化组合"集体失效，证伪了 MPT 的低相关假设，尾部对冲的价值被重新定价。'
+  ground_truth_check: 成本是否极低且损失封顶：尾部保护的成本是否仅占组合小比例（本例约 1%–5%），最大损失可预先确定？
+payoff_structure:
+  downside_protection: '### 6.1 买入执行（如何扣动扳机） - **一句话核心逻辑（Core Thesis）**：不必预测危机的具体形态，只要持续以低成本做多"市场指数极端下跌"这一可量化尾部，就能在系统性崩溃中获利。
+    - **安全边际测算**：成本仅占组合约 1%–5%，损失封顶；上行在崩盘中开放——极端不对称。 - **建仓节奏与仓位逻辑**：滚动买入、长期持有，把"付保费"当常态；危机前低波动使期权格外便宜，是加仓尾部保护的窗口。
+    ### 6.2 持有期跟踪（如何拿得住） - **最大回撤与心理考验**：常态年份持续小额亏损…'
+  upside_convexity: '**当时市场预期（Consensus）**：危机前"大缓和"共识——经济稳定、央行可控、波动率低；买入并持有被广泛推崇，尾部保险被视为浪费。 **定价逻辑对比**： **三大核心预期差**：
+    1. **业绩预期差**：市场只看常态年份的负回报（2009/2010 各 -4%），忽视危机年的一次性超 100% 回报。 2. **久期预期差**：市场按季度考核、追逐平滑净值；Universa 按长周期持有，等待相关性趋近
+    1 的极端时刻。…'
+  position_sizing:
+    value: 约 1%（斯皮茨纳格尔口径）/ 另有 3%–5% 成本口径，需核实
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 03-塔勒布-次贷危机-2008.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 事件驱动；核心头寸跨越数年持续滚动
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2007–2008 危机前（提前布局做空/尾部对冲） | 退出: 2008 危机兑现后部分了结（组合常年滚动持有）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出（如何落袋为安） - **退出触发条件**：波动率飙升、期权暴涨的危机高峰是部分兑现窗口；组合整体保持滚动，不做一次性全清。 - **卖后复盘**：2008 超 100% 的回报奠定 Universa
+    行业地位，AUM 从 3 亿增至数十亿美元；但 2009/2010 各 -4% 也提醒：这是"三年不开张"的策略，长期年化（成立以来约 11.5%）远低于单年峰值。
+  return_summary:
+    value: 2008 全年回报超 100%（另有"10 倍""115%"口径）；同期标普 500 约 -38.5%
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 03-塔勒布-次贷危机-2008.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: taleb_2008_subprime_tail_chk_1
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性（"黑天鹅保护协议"）
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 成本是否极低且损失封顶：尾部保护的成本是否仅占组合小比例（本例约 1%–5%），最大损失可预先确定？
+  falsification_signal: 对照检验不满足：成本是否极低且损失封顶：尾部保护的成本是否仅占组合小比例（本例约 1%–5%），最大损失可预先确定？
+- id: taleb_2008_subprime_tail_chk_2
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性（"黑天鹅保护协议"）
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 脆弱性是否积累：市场是否处于低波动、高杠杆、相关性被低估的"平静期"？（本例 2007 大缓和）
+  falsification_signal: 对照检验不满足：脆弱性是否积累：市场是否处于低波动、高杠杆、相关性被低估的"平静期"？（本例 2007 大缓和）
+- id: taleb_2008_subprime_tail_chk_3
+  trigger_tags:
+  - 尾部对冲
+  - tail_risk
+  - 危机 alpha
+  - crisis_mispricing
+  - 正凸性（"黑天鹅保护协议"）
+  - asymmetric_payoff
+  - nassim_taleb
+  audit_question: 能否承受多年负回报：是否有制度与资金结构支撑连续多年"只亏权利金"？（本例 2009/2010 各 -4%）
+  falsification_signal: 对照检验不满足：能否承受多年负回报：是否有制度与资金结构支撑连续多年"只亏权利金"？（本例 2009/2010 各 -4%）
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：2008 全年回报超 100%（另有"10 倍""115%"口径）；同期标普 500 约 -38.5%
+blind_prompt_hint: 【所属行业：对冲基金 / 尾部风险保险（"黑天鹅保护"）】背景：**宏观环境**：2007 年美国房地产泡沫见顶，"大缓和"叙事盛行，VIX 长期低位；2008 年次贷违约潮爆发，贝尔斯登、雷曼相继倒下，全球金融体系濒临崩溃。标普
+  500 全年 -38.5%，为 1937 年以来最差年份之一。 **渗透率与工具空间**：危机前，投资者几乎不为"系统性崩盘"付费——摩根大通研究显示，雷曼倒闭前购买尾部保险的资金不足 5… 市场当时共识：**当时市场预期（Consensus）**：危机前"大缓和"共识——经济稳定、央行可控、波动率低；买入并持有被广泛推崇，尾部保险被视为浪费。
+  **定价逻辑对比**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 对冲基金 / 尾部风险保险（"黑天鹅保护"）
+raw_tags_zh:
+- 尾部对冲
+- 危机 alpha
+- 正凸性（"黑天鹅保护协议"）
+mindset_summary: '**思维模型提炼**：本笔交易的核心是**用制度化的凸性替代预测**。关键洞察是"具体黑天鹅不可预测，但市场指数崩盘是可量化的对冲标的"——不赌雷曼还是谁倒下，只赌"极端下跌终会发生"。同时必须接受代价：大多数年份只亏权利金，且曾押错方向（危机后押注恶性通胀未发生）。真正的难点不在认知，而在能否连续多年承受无反馈的支出。
+  ### 可复用'
+pricing_anchor_table:
+- dimension: 资产类别
+  market_anchor: 注定归零的虚值期权
+  master_anchor: 组合的巨灾保险
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 估值方法
+  market_anchor: 历史波动率 + 正态/薄尾
+  master_anchor: 肥尾 + 极端相关性
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 关键变量
+  market_anchor: 夏普比率、短期波动
+  master_anchor: 最大回撤、波动税、凸性
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+- dimension: 结论
+  market_anchor: 尾部保护不值得付费
+  master_anchor: 用小额成本换取不回撤的长期复利
+  headers: 维度 | 市场当时的定价锚 | 塔勒布/Universa 重构的定价锚
+source_doc_path: 大师交易复盘/塔勒布/03-塔勒布-次贷危机-2008.md

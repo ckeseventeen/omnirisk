@@ -1,0 +1,127 @@
+case_id: buffett_1976_geico
+title: GEICO 1976（濒临破产救援 → 1995 全资收购）
+investor: warren_buffett
+asset:
+  name: GEICO
+  ticker: GEC
+  market: US
+  instrument: pref_plus_warrant
+meta:
+  era_stage: franchise_crisis_rescue
+  outcome_class: big_winner
+  capital_constraint: 通过可转债优先股 + 普通股组合介入，并借助董事会影响力推动换帅救火
+  scope_note: 1951 年巴菲特个人早期交易（+50%）仅作前史参考；1976 年亏损数字为次级口径
+state_at_entry:
+  entry_window: 1976 to 1980
+  macro_regime:
+    status: partial
+    summary: 1973—1974 年美国陷入“漂亮 50”估值杀 + 石油危机 + 水门事件 + 两位数通胀的滞胀泥潭，标普 500 在 1973 年跌 14.8%、1974 年再跌 26.4%，伯克希尔 1974
+      年更是重挫 48.7%。保险业本身具有强周期属性：通胀推高赔付成本，而车险费率调整滞后，导致全行业承保亏损。GEICO 所在直销车险赛道当时渗透率约 10%+（估算），仍处于加速期，但危机中份额被传统保险公司趁机抢夺。竞争格局上，1976
+      年 GEICO 已陷入偿付能力危机，管理层被迫在州监管压力下收缩业务，市场普遍认为其难以为继。正是在这种“行业性悲观 + 个股濒临破产”的双杀中，巴菲特看到了别人不敢看的机会。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 美国车险大市场，但 GEICO 拥有极少数同业难以模仿的低成本直销模式
+  forced_sellers: 濒临破产，股价较峰值暴跌逾 95%，市场按清算归零定价
+  micro_facts:
+    stock_drawdown_from_peak_pct:
+      value: -95.0
+      tier: primary
+      unit: '%'
+      alternatives: []
+      source: null
+      note: null
+    loss_1976_usd_m:
+      value: -26.3
+      tier: secondary
+      unit: USD_M
+      alternatives: []
+      source: null
+      note: 1976 年亏损 $2630 万，承保 230 万张保单，净值接近零，准备金严重不足
+    initial_1976_investment:
+      value: $4.1M common + $19.4M convertible preferred
+      tier: primary
+      unit: null
+      alternatives: []
+      source: null
+      note: 1976–77 年底成本 $2353 万，市值 $4355 万
+    cumulative_cost_1980_usd_m:
+      value: 45.7
+      tier: disputed
+      unit: USD_M
+      alternatives:
+      - 47.1
+      source: null
+      note: 至 1980 年累计成本 $4570 万 vs $4710 万口径冲突，约占 33.3%
+consensus_vs_variant:
+  market_priced_in: 净值归零、准备金黑洞不可救药，公司即将破产退市
+  non_consensus_thesis: 低成本直销商业模式完全没坏，坏的是管理层盲目扩张偏离优质司机客群、提价滞后与准备金不足——属于换帅可修复的局部危机
+  ground_truth_check: 直接核实核心成本优势（直销费用率 vs 代理制同业），并观察新任 CEO Jack Byrne 1976-05 上任后的断臂止血动作（裁员过半、退出亏损州、大幅提价）
+payoff_structure:
+  downside_protection: 大头资金（$1940 万 vs $410 万普通股）通过可转债优先股切入，优先级高于普通股；且推动监管与同业再保险方案防流动性挤兑
+  upside_convexity: 破产边缘修复后的爆发式重估（1977 年即恢复盈利、普通股当年 +150%）+ 几十年持续增长的保险浮存金复利
+  position_sizing:
+    value: 至 1980 年累计约 $4570 万（占 33.3% → 回购升至 51% → 1996 全资）
+    tier: disputed
+    unit: null
+    alternatives:
+    - $4710 万
+    source: null
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 48
+    tier: primary
+    unit: years
+    alternatives: []
+    source: null
+    note: 1976 年至今，未卖出，伯克希尔核心引擎
+  exit_type: permanent_hold
+  exit_reason: 永久持有并全资化，成为伯克希尔保险浮存金与盈利核心
+  return_summary:
+    value: 1977 年普通股当年 +150%；1996 全资估值 $46 亿（对应早期 50% 股权约 50 倍级复利）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: 全资并表后无单一二级市场总回报口径
+  failure_taxonomy: []
+reusable_checks:
+- id: broken_model_vs_management_mistake
+  trigger_tags:
+  - near_bankruptcy
+  - turnaround
+  - cost_advantage_moat
+  - structured_rescue
+  audit_question: 区分‘商业模式坏了’还是‘管理层犯错’：如果换掉 CEO 并收缩战线，它原本最核心的低成本优势还在吗？
+  falsification_signal: 即便换帅缩表，核心成本优势也已被新技术/新渠道永久追平，或资不抵债无法获得过桥资本支持
+relations:
+- type: CONTRASTS_WITH
+  target_case_id: buffett_1962_berkshire_textile
+  rationale: 纺织业换谁当 CEO 都救不活（模式坏了），GEICO 换 Jack Byrne 后 1 年即恢复盈利（核心低成本直销模式完好）
+unverified_notes:
+- 1980 年累计成本 $4570 万 vs $4710 万冲突
+- 1976 年亏损 $2630 万仅次级口径
+blind_prompt_hint: 一家拥有行业最低直销成本优势的车险公司，因盲目扩张承保高风险司机和通胀期提价滞后，净值逼近归零、股价较峰值暴跌95%。新CEO刚刚上任准备裁员过半、退出亏损市场。你会怎么区分‘模式坏了’和‘管理层犯错’，并用什么工具结构介入？
+industry: 金融 / 汽车保险（直销车险）
+raw_tags_zh:
+- 困境反转
+- 危机折价
+- 护城河验证
+mindset_summary: '**思维模型**：区分“可修复的经营错误”与“不可逆的结构衰退”。前者是机会，后者是陷阱（巴菲特在伯克希尔纺织厂上吃过亏）。危机投资的核心不是敢买，而是能诊断出病因是暂时还是致命。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 濒临破产的高杠杆保险股，按清算价值定价
+  master_anchor: 拥有直销特许权、可被修复的优质资产
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 估值方法
+  market_anchor: 看当期承保亏损，给予极低 PB
+  master_anchor: 看承保纪律恢复后的股东盈余与浮存金价值
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+- dimension: 关键变量
+  market_anchor: 赔付率失控、监管接管风险
+  master_anchor: 新 CEO 的纠错能力与成本优势的延续
+  headers: 定价维度 | 市场当时的定价锚 | 巴菲特重构的定价锚
+source_doc_path: 大师交易复盘/巴菲特/02-巴菲特-GEICO-1976.md

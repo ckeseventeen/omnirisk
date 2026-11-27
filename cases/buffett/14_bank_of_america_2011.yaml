@@ -1,0 +1,78 @@
+case_id: buffett_2011_bank_of_america
+title: "美国银行 2011（6% 优先股 + 7 亿认股权证 → 2017 无现金换股 → 2024 减持）"
+investor: warren_buffett
+asset:
+  name: "Bank of America"
+  ticker: "BAC"
+  market: "US"
+  instrument: "pref_plus_warrant"
+
+meta:
+  era_stage: "structured_preferred_rescue"
+  outcome_class: "big_winner"
+  capital_constraint: "危机时只有极少数机构能一夜拿出 $50 亿长期无赎回压力资本，从而独享非对称定制条款"
+  scope_note: "2011 优先股/权证条款与 2024 减持披露为一手；转股盈利与 2024 减持动机为次级/推测"
+
+state_at_entry:
+  entry_window: "2011-08"
+  macro_regime:
+    status: "partial"
+    summary: "2011 年 8 月欧债危机叠加美国主权信用降级，美银深陷次贷按揭诉讼与资本充足率恐慌，股价跌至约 $5.50；待补当年美国信用利差一手值"
+    liquidity_state: "banking_confidence_shock"
+  industry_penetration:
+    stage: "mature"
+    note: "美国系统重要性零售与商业大行，拥有庞大低成本核心存款网络"
+  forced_sellers: "市场恐慌按揭诉讼黑洞与被迫增发稀释，二级市场恐慌抛售美银普通股"
+  micro_facts:
+    preferred_principal_usd_b:
+      value: 5.0
+      unit: "USD_B"
+      tier: "primary"
+      source: "2011-08 公告 / 股东信"
+      note: "6% 累积优先股（年股息 $3 亿）"
+    warrant_terms:
+      value: "700M shares @ $7.14 strike, 10-year expiry (2021-09-02)"
+      tier: "primary"
+      note: "当时股价约 $5.50；约定若年股息超过 $0.44 即可触发无现金换股"
+
+consensus_vs_variant:
+  market_priced_in: "按揭诉讼赔偿与资本缺口将迫使美银灾难性股权稀释或重演 2008 危机"
+  non_consensus_thesis: "大行核心存款特许经营权不会死，用 $50 亿提供资本与声誉背书本身即可逆转挤兑预期，同时通过‘优先股+10年权证’锁死下行并保留巨大上行"
+  ground_truth_check: "把换股动作绑定到客观监管里程碑——直到 2017-06 美银通过美联储压力测试并把年股息提至 $0.48（触发 $0.44 条件）才执行无现金换股"
+
+payoff_structure:
+  downside_protection: "6% 累积优先股（年收 $3 亿）清偿顺位高于普通股，且不需要动用额外现金即可等待最长达 10 年"
+  upside_convexity: "7 亿股 10 年期认股权证提供极高正向凸性，相当于收着 6% 利息免费拿一张 10 年期巨额看涨期权"
+  position_sizing:
+    value: "首笔 $50 亿结构化救援；后增持至峰值逾 10.3 亿股（>12%），2024-10 减持至 10% 以下"
+    tier: "primary"
+
+outcome_and_failure:
+  holding_years:
+    value: 13
+    unit: "years"
+    tier: "primary"
+    note: "2011–2024 年大减前 13 年，目前仍为重要持仓"
+  exit_type: "valuation_or_tax_rebalance"
+  exit_reason: "2024-07 起连续减持跌破 10% 披露线；巴菲特未公开解释理由，市场推测为估值与仓位管理（未核实）"
+  return_summary:
+    value: "优先股期收息 $18 亿 + 转股账面盈利约 $120 亿（总收益约 $130 亿/年化 28% 均属次级估算）"
+    tier: "secondary"
+  failure_taxonomy: []
+
+reusable_checks:
+  - id: "structure_changes_risk_for_same_asset"
+    trigger_tags: ["banking_crisis", "structured_deal", "preferred_warrant", "asymmetric_payoff", "confidence_shock"]
+    audit_question: "好结构可以彻底改变同一标的的风险：面对危机资产，先问‘我能构造什么封死下行的工具结构或触发条件？’而不是只问‘敢不敢裸买普通股？’"
+    falsification_signal: "在资本充足率/破产风险尚未出清时，无任何下行保护结构却直接满仓普通股或加杠杆抄底"
+
+relations:
+  - type: "REUSES_PAYOFF_PLAYBOOK"
+    target_case_id: "buffett_1989_gillette"
+    rationale: "完美复用吉列 1989 的‘高息优先股保下行 + 长期股权转股/权证吃上行’非对称工具模板"
+
+unverified_notes:
+  - "转股盈利 $120 亿、总收益 $130 亿 / 年化 28% 及后续总成本 $146 亿均为次级估算"
+  - "2024 年减持理由巴菲特未公开，估值/仓位管理仅为市场推测"
+
+blind_prompt_hint: "2011年8月欧债危机与美债降级冲击下，一家美国四大行深陷按揭诉讼恐慌，股价跌至$5.50。你不必裸买普通股，而是可以出50亿美元换取6%累积优先股+10年期7亿股行权价$7.14的认股权证。这笔结构的下行与上行不对称性是什么？"

@@ -1,0 +1,143 @@
+case_id: duan_2012_moutai
+title: 段永平 × 茅台（2012）：塑化剂里的"送检测"——热闹是短期，品牌是长期
+investor: duan_yongping
+asset:
+  name: 贵州茅台 600519.SH
+  ticker: 600519.SH
+  market: CN
+  instrument: common_equity
+meta:
+  era_stage: 危机逆向
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：重仓（具体比例未披露）
+  scope_note: 入库自 段永平/04-段永平-茅台-2012.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约 2012 年底
+  macro_regime:
+    status: partial
+    summary: 2012 年底，中国白酒行业连遭重击：先是酒鬼酒被检出塑化剂，疑云烧向全行业；紧接着限制"三公消费"等政策出台，高端白酒需求骤然降温。茅台从宴席硬通货变成资本市场避之不及的股票，股价从约 266 元一路跌至约
+      118 元。 高端白酒渗透率处于稳步成长后的调整期，行业格局却高度集中——茅台作为绝对龙头，品牌壁垒深厚。市场的恐慌集中在"政务消费崩塌"，而这一外部冲击恰恰掩盖了品牌、口味、消费者信任这些长期要素，形成了典型的"危机错杀"窗口。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 食品饮料 / 高端白酒 — 茅台拥有白酒行业最强的品牌护城河：稀缺产能、独特工艺、社交货币属性与极高的毛利率（约 90%）/净利率（约 50%），现金流充裕、预收款模式优异。它在高端白酒市场占据绝对领先，对渠道和消费者有强定价权。
+      核心矛盾正是塑化剂与限制三公消费的双重冲击。段永平的关键动作是"做功课"：把酒送去检测、买实物存放，并判断真实政务消费占比不足 10%（市场传言约 40%）。他认定风波冲击的是短期需求，并未改变茅台的品牌、口味和消费者信任——这是"常…
+  forced_sellers: 2012 年底，中国白酒行业连遭重击：先是酒鬼酒被检出塑化剂，疑云烧向全行业；紧接着限制"三公消费"等政策出台，高端白酒需求骤然降温。茅台从宴席硬通货变成资本市场避之不及的股票，股价从约
+    266 元一路跌至约 118 元。 高端白酒渗透率处于稳步成长后的调整期，行业格局却高度集中——茅台作为绝对龙头，品牌壁垒深厚。市场的恐慌集中在"政务消费崩塌"，而这一外…
+  micro_facts:
+    entry_window_overview:
+      value: 约 2012 年底
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 04-段永平-茅台-2012.md
+      note: null
+    industry_and_position_t0:
+      value: 食品饮料 / 高端白酒
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 茅台拥有白酒行业最强的品牌护城河：稀缺产能、独特工艺、社交货币属性与极高的毛利率（约 90%）/净利率（约 50%），现金流充裕、预收款模式优异。它在高端白酒市场占据绝对领先，对渠道和消费者有强定价权。
+        核心矛盾正是塑化剂与限制三公消费的双重冲击。段永平的关键动作是"做功课"：把酒送去检测、买实物存放，并判断真实政务消费占比不足 10%（市场传言约 40%…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：政务需求坍塌、白酒需求趋势性下滑，"鬼故事"是"高端白酒没人喝了"，龙头也不能幸免，估值被杀到 10 倍以下。'
+  non_consensus_thesis: '**：①业绩预期差——市场高估政务消费占比，段永平实地调研判定不足 10%；②久期预期差——市场看政策冲击的短期，段永平看品牌十年维度；③证伪预期差——"塑化剂毁掉茅台"被送检结果和常识证伪。定价逻辑从"政策周期股"切回"品牌永续消费股"。'
+  ground_truth_check: 利空是"一次性事件"还是"永久性损伤"（品牌/需求是否被根本改变）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"好公司遇到暂时的坏消息，是买入良机"。安全边际来自品牌护城河与跌至 10 倍以下的估值。他从约 180 元开始越跌越买，一路买到 120 元附近；饭桌上有人劝"太早了"，他回答："现在就已经很便宜了，买了再说，继续掉的话，有现金就继续买。"
+    **持有期跟踪**：最大考验是持续下跌与行业悲观，但他通过"送检 + 买实物 + 估算政务占比"亲自验证逻辑，因而拿得住。2016 年后行业复苏、业绩验证，预期差兑现。 **卖出退出**：至今未退出，持有十年以上，约
+    10 倍（另有约 20 倍口…'
+  upside_convexity: '**当时市场预期**：政务需求坍塌、白酒需求趋势性下滑，"鬼故事"是"高端白酒没人喝了"，龙头也不能幸免，估值被杀到 10 倍以下。 **核心预期差**：①业绩预期差——市场高估政务消费占比，段永平实地调研判定不足
+    10%；②久期预期差——市场看政策冲击的短期，段永平看品牌十年维度；③证伪预期差——"塑化剂毁掉茅台"被送检结果和常识证伪。定价逻辑从"政策周期股"切回"品牌永续消费股"。'
+  position_sizing:
+    value: 重仓（具体比例未披露）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 04-段永平-茅台-2012.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 10 年以上
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约 2012 年底 | 退出: 至今持有（十年以上）'
+  exit_type: permanent_hold
+  exit_reason: 退出**：至今未退出，持有十年以上，约 10 倍（另有约 20 倍口径，取决于建仓均价）。这是一笔"用时间换空间"的长期持有，而非波段交易。
+  return_summary:
+    value: 约 10 倍（另有约 20 倍口径，取决于建仓均价）
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 04-段永平-茅台-2012.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2012_moutai_chk_1
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 品牌护城河
+  - consumer_brand
+  - franchise_moat
+  - 消费龙头
+  - duan_yongping
+  audit_question: 利空是"一次性事件"还是"永久性损伤"（品牌/需求是否被根本改变）？
+  falsification_signal: 对照检验不满足：利空是"一次性事件"还是"永久性损伤"（品牌/需求是否被根本改变）？
+- id: duan_2012_moutai_chk_2
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 品牌护城河
+  - consumer_brand
+  - franchise_moat
+  - 消费龙头
+  - duan_yongping
+  audit_question: 市场传言的关键数据（如政务消费占比）能否被独立验证？
+  falsification_signal: 对照检验不满足：市场传言的关键数据（如政务消费占比）能否被独立验证？
+- id: duan_2012_moutai_chk_3
+  trigger_tags:
+  - 危机逆向
+  - crisis_mispricing
+  - 品牌护城河
+  - consumer_brand
+  - franchise_moat
+  - 消费龙头
+  - duan_yongping
+  audit_question: 估值是否已跌到反映极端悲观、且生意仍能长期赚钱的水平？
+  falsification_signal: 对照检验不满足：估值是否已跌到反映极端悲观、且生意仍能长期赚钱的水平？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_1964_amex_salad_oil
+  rationale: 危机错杀一手验证同款打法：段永平送检茅台核查政务占比<10%，与巴菲特 1964 餐厅实地看运通支票受理异曲同工
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：约 10 倍（另有约 20 倍口径，取决于建仓均价）
+blind_prompt_hint: 【所属行业：食品饮料 / 高端白酒】背景：2012 年底，中国白酒行业连遭重击：先是酒鬼酒被检出塑化剂，疑云烧向全行业；紧接着限制"三公消费"等政策出台，高端白酒需求骤然降温。茅台从宴席硬通货变成资本市场避之不及的股票，股价从约
+  266 元一路跌至约 118 元。 高端白酒渗透率处于稳步成长后的调整期，行业格局却高度集中——茅台作为绝对龙头，品牌壁垒深厚。市场的恐慌集中在"政务消费崩塌"，而这一外… 市场当时共识：**当时市场预期**：政务需求坍塌、白酒需求趋势性下滑，"鬼故事"是"高端白酒没人喝了"，龙头也不能幸免，估值被杀到
+  10 倍以下。 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 食品饮料 / 高端白酒
+raw_tags_zh:
+- 危机逆向
+- 品牌护城河
+- 消费龙头
+mindset_summary: '**思维模型**：区分"短期事件冲击"与"长期价值损伤"——前者是机会，后者是陷阱。"买股票就是买公司"意味着用常识和实地调研去验证传言，而不是被情绪牵着走。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 受政策压制的周期消费品
+  master_anchor: 品牌永续的稀缺消费品
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 按需求下滑给低 PE
+  master_anchor: 品牌 DCF / 长期现金流折现
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 三公消费占比(传40%)
+  master_anchor: 真实政务占比(<10%) + 民间需求
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/04-段永平-茅台-2012.md

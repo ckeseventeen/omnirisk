@@ -1,0 +1,130 @@
+case_id: lynch_penn_central
+title: 彼得·林奇 × 佩恩中央铁路（1970s–1980s）：破产重组后的"出资挽救我们"反转
+investor: peter_lynch
+asset:
+  name: 佩恩中央铁路（Penn Central，破产重组后）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 困境反转
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详；林奇称从其复苏中"赚到的钱最多"之一
+  scope_note: 入库自 林奇/20-林奇-佩恩中央铁路.md（统一复盘模板）
+state_at_entry:
+  entry_window: 1970年代初破产后至1970s（估算）
+  macro_regime:
+    status: partial
+    summary: 1970年，佩恩中央铁路宣告破产，是美国当时历史上最大的破产案。作为一只蓝筹股、实力雄厚的企业，它的崩塌让华尔街震惊，甚至动摇了整整一代投资者的信心。宏观上，美国铁路业正经历结构性衰退：客运被航空与公路侵蚀，沉重的客运法定义务与过度多元化（"多元恶化"）拖垮了公司。行业渗透率见顶回落，铁路客运几无盈利可能。但危机中也藏着政策转机——政府决心补贴铁路，尼克松总统成立公私合营的美铁（Amtrak），接手私营公司的亏损客运业务，并免除铁路公司提供客运服务的法律义务。这一"出资挽救"的政策，成为反转的关键变量。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: structural_decline
+    note: 交通运输 / 铁路运输 — 佩恩中央铁路的核心"地利"在于**庞大的股本与可见的重组价值**：林奇明确指出，他从克莱斯勒和佩恩中央铁路的复苏中赚到的绝对金额最多，正是因为这两家大公司股本大，使他能买入足够多的股票、对大规模基金业绩产生显著影响。公司的问题不是资产归零，而是被亏损客运义务和盲目多元化拖累。随着Amtrak接手客运、公司剥离不盈利子公司（纠正"多元恶化"），被掩盖的货运资产价值得以释放。财务上从巨亏逐步走向正常（估算）。核心矛盾是：市场把"破产"等同…
+  forced_sellers: 1970年，佩恩中央铁路宣告破产，是美国当时历史上最大的破产案。作为一只蓝筹股、实力雄厚的企业，它的崩塌让华尔街震惊，甚至动摇了整整一代投资者的信心。宏观上，美国铁路业正经历结构性衰退：客运被航空与公路侵蚀，沉重的客运法定义务与过度多元化（"多元恶化"）拖垮了公司。行业渗透率见顶回落，铁路客运几无盈利可能。但危机中也藏着政策转机——政府决心补贴铁路，尼克松…
+  micro_facts:
+    entry_window_overview:
+      value: 1970年代初破产后至1970s（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 20-林奇-佩恩中央铁路.md
+      note: null
+    industry_and_position_t0:
+      value: 交通运输 / 铁路运输
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 佩恩中央铁路的核心"地利"在于**庞大的股本与可见的重组价值**：林奇明确指出，他从克莱斯勒和佩恩中央铁路的复苏中赚到的绝对金额最多，正是因为这两家大公司股本大，使他能买入足够多的股票、对大规模基金业绩产生显著影响。公司的问题不是资产归零，而是被亏损客运义务和盲目多元化拖累。随着Amtrak接手客运、公司剥离不盈利子公司（纠正"多元恶化"），被掩盖的货运资…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：市场把佩恩中央铁路当作"破产即归零"的失败者，按清算价值定价，情绪绝望。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了剥离亏损客运业务后，货运资产的真实盈利能力。 - **久期预期差**：市场按"永久衰退"定价，林奇按"重组完成后的重生"定价。
+    - **证伪/反转预期差**：Amtrak成立、客运义务解除是决定性催化，彻底改变公司成本结构。
+  ground_truth_check: 是否有政府/外部力量兜底（系统性重要性、政策接手）？
+payoff_structure:
+  downside_protection: '**买入执行**：一句话核心逻辑——"出资挽救我们，否则后果自负"型反转：政府已下定决心救铁路（Amtrak接手客运），公司只需剥离亏损、释放剩余资产价值。安全边际来自庞大的实物资产与政策兜底。林奇在重组期买入，并因股本大而能建立足够仓位——这是其对大规模基金业绩贡献巨大的关键。
+    **持有期跟踪**：持有期内的验证来自政策落地（Amtrak接手客运、免除法定义务）与"多元恶化"的纠正——剥离不盈利子公司。这一过程印证了林奇对"重组使股东价值最大化"型反转的判断框架。 **卖出退出**：约1980s重组完成后退出（…'
+  upside_convexity: '**当时市场预期（Consensus）**：市场把佩恩中央铁路当作"破产即归零"的失败者，按清算价值定价，情绪绝望。 **定价逻辑对比（Valuation Framework）**：
+    **核心预期差（Variant Perception）**： - **业绩预期差**：市场低估了剥离亏损客运业务后，货运资产的真实盈利能力。 - **久期预期差**：市场按"永久衰退"定价，林奇按"重组完成后的重生"定价。
+    - **证伪/反转预期差**：…'
+  position_sizing:
+    value: 未详；林奇称从其复苏中"赚到的钱最多"之一
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 20-林奇-佩恩中央铁路.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约数年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 1970年代初破产后至1970s（估算） | 退出: 约1980s（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: '"——当反转完成、重组价值兑现，超额收益空间也随之收窄。'
+  return_summary:
+    value: 绝对金额巨大（因股本大、可大量买入），具体倍数未详
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 20-林奇-佩恩中央铁路.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_penn_central_chk_1
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 破产重组型
+  - '"出资挽救我们否则后果自负"'
+  - peter_lynch
+  audit_question: 是否有政府/外部力量兜底（系统性重要性、政策接手）？
+  falsification_signal: 对照检验不满足：是否有政府/外部力量兜底（系统性重要性、政策接手）？
+- id: lynch_penn_central_chk_2
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 破产重组型
+  - '"出资挽救我们否则后果自负"'
+  - peter_lynch
+  audit_question: 是否存在可剥离的亏损业务，剥离后剩余资产是否有真实价值？
+  falsification_signal: 对照检验不满足：是否存在可剥离的亏损业务，剥离后剩余资产是否有真实价值？
+- id: lynch_penn_central_chk_3
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 破产重组型
+  - '"出资挽救我们否则后果自负"'
+  - peter_lynch
+  audit_question: 公司股本是否足够大，能容纳目标仓位并影响组合业绩？
+  falsification_signal: 对照检验不满足：公司股本是否足够大，能容纳目标仓位并影响组合业绩？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：交通运输 / 铁路运输】背景：1970年，【某主体】宣告破产，是美国当时历史上最大的破产案。作为一只蓝筹股、实力雄厚的企业，它的崩塌让华尔街震惊，甚至动摇了整整一代投资者的信心。宏观上，美国铁路业正经历结构性衰退：客运被航空与公路侵蚀，沉重的客运法定义务与过度多元化（"多元恶化"）拖垮了公司。行业渗透率见顶回落，铁路客运几无盈利可能。但危机中也藏着政策转机——政府决心补贴铁路，尼克松…
+  市场当时共识：**当时市场预期（Consensus）**：市场把【某主体】当作"破产即归零"的失败者，按清算价值定价，情绪绝望。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 交通运输 / 铁路运输
+raw_tags_zh:
+- 困境反转
+- 破产重组型
+- '"出资挽救我们否则后果自负"'
+mindset_summary: '**思维模型提炼**：佩恩中央铁路是"出资挽救我们，否则后果自负"型反转的典范——当政府因系统性重要性而出手兜底，破产就可能从"归零"变成"重生"。对大基金而言，"股本大"反而是优势：能容纳足够仓位，让正确的判断真正影响业绩。同时要警惕"多元恶化"——盲目多元化制造的困境，往往也蕴含剥离重组的机会。
+  **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 破产废墟
+  master_anchor: 重组中的隐蔽资产
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 清算折价
+  master_anchor: 剥离亏损后的资产重估
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 破产损失
+  master_anchor: 政府接手+剩余资产价值
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/20-林奇-佩恩中央铁路.md

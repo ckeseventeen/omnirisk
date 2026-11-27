@@ -1,0 +1,80 @@
+case_id: buffett_1966_disney
+title: "迪士尼 1966（第一次买入，次年过早卖出）"
+investor: warren_buffett
+asset:
+  name: "Walt Disney Productions"
+  ticker: "DIS"
+  market: "US"
+  instrument: "common_equity"
+
+meta:
+  era_stage: "cigar_butt_to_growth_transition"
+  outcome_class: "early_exit_regret"
+  capital_constraint: "合伙人时期联合财团投入 $400 万买 5%；格雷厄姆便宜货向费雪成长过渡期"
+  scope_note: "1995 年经 Cap Cities/ABC 并购第二次持股仅作附述；1966 财年具体财报数字未核实"
+
+state_at_entry:
+  entry_window: "1966"
+  macro_regime:
+    status: "todo_enrich"
+    summary: "1966 年美股经历信贷紧缩回调，市场对重资本乐园扩建与影视盈利波动给低估值；待补当年利率与市场估值一手数据"
+  industry_penetration:
+    stage: "expanding"
+    note: "Disneyland 正在扩建，拥有持久复用的影视 IP 片库与家庭娱乐品牌"
+  forced_sellers: "无明显单一被迫卖方，属市场忽视长期无形资产与 IP 复利价值的冷落折价"
+  micro_facts:
+    market_cap_usd_m:
+      value: 80.0
+      unit: "USD_M"
+      tier: "disputed"
+      alternatives: [90.0]
+      note: "市值约 $8000 万，另有 <$9000 万口径"
+    fy1966_financials:
+      value: "未核实"
+      tier: "unverified"
+      note: "1966 财年收入/利润/P/E 未核实；‘片库账面减记至零’属次级轶事，未核实"
+
+consensus_vs_variant:
+  market_priced_in: "仅按短期影视票房波动与普通重资产估值定价，未给经典 IP 反复重映和乐园长期复利定价"
+  non_consensus_thesis: "品牌、经典片库与扩建中乐园构成的持久特许经营价值被严重低估"
+  ground_truth_check: "巴菲特亲赴 Anaheim 会见 Walt Disney，实地考察 Disneyland 扩建与运营情况"
+
+payoff_structure:
+  downside_protection: "约 $8000 万低总市值叠加稳健资产负债表（次级转述）"
+  upside_convexity: "顶级全球内容 IP 与主题乐园的数十年复利扩张（但因过早卖出未能享受到主升凸性）"
+  position_sizing:
+    value: "巴菲特与财团共投 $400 万购入约 5%"
+    tier: "secondary"
+
+outcome_and_failure:
+  holding_years:
+    value: 1.0
+    unit: "years"
+    tier: "primary"
+    note: "1966–1967 年"
+  exit_type: "early_exit"
+  exit_reason: "1967 年以 $600 万卖出获利 +50%；一手信未见明确卖出解释，次级归因为市场条件与其他机会；巴菲特此后多次引为过早卖出伟大复利资产的教训"
+  return_summary:
+    value: "+50%（+$200 万）"
+    tier: "secondary"
+    note: "1995–2000 年第二次持有收益约 $12.55 亿仅属次级附述"
+  failure_taxonomy:
+    - "premature_profit_taking_on_compounder"
+
+reusable_checks:
+  - id: "sell_requires_stronger_reason_than_buy"
+    trigger_tags: ["early_exit", "profit_taking", "great_franchise", "compounder_sell_discipline"]
+    audit_question: "好生意叠加便宜价，50% 的账面浮盈不是卖出理由：卖出前先写下，如果 5 年后它再涨 10 倍，我能心安理得接受吗？"
+    falsification_signal: "仅因为‘涨了50%想落袋为安’或短期市场情绪波动就卖掉护城河仍在扩大的标的"
+
+relations:
+  - type: "COUNTER_EXAMPLE_OF"
+    target_case_id: "buffett_1988_coca_cola"
+    rationale: "同样是顶级全球品牌特许经营权，迪士尼 1967 赚 50% 就走错失数十倍，可口可乐则持股 36 年以上从未卖出一股"
+
+unverified_notes:
+  - "1966 财年收入/利润/P/E 未核实"
+  - "‘片库账面减记至零’属次级轶事，未核实"
+  - "第二次卖出（1999–2000）总收益约 $12.55 亿仅次级"
+
+blind_prompt_hint: "你以约8000万美元估值买进一家拥有全球级动画片库和正在扩建主题乐园的公司，1年后股价涨了50%，公司基本面与品牌势能毫无恶化。你会选择落袋为安，还是继续拿住？"

@@ -1,0 +1,141 @@
+case_id: duan_2001_netease
+title: 段永平 × 网易（2001）：用铜价买金子——退市恐慌中的百倍反转
+investor: duan_yongping
+asset:
+  name: 网易 NTES.O
+  ticker: NTES.O
+  market: GLOBAL_MACRO
+  instrument: common_equity
+meta:
+  era_stage: 困境反转
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：占网易股本约 6.8%，个人近乎满仓
+  scope_note: 入库自 段永平/01-段永平-网易-2001.md（统一复盘模板）
+state_at_entry:
+  entry_window: 2002-04
+  macro_regime:
+    status: partial
+    summary: 2000-2001 年纳斯达克泡沫破裂，全球互联网板块被系统性抛售，风险偏好降至冰点。网易上市即遇寒冬，股价从发行价约 15.5 美元一路跌至不足 1 美元，最低触及约 0.48 美元，并因股价长期低于
+      1 美元面临纳斯达克摘牌威胁。 彼时中国网民渗透率不足 10%，处于 S 曲线的导入期；网络游戏尚未形成成熟商业模式，但《大话西游》等自研产品已显露付费潜力。行业格局混乱，门户网站普遍亏损，市场把"互联网"整体当成烧钱概念，而非可盈利的生意。这种"
+      babby 与洗澡水一起倒掉"式的错杀，构成了段永平出手的宏观背景。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: mature
+    note: 互联网 / 网络游戏 — 建仓前网易处境极差：2001 年净亏损约 2.33 亿元，深陷会计问题与集体诉讼。但段永平算的是另一笔账——公司市值不到 3000 万美元，账上净现金却有 6000 多万美元，每股净现金超过
+      2 美元，而股价不足 1 美元；净资产约 6700 万美元、负债仅约 1400 万美元（口径来源不同，取公开报道量级）。 护城河方面，段永平看中的不是财务报表，而是"人"与"生意模式"：他做小霸王起家，懂游戏玩家为何愿意付费；与丁磊及游戏团队交流…
+  forced_sellers: 2000-2001 年纳斯达克泡沫破裂，全球互联网板块被系统性抛售，风险偏好降至冰点。网易上市即遇寒冬，股价从发行价约 15.5 美元一路跌至不足 1 美元，最低触及约 0.48 美元，并因股价长期低于
+    1 美元面临纳斯达克摘牌威胁。 彼时中国网民渗透率不足 10%，处于 S 曲线的导入期；网络游戏尚未形成成熟商业模式，但《大话西游》等自研产品已显露付费潜…
+  micro_facts:
+    entry_window_overview:
+      value: 2002-04
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 01-段永平-网易-2001.md
+      note: null
+    industry_and_position_t0:
+      value: 互联网 / 网络游戏
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: 建仓前网易处境极差：2001 年净亏损约 2.33 亿元，深陷会计问题与集体诉讼。但段永平算的是另一笔账——公司市值不到 3000 万美元，账上净现金却有 6000 多万美元，每股净现金超过 2 美元，而股价不足
+        1 美元；净资产约 6700 万美元、负债仅约 1400 万美元（口径来源不同，取公开报道量级）。 护城河方面，段永平看中的不是财务报表，而是"…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期**：网易被视为"即将退市的问题股"，主流观点是账面现金会被诉讼赔偿与持续亏损消耗殆尽，"鬼故事"是摘牌清零。'
+  non_consensus_thesis: '**：①业绩预期差——市场线性外推亏损，段永平看到自研网游即将爆发；②久期预期差——市场只看几个季度的退市窗口，段永平以 8 年维度持有；③证伪预期差——律师评估证明"退市清零"这一核心恐惧被高估。当"每股现金
+    2 美元、股价 0.8 美元"时，下行有净现金托底，上行是免费的成长期权。'
+  ground_truth_check: 每股净现金/清算价值是否显著高于股价（硬底）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑是"用铜价买金子"——以低于每股净现金的价格买入一家懂行的生意。安全边际来自每股 2 美元净现金对 0.8 美元股价的硬支撑，以及律师对诉讼/摘牌风险的评估。节奏上分批左侧建仓，两个多月用约
+    200 万美元在 1 美元上下吃进，从 152 万股加到 205 万股（约 6.8%）；当时日成交仅数千股，"每天的买单有一半是我的"。 **持有期跟踪**：买入半年后股价一度涨约 20 倍，2003 年 10 月冲上约
+    70 美元。期间最大考验是退市恐慌与漫长等待，但因"懂游戏、算清账"，他未被震…'
+  upside_convexity: '**当时市场预期**：网易被视为"即将退市的问题股"，主流观点是账面现金会被诉讼赔偿与持续亏损消耗殆尽，"鬼故事"是摘牌清零。 **核心预期差**：①业绩预期差——市场线性外推亏损，段永平看到自研网游即将爆发；②久期预期差——市场只看几个季度的退市窗口，段永平以
+    8 年维度持有；③证伪预期差——律师评估证明"退市清零"这一核心恐惧被高估。当"每股现金 2 美元、股价 0.8 美元"时，下行有净现金托底，上行是免费的成长期权。'
+  position_sizing:
+    value: 占网易股本约 6.8%，个人近乎满仓
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 01-段永平-网易-2001.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约 8 年
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 2002-04 | 退出: 约 2010'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：2006 年网易 1 拆 4，2010 年前后在拆股后约 30-35 美元（等效拆股前约 120-140 美元）分批退出，累计超 100 倍、赚超 2 亿美元。属于"基本面兑现后的从容退出"，而非逃顶。
+  return_summary:
+    value: 超 100 倍，赚超 2 亿美元；途中半年约 20 倍
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 01-段永平-网易-2001.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: duan_2001_netease_chk_1
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 净现金折价
+  - 危机逆向
+  - crisis_mispricing
+  - duan_yongping
+  audit_question: 每股净现金/清算价值是否显著高于股价（硬底）？
+  falsification_signal: 对照检验不满足：每股净现金/清算价值是否显著高于股价（硬底）？
+- id: duan_2001_netease_chk_2
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 净现金折价
+  - 危机逆向
+  - crisis_mispricing
+  - duan_yongping
+  audit_question: 导致暴跌的核心恐惧（诉讼/退市）能否被证据证伪？
+  falsification_signal: 对照检验不满足：导致暴跌的核心恐惧（诉讼/退市）能否被证据证伪？
+- id: duan_2001_netease_chk_3
+  trigger_tags:
+  - 困境反转
+  - turnaround
+  - 净现金折价
+  - 危机逆向
+  - crisis_mispricing
+  - duan_yongping
+  audit_question: 我是否真正懂它的生意模式与用户付费逻辑（而非只看财报）？
+  falsification_signal: 对照检验不满足：我是否真正懂它的生意模式与用户付费逻辑（而非只看财报）？
+relations:
+- type: REUSES_PAYOFF_PLAYBOOK
+  target_case_id: buffett_1973_washington_post
+  rationale: 在极端熊市/退市恐慌中按现金净额与游戏变现能力深度折价下注，以极厚安全边际换取百倍修复
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+blind_prompt_hint: 【所属行业：互联网 / 网络游戏】背景：2000-2001 年纳斯达克泡沫破裂，全球互联网板块被系统性抛售，风险偏好降至冰点。【某主体】上市即遇寒冬，股价从发行价约 15.5 美元一路跌至不足
+  1 美元，最低触及约 0.48 美元，并因股价长期低于 1 美元面临纳斯达克摘牌威胁。 彼时中国网民渗透率不足 10%，处于 S 曲线的导入期；网络游戏尚未形成成熟商业模式，但《大话西游》等自研产品已显露付费潜… 市场当时共识：**当时市场预期**：【某主体】被视为"即将退市的问题股"，主流观点是账面现金会被诉讼赔偿与持续亏损消耗殆尽，"鬼故事"是摘牌清零。
+  站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 互联网 / 网络游戏
+raw_tags_zh:
+- 困境反转
+- 净现金折价
+- 危机逆向
+mindset_summary: '**思维模型**：安全边际不是"价格便宜"，而是"你对公司理解得有多深"。懂生意 + 净现金托底 + 别人恐慌，三者叠加才是重仓的理由；"孤独有时候价值连城"。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 退市风险股/壳
+  master_anchor: 现金充裕的网游期权
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 估值体系
+  market_anchor: 清算折价、给净资产打折
+  master_anchor: 净现金托底 + 游戏业务看涨期权
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+- dimension: 关键变量
+  market_anchor: 诉讼赔偿、摘牌概率
+  master_anchor: 用户留存、付费意愿、生意模式
+  headers: 定价维度 | 市场当时的定价锚 | 段永平重构的定价锚
+source_doc_path: 大师交易复盘/段永平/01-段永平-网易-2001.md

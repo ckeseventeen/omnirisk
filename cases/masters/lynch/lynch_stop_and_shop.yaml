@@ -1,0 +1,129 @@
+case_id: lynch_stop_and_shop
+title: 彼得·林奇 × Stop & Shop（1970s末–1980s）：超市连锁——"逛街选股"最朴素的现金牛
+investor: peter_lynch
+asset:
+  name: Stop & Shop（斯托普安肖普超市连锁）
+  ticker: null
+  market: US
+  instrument: common_equity
+meta:
+  era_stage: 连锁经营成长
+  outcome_class: big_winner
+  capital_constraint: 仓位与资金约束：未详，属麦哲伦超市折扣连锁配置
+  scope_note: 入库自 林奇/16-林奇-StopShop.md（统一复盘模板）
+state_at_entry:
+  entry_window: 约1978–1982（估算）
+  macro_regime:
+    status: partial
+    summary: 1970年代末至1980年代，美国超市业进入稳步整合期：消费者每周高频到店，食品与日用品需求刚性，现金流极为稳定。超市连锁的行业渗透率已处稳步成长期（30%–60%），增长更多来自门店整合、业态升级（更大店面、更多品类）与区域扩张，而非渗透率的爆发。竞争格局上，区域龙头林立、集中度逐步提升。高通胀环境下，超市作为"抗通胀、现金流稳定"的必需品渠道，具备防御属性。林奇把超市与折扣连锁（七棵橡树、Pic'N'Save）归为一类——最朴素、最容易被消费者日常观察验证的连锁生意。
+    rate_cycle: null
+    liquidity_state: null
+    priced_in_frontrun: null
+  industry_penetration:
+    stage: expanding
+    note: 可选消费 / 食品超市零售连锁 — Stop & Shop的护城河在于**高频刚需+区域密集布局+规模采购**：食品超市是每周必到的渠道，复购确定性极高；区域密集开店带来物流与采购的规模优势；稳定的现金流支撑持续整合。财务上营收增速约10%–12%、利润增速约12%–15%、净利率约2%–3%、ROE约12%–14%（均为估算）——薄利但高周转、现金流强劲，是典型的现金牛。门店在新英格兰区域上百家（估算）。核心矛盾在于：市场按"低毛利、增长慢的传统零售"给约10–12倍…
+  forced_sellers: 1970年代末至1980年代，美国超市业进入稳步整合期：消费者每周高频到店，食品与日用品需求刚性，现金流极为稳定。超市连锁的行业渗透率已处稳步成长期（30%–60%），增长更多来自门店整合、业态升级（更大店面、更多品类）与区域扩张，而非渗透率的爆发。竞争格局上，区域龙头林立、集中度逐步提升。高通胀环境下，超市作为"抗通胀、现金流稳定"的必需品渠道，具备防御…
+  micro_facts:
+    entry_window_overview:
+      value: 约1978–1982（估算）
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: 16-林奇-StopShop.md
+      note: null
+    industry_and_position_t0:
+      value: 可选消费 / 食品超市零售连锁
+      tier: secondary
+      unit: null
+      alternatives: []
+      source: null
+      note: Stop & Shop的护城河在于**高频刚需+区域密集布局+规模采购**：食品超市是每周必到的渠道，复购确定性极高；区域密集开店带来物流与采购的规模优势；稳定的现金流支撑持续整合。财务上营收增速约10%–12%、利润增速约12%–15%、净利率约2%–3%、ROE约12%–14%（均为估算）——薄利但高周转、现金流强劲，是典型的现金牛。门店在新英格兰区域…
+consensus_vs_variant:
+  market_priced_in: '**当时市场预期（Consensus）**：主流认为超市毛利薄、增长慢、毫无想象力，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**：'
+  non_consensus_thesis: （Variant Perception）**： - **业绩预期差**：市场低估了稳定现金流与区域整合带来的长期复利。 - **久期预期差**：市场按"慢增长"折价，林奇按"确定性现金牛"给合理估值。
+    - **证伪/反转预期差**：超市在通胀与波动中需求稳定、相对抗跌，防御属性被忽视。
+  ground_truth_check: 是否为每周高频、刚需消费（需求确定性可验证）？
+payoff_structure:
+  downside_protection: '**买入执行**：核心逻辑——"逛街选股"最朴素的样本：一个每周必去、生意稳定的超市连锁，被市场当作无成长的零售低估。安全边际来自强劲自由现金流与必需品刚性。林奇在约10–12倍PE区间建仓（估算）。
+    **持有期跟踪**：持有期内的验证来自门店扩张与同店销售（估算约10%–12%）。1987年股灾中超市需求稳定、股价相对抗跌，印证了必需品连锁"与大盘关联度低"的特性——这正是林奇偏爱的防御性成长。 **卖出退出**：约1987年前后，当估值温和反映其价值、性价比下降后逐步兑现（估算）。属"性价比切换型"退出，将资…'
+  upside_convexity: '**当时市场预期（Consensus）**：主流认为超市毛利薄、增长慢、毫无想象力，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： **核心预期差（Variant
+    Perception）**： - **业绩预期差**：市场低估了稳定现金流与区域整合带来的长期复利。 - **久期预期差**：市场按"慢增长"折价，林奇按"确定性现金牛"给合理估值。 - **证伪/反转预期差**：超市在通胀与波动中需求…'
+  position_sizing:
+    value: 未详，属麦哲伦超市折扣连锁配置
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: 16-林奇-StopShop.md
+    note: null
+outcome_and_failure:
+  holding_years:
+    value: 约5–8年（估算）
+    tier: secondary
+    unit: null
+    alternatives: []
+    source: null
+    note: '建仓: 约1978–1982（估算） | 退出: 约1980s中后期（估算）'
+  exit_type: valuation_or_tax_rebalance
+  exit_reason: 退出**：约1987年前后，当估值温和反映其价值、性价比下降后逐步兑现（估算）。属"性价比切换型"退出，将资金转向弹性更大的机会。
+  return_summary:
+    value: 持有期内股价约数倍（估算），具体倍数口径不一
+    tier: disputed
+    unit: null
+    alternatives: []
+    source: 16-林奇-StopShop.md
+    note: null
+  failure_taxonomy: []
+reusable_checks:
+- id: lynch_stop_and_shop_chk_1
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常必需品
+  - 逛街选股
+  - peter_lynch
+  audit_question: 是否为每周高频、刚需消费（需求确定性可验证）？
+  falsification_signal: 对照检验不满足：是否为每周高频、刚需消费（需求确定性可验证）？
+- id: lynch_stop_and_shop_chk_2
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常必需品
+  - 逛街选股
+  - peter_lynch
+  audit_question: 是否现金流稳定、有区域整合空间？
+  falsification_signal: 对照检验不满足：是否现金流稳定、有区域整合空间？
+- id: lynch_stop_and_shop_chk_3
+  trigger_tags:
+  - 连锁经营成长
+  - high_growth_expansion
+  - 日常必需品
+  - 逛街选股
+  - peter_lynch
+  audit_question: 估值是否按"无成长零售"折价，从而提供安全边际？
+  falsification_signal: 对照检验不满足：估值是否按"无成长零售"折价，从而提供安全边际？
+relations: []
+unverified_notes:
+- 文档含公开资料量级估算或‘约’口径，引用前需核对一手年报/披露原件
+- 存在多口径并列（详见原文收益/数据口径说明）：持有期内股价约数倍（估算），具体倍数口径不一
+blind_prompt_hint: 【所属行业：可选消费 / 食品超市零售连锁】背景：1970年代末至1980年代，美国超市业进入稳步整合期：消费者每周高频到店，食品与日用品需求刚性，现金流极为稳定。超市连锁的行业渗透率已处稳步成长期（30%–60%），增长更多来自门店整合、业态升级（更大店面、更多品类）与区域扩张，而非渗透率的爆发。竞争格局上，区域龙头林立、集中度逐步提升。高通胀环境下，超市作为"抗通胀、现金流稳定"的必需品渠道，具备防御…
+  市场当时共识：**当时市场预期（Consensus）**：主流认为超市毛利薄、增长慢、毫无想象力，给低估值与低关注。 **定价逻辑对比（Valuation Framework）**： 站在建仓当下的盲态信息，你会怎么定性这笔机会、选什么工具与仓位、又用什么条件证伪？
+industry: 可选消费 / 食品超市零售连锁
+raw_tags_zh:
+- 连锁经营成长
+- 日常必需品
+- 逛街选股
+mindset_summary: '**思维模型提炼**：最朴素的生意往往最可靠——高频、刚需、稳定现金流的连锁，是"逛街选股"的最佳对象。低增长不等于低回报：确定性现金牛+低估值，长期复利同样可观，且抗跌性强。 **可复用'
+pricing_anchor_table:
+- dimension: 资产归类
+  market_anchor: 传统低毛利零售
+  master_anchor: 必需品现金牛连锁
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 估值体系
+  market_anchor: 低PE、看增长
+  master_anchor: 稳定现金流×整合空间定价
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+- dimension: 关键变量
+  market_anchor: 营收增速
+  master_anchor: 同店销售×区域整合
+  headers: 维度 | 市场当时的定价锚 | 林奇重构的定价锚
+source_doc_path: 大师交易复盘/林奇/16-林奇-StopShop.md
