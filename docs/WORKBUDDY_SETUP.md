@@ -48,7 +48,7 @@
 }
 ```
 
-### 已注册的 11 个确定性 MCP 工具一览
+### 已注册的 14 个确定性 MCP 工具一览
 
 | 分类 | 工具名 | 用途 |
 | :--- | :--- | :--- |
@@ -59,6 +59,9 @@
 | | `reveal_blind_case_outcome` | 揭晓真实未来演化、工具结构与检查清单 |
 | **真行情左脑风控** | `evaluate_risk_ruler_from_ohlc` | 接收真实 OHLC → 算 20 日 `[P10,P50,P90]`、止损触碰率、等风险上限与 `PICP` |
 | | `evaluate_regime_psi_from_ohlc` | 接收多标的 OHLC → 算因果三态、`PSI` 漂移灯与大跌压力日相关性 |
+| **多因子监控与在线 IC** | `run_watchlist_monitor_scan` | **一键扫描 `config/watchlist.yaml` 全三市场（14 因子 + DuckDB + IC 回填 + 钉钉/飞书推送），供 WorkBuddy 定时任务调用** |
+| | `evaluate_factor_panel_from_ohlc` | 对单个标的 OHLCV + 基准/衍生品实时算 14 个严格因果因子、共线性维数与 Walk-Forward 元标签胜率 |
+| | `get_factor_ic_telemetry` | 结算 DuckDB 历史监控信号并返回各因子滚动 Spearman Rank IC、ICIR、衰减灯与元标签 Brier 分 |
 | **真行情防泄露回测** | `run_backtest_from_ohlc` | 接收真实多标的 OHLC → 跑三线对照回测并自动刷新 `workbench.html` 第 4 页 |
 | **T0 账本与未来复盘** | `commit_t0_decision` | 锁定不可篡改 $T_0$ 决策（含 `game_mode` 与 `BUY/SELL/HOLD/PASS`）并导出 Markdown 卡片 |
 | | `replay_decision_with_future_ohlc` | 喂入未来真实 K 线 → 结算 MFE/MAE、盘中插针止损、2×2 归因与 Brier Score |

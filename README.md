@@ -21,30 +21,37 @@
 4. **FSD 生存护栏 + 防自欺回测内核（`< 1e-12` 截断不变性门禁）**
    - 严格因果三态识别 + 金融风控 `PSI` 漂移三档灯 + 波动率缩放块自助风险刻度尺 + 大跌压力日相关性；
    - 强制 `T` 日出信号 → `T+1` 开盘成交、显式费率滑点、A 股跌停顺延、加密资金费率磨损，三线对照（护栏 vs 基线 vs 漏写 `.shift(1)` 作弊曲线）。
-5. **11 个数据解耦 MCP 工具（无缝对接 WorkBuddy / Antigravity / Cursor）**
+5. **13 个数据解耦 MCP 工具（无缝对接 WorkBuddy / Antigravity / Cursor）**
    - 详见 [docs/WORKBUDDY_SETUP.md](docs/WORKBUDDY_SETUP.md) 与编排 Skill [skills/omnirisk-invest-review/SKILL.md](skills/omnirisk-invest-review/SKILL.md)。
+6. **跨三市场多因子量化监控底座（Route C · DuckDB Feature Store + 14 个严格因果因子 + 在线 IC 衰减监控）**
+   - `factors/` 可插拔声明式因子注册表（微结构/订单流、波动率与半方差跳跃、衍生品/ETF 拥挤度、剥离 Beta 残差动量与跨市场传导），全部强制通过 `< 1e-12` 截断不变性门禁；
+   - 状态条件化合成 + Walk-Forward L2-Logistic 元标签（Meta-Labeling）过滤 + 冷却防刷屏状态机 + 飞书/企业微信/Telegram 推送卡片 + `T+1/T+5/T+20` 在线 Rank IC / ICIR 衰减回填。
 
 ---
 
 ## 快速上手
 
 ```bash
-# 1. 打开全中文交互式网页工作台（强烈推荐先看这个）
-uv run omnirisk web
+# 1. 查看 14 个注册的严格因果正交因子
+uv run omnirisk factors
 
-# 2. 校验全部 104 笔 YAML 案例并重编 SQLite 正反图谱
+# 2. 运行一次跨三市场双频多因子扫描（支持 --offline-demo 离线演示，或去掉直接拉公开真行情）
+uv run omnirisk scan-once --offline-demo
+uv run omnirisk scan-once --config config/watchlist.yaml
+
+# 3. 查看已结算信号的在线因子 Rank IC、ICIR、Meta-Labeling Brier 与衰减灯
+uv run omnirisk ic-report
+
+# 4. 启动盘中双频守护监控（自动识别 A股 / 美股冬夏令时 / Crypto 7×24 时段）
+uv run omnirisk watch --config config/watchlist.yaml --interval 300
+
+# 5. 打开全中文交互式网页工作台 / 校验 104 笔案例图谱
+uv run omnirisk web
 uv run omnirisk validate
 
-# 3. 按「景气成长模式」检索 A 股与成长大师正反照妖镜
-uv run omnirisk query --mode growth_momentum --limit 6
-
-# 4. 以后用 Skill 跑出新复盘文档，一键增量入库并刷新网页
-uv run omnirisk ingest <你的复盘文档目录>
-uv run omnirisk web
-
-# 5. 运行全套单元测试（含 104 笔校验、游戏模式路由、<1e-12 防泄露门禁与 11 工具 MCP 链路）
+# 6. 运行全套单元测试（含 104 笔校验、14 因子 <1e-12 因果门禁、在线 IC 与 13 工具 MCP 链路）
 uv run pytest -v
 
-# 6. 启动本地 MCP 服务（供 WorkBuddy / Antigravity 挂载）
+# 7. 启动本地 MCP 服务（供 WorkBuddy / Antigravity 挂载）
 uv run omnirisk mcp
 ```

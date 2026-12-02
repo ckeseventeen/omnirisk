@@ -1,4 +1,4 @@
-"""Data-agnostic MCP server exposing OmniRisk's 11 deterministic control, game-mode, graph, backtest & replay tools."""
+"""Data-agnostic MCP server exposing OmniRisk's 14 deterministic control, factor, monitor, game-mode, graph & replay tools."""
 
 from __future__ import annotations
 
@@ -25,8 +25,12 @@ from omnirisk.control.regime_psi import (
     compute_risk_ruler,
     compute_stress_correlations,
 )
+from omnirisk.factors.registry import FactorContext
 from omnirisk.graph import CaseGraphIndex, load_cases
 from omnirisk.ledger import DecisionLedger
+from omnirisk.monitor.runner import compute_daily_battlefield_context, run_scan_once
+from omnirisk.monitor.synthesis import synthesize_signal_packet
+from omnirisk.monitor.telemetry import compute_factor_ic_report, settle_pending_signals
 from omnirisk.replay import (
     build_blind_t0_dossier,
     compute_calibration_summary,
@@ -34,6 +38,7 @@ from omnirisk.replay import (
     reveal_blind_case,
 )
 from omnirisk.schema import DecisionAction, DecisionRecord, GameMode
+from omnirisk.store.feature_store import DuckDBFeatureStore
 from omnirisk.web import generate_workbench_html
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -88,6 +93,12 @@ def _bars_to_ohlc_df(bars: list[dict[str, Any]]) -> pd.DataFrame:
             "low": low_v,
             "close": close_v,
         }
+        if "volume" in row and row["volume"] is not None:
+            item["volume"] = float(row["volume"])
+        if "quote_volume" in row and row["quote_volume"] is not None:
+            item["quote_volume"] = float(row["quote_volume"])
+        if "taker_buy_volume" in row and row["taker_buy_volume"] is not None:
+            item["taker_buy_volume"] = float(row["taker_buy_volume"])
         if "funding_rate" in row and row["funding_rate"] is not None:
             item["funding_rate"] = float(row["funding_rate"])
         normalized.append(item)
@@ -490,6 +501,149 @@ def get_ledger_calibration_summary(ledger_db_path: str | None = None) -> str:
         )
     finally:
         ledger.close()
+
+
+@mcp.tool()
+def evaluate_factor_panel_from_ohlc(
+    symbol: str,
+    market: str,
+    bars: list[dict[str, Any]],
+    game_mode: str = "growth_momentum",
+    timeframe: str = "1d",
+    benchmark_bars: list[dict[str, Any]] | None = None,
+    leader_bars: list[dict[str, Any]] | None = None,
+    derivatives: list[dict[str, Any]] | None = None,
+    stop_loss_pct: float = -0.15,
+) -> str:
+    """Compute all applicable orthogonal causal factors, collinearity diagnostics, regime synthesis & Walk-Forward Meta-Labeling."""
+    df = _bars_to_ohlc_df(bars)
+    if "volume" not in df.columns:
+        df["volume"] = 1.0
+    if "quote_volume" not in df.columns:
+        df["quote_volume"] = df["close"] * df["volume"]
+
+    bench_df = _bars_to_ohlc_df(benchmark_bars) if benchmark_bars else None
+    leader_df = _bars_to_ohlc_df(leader_bars) if leader_bars else None
+    deriv_df = None
+    if derivatives:
+        drows = []
+        for r in derivatives:
+            dt = r.get("date") or r.get("timestamp") or r.get("ts")
+            if dt is not None:
+                drows.append({**r, "ts": pd.to_datetime(dt)})
+        if drows:
+            deriv_df = pd.DataFrame(drows).drop_duplicates("ts").sort_values("ts").set_index("ts")
+
+    daily_ctx = (
+        compute_daily_battlefield_context(symbol, market, df, stop_loss_pct=stop_loss_pct)
+        if len(df) >= 65
+        else None
+    )
+    fctx = FactorContext(
+        symbol=symbol,
+        market=market.upper(),
+        timeframe=timeframe,
+        bars=df,
+        benchmark_bars=bench_df,
+        leader_bars=leader_df,
+        derivatives=deriv_df,
+    )
+    packet = synthesize_signal_packet(
+        ctx=fctx,
+        game_mode=game_mode,
+        daily_context=daily_ctx,
+        stop_loss_pct=stop_loss_pct,
+    )
+    return json.dumps(packet, ensure_ascii=False, indent=2)
+
+
+@mcp.tool()
+def get_factor_ic_telemetry(
+    horizon_bars: int = 5,
+    min_samples: int = 10,
+    feature_db_path: str | None = None,
+) -> str:
+    """Settle matured monitoring signals in DuckDB and return per-factor Spearman Rank IC, ICIR, hit-rate & decay status."""
+    db_file = (
+        Path(feature_db_path).expanduser().resolve()
+        if feature_db_path
+        else PROJECT_RUNTIME_DIR / "features.duckdb"
+    )
+    if not db_file.exists():
+        return json.dumps(
+            {"n_settled_signals": 0, "message": f"Feature store not initialized yet: {db_file}"},
+            ensure_ascii=False,
+            indent=2,
+        )
+    store = DuckDBFeatureStore(db_file)
+    try:
+        settle = settle_pending_signals(store)
+        report = compute_factor_ic_report(store, horizon_bars=horizon_bars, min_samples=min_samples)
+        return json.dumps({"settlement": settle, "ic_report": report}, ensure_ascii=False, indent=2)
+    finally:
+        store.close()
+
+
+@mcp.tool()
+def run_watchlist_monitor_scan(
+    config_path: str | None = None,
+    respect_market_hours: bool = False,
+    send_notifications: bool = True,
+    offline_demo: bool = False,
+    feature_db_path: str | None = None,
+) -> str:
+    """One-click scheduled scan over config/watchlist.yaml across CN/US/CRYPTO (14 causal factors + DuckDB + IC settlement + DingTalk/Feishu push)."""
+    res = run_scan_once(
+        config_path=config_path,
+        offline_demo=offline_demo,
+        respect_market_hours=respect_market_hours,
+        send_notifications=send_notifications,
+        db_path_override=feature_db_path,
+    )
+    compact_packets = [
+        {
+            "symbol": p["symbol"],
+            "name": p.get("name", p["symbol"]),
+            "market": p["market"],
+            "timeframe": p["timeframe"],
+            "game_mode": p["game_mode"],
+            "entry_close": p["entry_close"],
+            "regime": p["regime"],
+            "psi_light": p["psi_light"],
+            "composite_score": p["composite_score"],
+            "direction": p["direction"],
+            "meta_prob": p["meta_prob"],
+            "expected_net_return": p["expected_net_return"],
+            "equal_risk_cap": p.get("equal_risk_cap"),
+            "p10_return": p.get("p10_return"),
+            "stop_touch_prob": p.get("stop_touch_prob"),
+            "effective_independent_factors": p["orthogonality"]["effective_independent_factors"],
+            "top_drivers": [
+                {"factor": d["factor_name"], "z": d["z_score"]} for d in p["top_drivers"][:4]
+            ],
+            "position_alerts": p["position_alerts"],
+            "warnings": p["warnings"],
+            "should_alert": p["should_alert"],
+        }
+        for p in res["packets"]
+    ]
+    return json.dumps(
+        {
+            "mode": res["mode"],
+            "scanned_count": res["scanned_count"],
+            "alerts_emitted_count": res["alerts_emitted_count"],
+            "skipped": res["skipped"],
+            "settlement": res["settlement"],
+            "radar": compact_packets,
+            "alerts_emitted": [
+                {"symbol": a["symbol"], "sent": a["sent"], "errors": a["errors"]}
+                for a in res["alerts_emitted"]
+            ],
+            "disclaimer": "Deterministic multi-factor risk & signal telemetry only; not investment advice.",
+        },
+        ensure_ascii=False,
+        indent=2,
+    )
 
 
 def run_mcp_stdio() -> None:

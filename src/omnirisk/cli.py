@@ -18,9 +18,14 @@ from omnirisk.backtest.engine import (
     run_counterfactual_backtest,
 )
 from omnirisk.control.regime_psi import compute_risk_ruler, compute_stress_correlations
+from omnirisk.factors.registry import list_factors
 from omnirisk.graph import CaseGraphError, CaseGraphIndex, load_cases
 from omnirisk.ingest import ingest_master_corpus
+from omnirisk.monitor.notifier import format_decision_packet_text
+from omnirisk.monitor.runner import run_scan_once, run_watch_loop
+from omnirisk.monitor.telemetry import compute_factor_ic_report, settle_pending_signals
 from omnirisk.replay import build_blind_t0_dossier, reveal_blind_case
+from omnirisk.store.feature_store import DuckDBFeatureStore
 from omnirisk.web import generate_workbench_html
 
 DEFAULT_CASES_DIR = Path(__file__).resolve().parents[2] / "cases"
@@ -290,6 +295,158 @@ def cmd_web(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_factors(args: argparse.Namespace) -> int:
+    specs = list_factors(market=args.market)
+    t = Table(title=f"🧬 OmniRisk Pluggable Causal Factor Registry ({len(specs)} factors)")
+    t.add_column("Factor Name", style="cyan")
+    t.add_column("Category", style="magenta")
+    t.add_column("Dir", justify="center")
+    t.add_column("Markets")
+    t.add_column("Min Bars", justify="right")
+    t.add_column("Description")
+    dir_map = {1: "+1 (多头)", -1: "-1 (风险/拥挤)", 0: "0 (状态)"}
+    for s in specs:
+        t.add_row(
+            s.name,
+            s.category,
+            dir_map.get(s.directionality, str(s.directionality)),
+            "/".join(s.markets),
+            str(s.min_bars),
+            s.description_zh,
+        )
+    console.print(t)
+    return 0
+
+
+def cmd_scan_once(args: argparse.Namespace) -> int:
+    res = run_scan_once(
+        config_path=args.config,
+        offline_demo=args.offline_demo,
+        respect_market_hours=args.market_hours,
+        send_notifications=not args.no_notify,
+        db_path_override=args.db,
+    )
+    t = Table(
+        title=(
+            f"📡 OmniRisk 3-Market Factor Radar "
+            f"({res['mode']} | {res['scanned_count']} scanned, {res['alerts_emitted_count']} alerts)"
+        )
+    )
+    t.add_column("Symbol", style="cyan")
+    t.add_column("Mkt/TF")
+    t.add_column("Mode")
+    t.add_column("Close", justify="right")
+    t.add_column("Regime/PSI")
+    t.add_column("Score", justify="right")
+    t.add_column("Meta P(win)", justify="right")
+    t.add_column("EqRisk Cap", justify="right")
+    t.add_column("Eff Dim", justify="right")
+    t.add_column("Direction", style="bold")
+
+    for p in res["packets"]:
+        cap_str = f"{p['equal_risk_cap']:.1%}" if p.get("equal_risk_cap") is not None else "N/A"
+        eff_str = f"{p['orthogonality']['effective_independent_factors']}/{p['orthogonality']['n_active_factors']}"
+        dir_style = (
+            "[green]LONG_BIAS[/green]"
+            if p["direction"] == "LONG_BIAS"
+            else ("[red]RISK_OFF[/red]" if p["direction"] == "RISK_OFF_OR_SHORT" else "NEUTRAL")
+        )
+        t.add_row(
+            f"{p['symbol']} ({p.get('name', '')})",
+            f"{p['market']}/{p['timeframe']}",
+            p["game_mode"],
+            f"{p['entry_close']:.2f}",
+            f"{p['regime']}/{p['psi_light']}",
+            f"{p['composite_score']:+.2f}",
+            f"{p['meta_prob']:.1%}",
+            cap_str,
+            eff_str,
+            dir_style,
+        )
+    console.print(t)
+
+    if res["skipped"]:
+        console.print(f"[yellow]跳过标的:[/yellow] {res['skipped']}")
+    for p in res["packets"]:
+        if p["should_alert"]:
+            console.print(
+                Panel(
+                    rich_escape(format_decision_packet_text(p)),
+                    title=f"🔔 Actionable Alert · {p['symbol']}",
+                    border_style="yellow",
+                )
+            )
+    console.print(
+        f"[dim]DuckDB Feature Store: {res['db_path']} | "
+        f"已结算历史信号: {res['settlement']['newly_settled']} 条[/dim]"
+    )
+    return 0
+
+
+def cmd_ic_report(args: argparse.Namespace) -> int:
+    db_path = (
+        Path(args.db).expanduser().resolve()
+        if args.db
+        else DEFAULT_CASES_DIR.parent / ".omnirisk" / "features.duckdb"
+    )
+    if not db_path.exists():
+        console.print(f"[yellow]Feature store not found yet:[/yellow] {db_path}")
+        return 0
+
+    store = DuckDBFeatureStore(db_path)
+    try:
+        settle = settle_pending_signals(store)
+        rep = compute_factor_ic_report(store, horizon_bars=args.horizon, min_samples=args.min_samples)
+    finally:
+        store.close()
+
+    console.print(
+        f"[bold]Live Factor IC Telemetry[/bold] (horizon={args.horizon} bars | "
+        f"settled={rep['n_settled_signals']} | newly_settled={settle['newly_settled']} | "
+        f"composite_IC={rep['composite_rank_ic']} | meta_Brier={rep['meta_brier_score']})"
+    )
+    if not rep["factors"]:
+        console.print(f"[dim]{rep.get('message', 'No settled factors yet.')}[/dim]")
+        return 0
+
+    t = Table(title="📉 Factor Rolling Rank IC & Decay Status")
+    t.add_column("Factor", style="cyan")
+    t.add_column("Category")
+    t.add_column("Samples", justify="right")
+    t.add_column("Rank IC", justify="right")
+    t.add_column("Eff IC", justify="right")
+    t.add_column("ICIR", justify="right")
+    t.add_column("Hit Rate", justify="right")
+    t.add_column("Status", style="bold")
+    for f in rep["factors"]:
+        t.add_row(
+            f["factor_name"],
+            f["category"],
+            str(f["n_samples"]),
+            "N/A" if f["rank_ic"] is None else f"{f['rank_ic']:+.4f}",
+            "N/A" if f["effective_ic"] is None else f"{f['effective_ic']:+.4f}",
+            "N/A" if f["icir"] is None else f"{f['icir']:+.2f}",
+            "N/A" if f["hit_rate"] is None else f"{f['hit_rate']:.1%}",
+            f["status"],
+        )
+    console.print(t)
+    return 0
+
+
+def cmd_watch(args: argparse.Namespace) -> int:
+    console.print(
+        f"[green]📡 Starting OmniRisk Dual-Frequency Monitor[/green] "
+        f"(interval={args.interval}s, offline_demo={args.offline_demo})"
+    )
+    run_watch_loop(
+        config_path=args.config,
+        interval_seconds=args.interval,
+        offline_demo=args.offline_demo,
+        max_cycles=args.max_cycles,
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="omnirisk", description="OmniRisk Decision Control CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -335,6 +492,31 @@ def build_parser() -> argparse.ArgumentParser:
     p_bt.add_argument("--days", type=int, default=900)
     p_bt.add_argument("--seed", type=int, default=7)
     p_bt.set_defaults(func=cmd_backtest_demo)
+
+    p_fac = sub.add_parser("factors", help="List all registered strictly causal orthogonal factors")
+    p_fac.add_argument("--market", default=None, choices=["CN", "US", "CRYPTO"])
+    p_fac.set_defaults(func=cmd_factors)
+
+    p_scan = sub.add_parser("scan-once", help="Run one dual-frequency 3-market multi-factor scan")
+    p_scan.add_argument("--config", default=None, help="Path to watchlist.yaml")
+    p_scan.add_argument("--offline-demo", action="store_true", help="Use deterministic synthetic 3-market dataset")
+    p_scan.add_argument("--market-hours", action="store_true", help="Skip markets outside trading hours")
+    p_scan.add_argument("--no-notify", action="store_true", help="Disable webhook notifications")
+    p_scan.add_argument("--db", default=None, help="Override DuckDB feature store path")
+    p_scan.set_defaults(func=cmd_scan_once)
+
+    p_ic = sub.add_parser("ic-report", help="Settle past signals and display Live Factor IC & Decay telemetry")
+    p_ic.add_argument("--db", default=None, help="DuckDB feature store path")
+    p_ic.add_argument("--horizon", type=int, default=5, help="Settlement horizon in bars (default 5)")
+    p_ic.add_argument("--min-samples", type=int, default=10)
+    p_ic.set_defaults(func=cmd_ic_report)
+
+    p_watch = sub.add_parser("watch", help="Run continuous dual-frequency 3-market monitoring daemon")
+    p_watch.add_argument("--config", default=None, help="Path to watchlist.yaml")
+    p_watch.add_argument("--interval", type=int, default=300, help="Poll interval in seconds (default 300)")
+    p_watch.add_argument("--offline-demo", action="store_true")
+    p_watch.add_argument("--max-cycles", type=int, default=None, help="Stop after N cycles (useful for testing)")
+    p_watch.set_defaults(func=cmd_watch)
 
     p_mcp = sub.add_parser("mcp", help="Run OmniRisk MCP server over stdio")
 

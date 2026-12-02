@@ -73,3 +73,15 @@ description: >-
 
 1. 调 `get_blind_case_dossier(case_id)` 仅展示匿名 $T_0$ 情境，**严禁剧透大师、公司真名和结局**；
 2. 等用户写下游戏模式判断、方向、主观胜率与证伪条件后，再调 `reveal_blind_case_outcome(case_id)` 揭晓未来与检查点。
+
+---
+
+## 流程 E：WorkBuddy 定时多因子量化监控与因子 IC 巡检
+
+当用户通过 **WorkBuddy 定时任务** 或手动指令让你「执行一次三市场多因子巡检」「跑监控雷达」或「查因子 IC 有没有衰减」时：
+
+1. **一次工具调用扫完全池**：直接调 `run_watchlist_monitor_scan(respect_market_hours=..., send_notifications=True)`（自动扫 `config/watchlist.yaml` 里的 A股/美股/Crypto 标的，算 14 个严格因果正交因子、Walk-Forward 元标签胜率、等风险仓位上限、更新 DuckDB、结算历史信号，并按 `~/.omnirisk/notify.env` 自动推钉钉/飞书）；
+2. **智能分级汇报（省 Token 不废话）**：
+   - 若 `radar` 中**无任何标的 `should_alert == true` 且无 `position_alerts`**：输出一张简洁的三市场多因子雷达总表（标的、价格、三态/PSI、综合得分、元标签胜率、等风险上限、前 2 驱动因子）即可结束；
+   - 若有标的触发 `should_alert == true` 或 `position_alerts`（如跌破证伪红线 / 止损位 / 多因子共振）：对该标的立即补充调 `query_case_graph(game_mode=...)` 及宿主财经新闻/公告连接器，解释触发原因、给出同模式正反案例提醒与 3 条证伪检查点；
+3. **定期体检因子衰减**：每周或盘后调 `get_factor_ic_telemetry(horizon_bars=5)` 汇报各因子的滚动 Spearman Rank IC、ICIR、衰减状态（`HEALTHY / WATCH / DECAYED`）及元标签 Brier 分。

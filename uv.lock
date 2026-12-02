@@ -1058,6 +1058,8 @@ name = "omnirisk"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "duckdb" },
+    { name = "httpx" },
     { name = "mcp" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -1076,8 +1078,6 @@ dev = [
 market-data = [
     { name = "akshare", version = "1.20.39", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11.5'" },
     { name = "akshare", version = "1.20.70", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11.5'" },
-    { name = "duckdb" },
-    { name = "httpx" },
     { name = "plotly" },
     { name = "yfinance" },
 ]
@@ -1085,8 +1085,8 @@ market-data = [
 [package.metadata]
 requires-dist = [
     { name = "akshare", marker = "extra == 'market-data'", specifier = ">=1.14.0" },
-    { name = "duckdb", marker = "extra == 'market-data'", specifier = ">=1.1.0" },
-    { name = "httpx", marker = "extra == 'market-data'", specifier = ">=0.27.0" },
+    { name = "duckdb", specifier = ">=1.1.0" },
+    { name = "httpx", specifier = ">=0.27.0" },
     { name = "mcp", specifier = ">=1.2.0" },
     { name = "numpy", specifier = ">=1.26.0" },
     { name = "pandas", specifier = ">=2.2.0" },

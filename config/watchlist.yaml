@@ -1,0 +1,116 @@
+# OmniRisk 跨三市场多因子量化监控配置模板（CN / US / CRYPTO）
+# 运行单次扫描: uv run omnirisk scan-once --config config/watchlist.yaml
+# 启动盘中守护: uv run omnirisk watch --config config/watchlist.yaml
+
+db_path: .omnirisk/features.duckdb
+
+risk_budget:
+  max_portfolio_tail_loss_pct: 0.02    # 单笔 20 日 P10 最差情景最多容忍占总组合 2% 亏损
+  default_stop_loss_pct: -0.15
+  alert_composite_threshold: 1.25      # 状态条件化综合因子得分绝对值触发阈值
+  alert_meta_prob_threshold: 0.56      # 元标签校准胜率门槛（低于此值过滤为噪音）
+  cooldown_minutes: 60                 # 同标的同信号最小推送冷却时间（防刷屏）
+
+# 通知通道（留空环境变量则仅输出到终端与本地 DuckDB，绝不在配置中写明文密钥）
+notifiers:
+  dingtalk_webhook_env: OMNIRISK_DINGTALK_WEBHOOK
+  dingtalk_secret_env: OMNIRISK_DINGTALK_SECRET   # 选填：钉钉机器人开启「加签」时填 SEC...；用关键词「OmniRisk」可留空
+  feishu_webhook_env: OMNIRISK_FEISHU_WEBHOOK
+  wecom_webhook_env: OMNIRISK_WECOM_WEBHOOK
+  telegram_bot_token_env: OMNIRISK_TELEGRAM_TOKEN
+  telegram_chat_id_env: OMNIRISK_TELEGRAM_CHAT_ID
+
+# 市场基准与跨市场领先因子参考
+benchmarks:
+  CN:
+    symbol: sh000300
+    name: 沪深300指数
+  US:
+    symbol: QQQ
+    name: 纳斯达克100 ETF
+  CRYPTO:
+    symbol: BTCUSDT
+    name: 比特币永续/现货基准
+
+# 宏观与个股强事件日历（临近窗口自动触发事件风险标旗，防财报/议息跳空）
+events:
+  - name: 美联储 FOMC 议息会议
+    date: "2026-12-16"
+    markets: ["US", "CRYPTO", "CN"]
+    warn_days_before: 2
+  - name: A股年报业绩预告窗口
+    date: "2027-01-31"
+    markets: ["CN"]
+    warn_days_before: 10
+
+# 监控标的池（可自由增删；支持持仓成本与自定义证伪价位）
+watchlist:
+  - symbol: "510300.SH"
+    feed_symbol: "sh510300"
+    name: 沪深300 ETF
+    market: CN
+    game_mode: deep_value
+    timeframe: "15m"
+    stop_loss_pct: -0.10
+    position_cost: null
+    falsification_price: null
+
+  - symbol: "002050.SZ"
+    feed_symbol: "sz002050"
+    name: 三花智控
+    market: CN
+    game_mode: growth_momentum
+    timeframe: "15m"
+    stop_loss_pct: -0.15
+    position_cost: null
+    falsification_price: 24.42
+
+  - symbol: "300308.SZ"
+    feed_symbol: "sz300308"
+    name: 中际旭创
+    market: CN
+    game_mode: growth_momentum
+    timeframe: "15m"
+    stop_loss_pct: -0.15
+    position_cost: null
+    falsification_price: null
+
+  - symbol: "NVDA"
+    feed_symbol: "NVDA"
+    name: 英伟达
+    market: US
+    game_mode: growth_momentum
+    timeframe: "15m"
+    stop_loss_pct: -0.15
+    position_cost: null
+    falsification_price: null
+
+  - symbol: "QQQ"
+    feed_symbol: "QQQ"
+    name: 纳斯达克100 ETF
+    market: US
+    game_mode: trend_swing
+    timeframe: "15m"
+    stop_loss_pct: -0.10
+    position_cost: null
+    falsification_price: null
+
+  - symbol: "BTCUSDT"
+    feed_symbol: "BTCUSDT"
+    name: 比特币
+    market: CRYPTO
+    game_mode: trend_swing
+    timeframe: "15m"
+    stop_loss_pct: -0.15
+    position_cost: null
+    falsification_price: null
+
+  - symbol: "ETHUSDT"
+    feed_symbol: "ETHUSDT"
+    name: 以太坊
+    market: CRYPTO
+    game_mode: growth_momentum
+    timeframe: "15m"
+    stop_loss_pct: -0.15
+    position_cost: null
+    falsification_price: null
