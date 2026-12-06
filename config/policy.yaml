@@ -1,0 +1,40 @@
+# OmniRisk v1.0 个人金融 Harness 硬门禁策略（代码级强制执行，非口头 Prompt 建议）
+# 任何提交至 T0 账本的决策草案必须先经过 policy_gate.py 校验；
+# 触发 HARD_BLOCK 时，必须补齐证据/缩仓，或显式签署 override_ack=True + override_rationale 留痕担责。
+
+strictness: strict  # strict (推荐: HARD_BLOCK 拦截) | advisory (仅记录警告不拦截)
+
+sizing:
+  max_single_asset_weight: 0.20          # 单一标的绝对上限 20%（防芒格 1973/阿里式集中度失控）
+  max_portfolio_gross_exposure: 1.00     # 组合总暴露硬顶 100%（零隐性融资杠杆）
+  mode_cap_multipliers:
+    deep_value: 1.25                     # 深价值允许略宽于等风险上限，但仍受单票 20% 硬顶约束
+    growth_momentum: 1.00                # 景气成长严守等风险上限
+    trend_swing: 1.00
+    tail_option: 0.50                    # 尾部期权必须严格控制在“归零无伤”小预算内
+  psi_red_cap_multiplier: 0.50           # PSI 红灯或跨市场压力相关性跳变时，仓位上限自动折半
+  stress_corr_jump_sigma: 2.00
+
+rigor:
+  min_falsification_conditions: 2        # BUY/HOLD 至少 2 条（推荐 3 条）具体可检验的证伪条件
+  min_condition_length: 8                # 拒绝敷衍短句（如“跌破就卖”）
+  vague_condition_patterns:
+    - "基本面变差"
+    - "走势不好"
+    - "跌破就卖"
+    - "看情况"
+    - "感觉不对"
+  require_primary_or_verified_on_buy: true  # BUY 时禁止全凭 unverified 传闻/研报下单
+
+events:
+  warn_within_days: 3                    # 距财报/FOMC/解禁 <= 3 天触发强事件提醒
+
+compliance:
+  prohibited_advisory_phrases:
+    - "强烈推荐"
+    - "建议买入"
+    - "建议卖出"
+    - "必涨"
+    - "目标价"
+    - "保本"
+    - "稳赚"

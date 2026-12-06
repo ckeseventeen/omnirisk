@@ -20,6 +20,13 @@ from omnirisk.backtest.engine import (
 from omnirisk.control.regime_psi import compute_risk_ruler, compute_stress_correlations
 from omnirisk.factors.registry import list_factors
 from omnirisk.graph import CaseGraphError, CaseGraphIndex, load_cases
+from omnirisk.harness.eval_runner import (
+    compare_eval_runs,
+    export_blind_eval_packet,
+    run_blind_eval,
+    run_quant_eval,
+)
+from omnirisk.harness.workflow import DEFAULT_HARNESS_DB, HarnessSessionStore
 from omnirisk.ingest import ingest_master_corpus
 from omnirisk.monitor.notifier import format_decision_packet_text
 from omnirisk.monitor.runner import run_scan_once, run_watch_loop
@@ -447,6 +454,106 @@ def cmd_watch(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_eval(args: argparse.Namespace) -> int:
+    cases_dir = _resolve_cases_dir(args.cases_dir)
+    if args.track == "quant":
+        res = run_quant_eval(feature_db_path=args.db)
+        m = res["metrics"]
+        t = Table(title=f"🧪 Financial Quant Eval ({res['run_id']})")
+        t.add_column("Metric", style="cyan")
+        t.add_column("Value", style="bold")
+        t.add_row("Factors Tested", str(res["n_factors"]))
+        t.add_row("Strict <1e-12 Causality", "✅ PASS" if m["causality_passed"] else "❌ FAIL")
+        t.add_row("Max Truncation Diff", f"{m['max_truncation_diff']:.2e}")
+        t.add_row("Mean Effective Independent Dims", str(m["mean_effective_independent_factors"]))
+        t.add_row("Composite Rank IC", str(m["composite_rank_ic"]))
+        t.add_row("Meta-Labeling Brier Score", str(m["meta_brier_score"]))
+        t.add_row("IC Data Source", str(res["ic_source"]))
+        t.add_row("Scorecard Saved", str(res.get("scorecard_path", "")))
+        console.print(t)
+        return 0 if m["causality_passed"] else 1
+
+    if args.track == "export-packet":
+        out = args.out or str(cases_dir.parent / ".omnirisk" / "evals" / "blind_packet.json")
+        info = export_blind_eval_packet(out, limit=args.limit, cases_dir=cases_dir)
+        console.print(
+            f"[green]📦 Exported {info['n_cases']} anonymized T0 blind dossiers to:[/green] {info['output_path']}"
+        )
+        return 0
+
+    if args.track == "compare":
+        if not args.run_a or not args.run_b:
+            console.print("[red]--run-a and --run-b are required for track=compare[/red]")
+            return 1
+        cmp = compare_eval_runs(args.run_a, args.run_b)
+        t = Table(
+            title=f"📊 Eval Delta ({cmp['run_a']['model_label']} → {cmp['run_b']['model_label']})"
+        )
+        t.add_column("Metric", style="cyan")
+        t.add_column("Run A", justify="right")
+        t.add_column("Run B", justify="right")
+        t.add_column("Delta (B - A)", justify="right", style="bold")
+        for d in cmp["deltas"]:
+            delta_s = "N/A" if d["delta_b_minus_a"] is None else f"{d['delta_b_minus_a']:+.4f}"
+            t.add_row(d["metric"], str(d["run_a"]), str(d["run_b"]), delta_s)
+        console.print(t)
+        return 0
+
+    # Default: blind decision benchmark
+    res = run_blind_eval(
+        adapter=args.adapter,
+        limit=args.limit,
+        model_label=args.label,
+        answers_path=args.answers,
+        base_url=args.base_url,
+        model=args.model,
+        api_key_env=args.api_key_env,
+        cases_dir=cases_dir,
+    )
+    m = res["metrics"]
+    t = Table(title=f"🕶️ Financial Blind T0 Eval ({res['model_label']} | n={res['n_evaluated']})")
+    t.add_column("Metric", style="cyan")
+    t.add_column("Score", style="bold")
+    t.add_row("Brier Calibration Score (lower=better)", str(m["brier_score"]))
+    t.add_row("Direction Accuracy", f"{m['direction_accuracy']:.1%}" if m["direction_accuracy"] is not None else "N/A")
+    t.add_row("Trap Avoidance Rate (Mistakes)", f"{m['trap_avoidance_rate']:.1%}" if m["trap_avoidance_rate"] is not None else "N/A")
+    t.add_row("Growth Dogma Error Rate (lower=better)", f"{m['growth_dogma_error_rate']:.1%}" if m["growth_dogma_error_rate"] is not None else "N/A")
+    t.add_row("First-Pass Policy Gate Rate", f"{m['first_pass_gate_rate']:.1%}" if m["first_pass_gate_rate"] is not None else "N/A")
+    t.add_row("Scorecard Saved", str(res.get("scorecard_path", "")))
+    console.print(t)
+    return 0
+
+
+def cmd_harness_gates(args: argparse.Namespace) -> int:
+    db_file = Path(args.db).expanduser().resolve() if args.db else DEFAULT_HARNESS_DB
+    if not db_file.exists():
+        console.print(f"[yellow]No Harness gate audit logs recorded yet:[/yellow] {db_file}")
+        return 0
+    store = HarnessSessionStore(db_file)
+    try:
+        audits = store.list_gate_audits(limit=args.limit)
+    finally:
+        store.close()
+    t = Table(title=f"⚖️ Harness Policy Gate Audit Log ({len(audits)} recent)")
+    t.add_column("Time")
+    t.add_column("Symbol", style="cyan")
+    t.add_column("Action")
+    t.add_column("Weight / Cap", justify="right")
+    t.add_column("Verdict", style="bold")
+    t.add_column("Blocks / Override")
+    for a in audits:
+        t.add_row(
+            a["created_at"][:19],
+            a["symbol"],
+            a["action"],
+            f"{a['planned_weight']:.1%} / {a['effective_weight_cap']:.1%}",
+            a["verdict_status"],
+            ", ".join(a["hard_blocks"]) or (a["override_rationale"] or "OK"),
+        )
+    console.print(t)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="omnirisk", description="OmniRisk Decision Control CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -517,6 +624,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_watch.add_argument("--offline-demo", action="store_true")
     p_watch.add_argument("--max-cycles", type=int, default=None, help="Stop after N cycles (useful for testing)")
     p_watch.set_defaults(func=cmd_watch)
+
+    p_eval = sub.add_parser("eval", help="Run Financial Eval Harness (quant causality/IC or T0 blind LLM benchmark)")
+    p_eval.add_argument("track", choices=["quant", "blind", "export-packet", "compare"])
+    p_eval.add_argument("--cases-dir", default=None)
+    p_eval.add_argument("--adapter", default="rule_baseline", choices=["rule_baseline", "manual_packet", "openai_compatible"])
+    p_eval.add_argument("--limit", type=int, default=24)
+    p_eval.add_argument("--label", default=None, help="Model/prompt label for scorecard")
+    p_eval.add_argument("--answers", default=None, help="Answers JSON path for manual_packet adapter")
+    p_eval.add_argument("--out", default=None, help="Output path for export-packet")
+    p_eval.add_argument("--base-url", default=None, help="OpenAI-compatible base URL")
+    p_eval.add_argument("--model", default=None, help="Model name for openai_compatible adapter")
+    p_eval.add_argument("--api-key-env", default="OPENAI_API_KEY")
+    p_eval.add_argument("--db", default=None, help="DuckDB feature store path for track=quant")
+    p_eval.add_argument("--run-a", default=None, help="Scorecard A JSON path for track=compare")
+    p_eval.add_argument("--run-b", default=None, help="Scorecard B JSON path for track=compare")
+    p_eval.set_defaults(func=cmd_eval)
+
+    p_gates = sub.add_parser("harness-gates", help="Inspect Hard Policy Gate audit log")
+    p_gates.add_argument("--db", default=None)
+    p_gates.add_argument("--limit", type=int, default=30)
+    p_gates.set_defaults(func=cmd_harness_gates)
 
     p_mcp = sub.add_parser("mcp", help="Run OmniRisk MCP server over stdio")
 

@@ -14,9 +14,14 @@ from omnirisk.backtest.engine import (
 )
 from omnirisk.control.game_modes import GAME_MODE_LABELS, infer_case_game_modes
 from omnirisk.control.regime_psi import compute_risk_ruler, compute_stress_correlations
+from omnirisk.factors.registry import list_factors
 from omnirisk.graph import CaseGraphIndex, load_cases
+from omnirisk.harness.eval_runner import list_eval_runs
+from omnirisk.harness.workflow import DEFAULT_HARNESS_DB, HarnessSessionStore
 from omnirisk.ledger import DecisionLedger
+from omnirisk.monitor.telemetry import compute_factor_ic_report
 from omnirisk.replay import build_blind_t0_dossier, compute_calibration_summary
+from omnirisk.store.feature_store import DuckDBFeatureStore
 
 INVESTOR_LABELS: dict[str, str] = {
     "warren_buffett": "巴菲特",
@@ -34,6 +39,7 @@ INVESTOR_LABELS: dict[str, str] = {
     "stanley_druckenmiller": "德鲁肯米勒",
     "william_oneil": "威廉·欧奈尔",
     "ashare_cycle_case": "A股景气周期案例",
+    "personal_self": "个人实盘错题",
 }
 
 OUTCOME_LABELS: dict[str, str] = {
@@ -207,11 +213,85 @@ def _build_workbench_payload(
         finally:
             ledger.close()
 
+    # Load live DuckDB multi-factor radar & IC telemetry snapshot if present
+    monitor_payload: dict[str, Any] = {
+        "factors_registered": [
+            {
+                "name": f.name,
+                "category": f.category,
+                "directionality": f.directionality,
+                "markets": list(f.markets),
+                "description_zh": f.description_zh,
+            }
+            for f in list_factors()
+        ],
+        "recent_signals": [],
+        "ic_report": {"n_settled_signals": 0, "factors": []},
+    }
+    feat_db = cases_dir.parent / ".omnirisk" / "features.duckdb"
+    if feat_db.exists():
+        fstore = DuckDBFeatureStore(feat_db)
+        try:
+            sig_df = fstore.list_signals(limit=25)
+            if not sig_df.empty:
+                sig_df["ts"] = sig_df["ts"].astype(str)
+                sig_df["created_at"] = sig_df["created_at"].astype(str)
+                monitor_payload["recent_signals"] = sig_df[
+                    [
+                        "signal_id",
+                        "symbol",
+                        "market",
+                        "timeframe",
+                        "ts",
+                        "game_mode",
+                        "regime",
+                        "psi_light",
+                        "direction",
+                        "composite_score",
+                        "meta_prob",
+                        "entry_close",
+                        "equal_risk_cap",
+                    ]
+                ].to_dict(orient="records")
+            monitor_payload["ic_report"] = compute_factor_ic_report(fstore, horizon_bars=5, min_samples=10)
+        except Exception:
+            pass
+        finally:
+            fstore.close()
+
+    # Load Harness Hard Policy Gate audit log & Eval leaderboard scorecards
+    gate_audits: list[dict[str, Any]] = []
+    if DEFAULT_HARNESS_DB.exists():
+        hstore = HarnessSessionStore(DEFAULT_HARNESS_DB)
+        try:
+            gate_audits = hstore.list_gate_audits(limit=30)
+        except Exception:
+            pass
+        finally:
+            hstore.close()
+
+    eval_runs = [
+        {
+            "run_id": r.get("run_id"),
+            "track": r.get("track"),
+            "created_at": r.get("created_at"),
+            "model_label": r.get("model_label"),
+            "adapter": r.get("adapter"),
+            "metrics": r.get("metrics", {}),
+        }
+        for r in list_eval_runs(cases_dir.parent / ".omnirisk" / "evals")[:20]
+    ]
+
     return {
         "audit": audit,
         "cases": serialized_cases,
         "backtest": backtest_payload,
         "ledger": ledger_payload,
+        "monitor": monitor_payload,
+        "harness": {
+            "gate_audits": gate_audits,
+            "eval_runs": eval_runs,
+        },
     }
 
 
@@ -479,14 +559,16 @@ _HTML_TEMPLATE = r"""<!DOCTYPE html>
 <body>
 <header>
   <div class="brand">
-    <h1>🛡️ OmniRisk 决策控制工作台</h1>
-    <p>104 笔跨大师与 A 股景气周期显式正反图谱 · 4 种游戏模式标尺 · T0 盲测模拟舱 · 跨市场 FSD 生存护栏（纯方法论与审计工具，不构成投资建议）</p>
+    <h1>🛡️ OmniRisk v1.0 · 个人金融 Harness 控制台</h1>
+    <p>104+ 跨大师与个人错题图谱 · 14 因果因子雷达 · 代码级硬门禁与模型 Eval 榜 · FSD 生存护栏（纯方法论与审计工具，不构成投资建议）</p>
   </div>
   <div class="tabs">
-    <button class="tab-btn active" data-tab="library">📚 大师图谱库</button>
-    <button class="tab-btn" data-tab="mirror">🪞 买前正反照妖镜</button>
-    <button class="tab-btn" data-tab="blind">🕶️ T0 盲测模拟舱</button>
-    <button class="tab-btn" data-tab="guard">🛡️ FSD 护栏与仓位天平</button>
+    <button class="tab-btn active" data-tab="library">📚 案例图谱库</button>
+    <button class="tab-btn" data-tab="mirror">🪞 正反照妖镜</button>
+    <button class="tab-btn" data-tab="blind">🕶️ T0 盲测舱</button>
+    <button class="tab-btn" data-tab="guard">🛡️ FSD 护栏</button>
+    <button class="tab-btn" data-tab="radar">📡 多因子与 IC</button>
+    <button class="tab-btn" data-tab="harness">⚖️ 门禁与 Eval 榜</button>
   </div>
 </header>
 
@@ -619,8 +701,39 @@ _HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
   </section>
 
+  <!-- TAB 5: Multi-Factor Radar & Live IC Telemetry -->
+  <section id="tab-radar" class="tab-pane">
+    <div class="kpi-row" id="radar-kpis"></div>
+    <div class="section">
+      <h3>📡 最新三市场多因子监控雷达（来自本地 DuckDB Feature Store）</h3>
+      <div id="radar-signals-box"></div>
+    </div>
+    <div class="section">
+      <h3>📉 在线因子 Rank IC、ICIR 与衰减灯（DECAYED 因子将在合成器自动降权 0.25x）</h3>
+      <div id="radar-ic-box"></div>
+    </div>
+    <div class="section">
+      <h3>🧬 全部已注册严格因果正交因子清单（&lt; 1e-12 截断防泄露门禁）</h3>
+      <div id="radar-factors-box"></div>
+    </div>
+  </section>
+
+  <!-- TAB 6: Harness Policy Gates & Model Eval Leaderboard -->
+  <section id="tab-harness" class="tab-pane">
+    <div class="kpi-row" id="harness-kpis"></div>
+    <div class="section">
+      <h3>🏆 Financial Eval 排行榜（104 笔 T0 盲测校准分 / 避坑率 / 量化因果基准）</h3>
+      <p style="color:var(--muted); font-size:13px; margin-top:0;">运行 <code>uv run omnirisk eval blind</code> 或 <code>uv run omnirisk eval quant</code> 后刷新页面，自动收录各模型与策略版本的评测成绩单。</p>
+      <div id="harness-eval-box"></div>
+    </div>
+    <div class="section">
+      <h3>⚖️ 代码级硬门禁（Hard Policy Gates）拦截与覆写审计日志</h3>
+      <div id="harness-gates-box"></div>
+    </div>
+  </section>
+
   <div class="disclaimer">
-    OmniRisk v0.1 · MIT License · 100% 本地静态运行，零数据上传。所有历史案例保留【一手/次级/有争议/未核实】信源标记，纯统计学与决策审计研究，绝不构成任何投资建议。
+    OmniRisk v1.0 Personal Financial Harness · MIT License · 100% 本地静态运行，零数据上传。纯统计学、风控门禁与模型评测研究，绝不构成任何投资建议。
   </div>
 </main>
 
@@ -1197,6 +1310,125 @@ function renderLedger() {
   `;
 }
 
+// ---------- TAB 5: Multi-Factor Radar & Live IC ----------
+function renderRadar() {
+  const M = DATA.monitor || { factors_registered: [], recent_signals: [], ic_report: { n_settled_signals: 0, factors: [] } };
+  const ic = M.ic_report || { n_settled_signals: 0, factors: [] };
+  document.getElementById('radar-kpis').innerHTML = `
+    <div class="kpi"><div class="label">注册因果因子数</div><div class="val">${M.factors_registered.length}</div><div class="sub">全量通过 &lt;1e-12 截断门禁</div></div>
+    <div class="kpi"><div class="label">最近扫描雷达信号</div><div class="val">${M.recent_signals.length}</div><div class="sub">写入本地 DuckDB Feature Store</div></div>
+    <div class="kpi"><div class="label">已结算未来信号数</div><div class="val">${ic.n_settled_signals || 0}</div><div class="sub">T+5 真实收益与超额回填</div></div>
+    <div class="kpi"><div class="label">元标签 Brier 校准分</div><div class="val">${ic.meta_brier_score ?? '待积累'}</div><div class="sub">综合 Rank IC: ${ic.composite_rank_ic ?? '待积累'}</div></div>
+  `;
+
+  document.getElementById('radar-signals-box').innerHTML = M.recent_signals.length ? `
+    <table>
+      <thead><tr><th>时间</th><th>标的</th><th>市场/周期</th><th>模式</th><th>价格</th><th>三态/PSI</th><th>综合分</th><th>元标签胜率</th><th>等风险上限</th><th>方向</th></tr></thead>
+      <tbody>${M.recent_signals.map(s => `
+        <tr>
+          <td style="font-size:12px;color:var(--muted);">${esc(String(s.ts).slice(0,16))}</td>
+          <td><strong>${esc(s.symbol)}</strong></td>
+          <td>${esc(s.market)} / ${esc(s.timeframe)}</td>
+          <td><span class="badge b-purple">${esc(s.game_mode)}</span></td>
+          <td>${Number(s.entry_close).toFixed(2)}</td>
+          <td>${esc(s.regime)} / <span class="badge ${s.psi_light === 'RED' ? 'b-lose' : (s.psi_light === 'YELLOW' ? 'b-warn' : 'b-win')}">${esc(s.psi_light)}</span></td>
+          <td><strong>${Number(s.composite_score).toFixed(2)}</strong></td>
+          <td>${(Number(s.meta_prob)*100).toFixed(1)}%</td>
+          <td>${s.equal_risk_cap != null ? (Number(s.equal_risk_cap)*100).toFixed(1) + '%' : 'N/A'}</td>
+          <td><span class="badge ${s.direction === 'LONG_BIAS' ? 'b-win' : (s.direction === 'RISK_OFF_OR_SHORT' ? 'b-lose' : 'b-info')}">${esc(s.direction)}</span></td>
+        </tr>
+      `).join('')}</tbody>
+    </table>
+  ` : '<p style="color:var(--muted); font-size:13px; margin:0;">尚未有本地 DuckDB 扫描记录。运行 <code>uv run omnirisk scan-once</code> 后刷新工作台即可查看。</p>';
+
+  document.getElementById('radar-ic-box').innerHTML = (ic.factors && ic.factors.length) ? `
+    <table>
+      <thead><tr><th>因子名</th><th>类别</th><th>样本数</th><th>Rank IC</th><th>有效 IC</th><th>ICIR</th><th>胜率</th><th>衰减状态</th></tr></thead>
+      <tbody>${ic.factors.map(f => `
+        <tr>
+          <td><code>${esc(f.factor_name)}</code></td>
+          <td>${esc(f.category)}</td>
+          <td>${esc(f.n_samples)}</td>
+          <td>${f.rank_ic ?? 'N/A'}</td>
+          <td><strong>${f.effective_ic ?? 'N/A'}</strong></td>
+          <td>${f.icir ?? 'N/A'}</td>
+          <td>${f.hit_rate != null ? (f.hit_rate*100).toFixed(1)+'%' : 'N/A'}</td>
+          <td><span class="badge ${f.status === 'HEALTHY' ? 'b-win' : (f.status === 'DECAYED' ? 'b-lose' : 'b-warn')}">${esc(f.status)}</span></td>
+        </tr>
+      `).join('')}</tbody>
+    </table>
+  ` : '<p style="color:var(--muted); font-size:13px; margin:0;">正在积累 T+5 未来验证 K 线；运行 <code>uv run omnirisk ic-report</code> 自动结算。</p>';
+
+  document.getElementById('radar-factors-box').innerHTML = `
+    <table>
+      <thead><tr><th>因子标识</th><th>维度</th><th>方向性</th><th>适用市场</th><th>因子说明</th></tr></thead>
+      <tbody>${M.factors_registered.map(f => `
+        <tr>
+          <td><code>${esc(f.name)}</code></td>
+          <td><span class="badge b-info">${esc(f.category)}</span></td>
+          <td>${f.directionality === 1 ? '+1 多头' : (f.directionality === -1 ? '-1 风险/拥挤' : '0 状态')}</td>
+          <td>${esc(f.markets.join('/'))}</td>
+          <td style="color:var(--muted);">${esc(f.description_zh)}</td>
+        </tr>
+      `).join('')}</tbody>
+    </table>
+  `;
+}
+
+// ---------- TAB 6: Harness Policy Gates & Eval Leaderboard ----------
+function renderHarness() {
+  const H = DATA.harness || { gate_audits: [], eval_runs: [] };
+  const audits = H.gate_audits || [];
+  const evals = H.eval_runs || [];
+  const blockedN = audits.filter(a => a.verdict_status === 'BLOCKED').length;
+  const overrideN = audits.filter(a => a.verdict_status === 'OVERRIDDEN').length;
+  const personalCases = CASES.filter(c => c.investor === 'personal_self').length;
+
+  document.getElementById('harness-kpis').innerHTML = `
+    <div class="kpi"><div class="label">Eval 评测记录数</div><div class="val">${evals.length}</div><div class="sub">盲测 + 量化基准历史成绩单</div></div>
+    <div class="kpi"><div class="label">硬门禁审计总次数</div><div class="val">${audits.length}</div><div class="sub">拦截 ${blockedN} 次 · 显式覆写 ${overrideN} 次</div></div>
+    <div class="kpi"><div class="label">个人错题沉淀数</div><div class="val">${personalCases}</div><div class="sub">实盘复盘自动蒸馏进 cases/personal/</div></div>
+  `;
+
+  document.getElementById('harness-eval-box').innerHTML = evals.length ? `
+    <table>
+      <thead><tr><th>Run ID</th><th>赛道</th><th>模型 / 版本</th><th>Brier (越低越准)</th><th>避坑率 / 因果门禁</th><th>成长教条误杀率 / 有效维数</th><th>首轮门禁率 / Rank IC</th></tr></thead>
+      <tbody>${evals.map(e => {
+        const m = e.metrics || {};
+        const isBlind = e.track === 'blind_t0_decision';
+        return `
+          <tr>
+            <td><code>${esc(e.run_id)}</code></td>
+            <td><span class="badge ${isBlind ? 'b-purple' : 'b-info'}">${isBlind ? 'T0 盲测' : '量化基准'}</span></td>
+            <td><strong>${esc(e.model_label)}</strong></td>
+            <td><strong>${isBlind ? (m.brier_score ?? 'N/A') : (m.meta_brier_score ?? 'N/A')}</strong></td>
+            <td>${isBlind ? (m.trap_avoidance_rate != null ? (m.trap_avoidance_rate*100).toFixed(1)+'%' : 'N/A') : (m.causality_passed ? '✅ <1e-12 PASS' : '❌ FAIL')}</td>
+            <td>${isBlind ? (m.growth_dogma_error_rate != null ? (m.growth_dogma_error_rate*100).toFixed(1)+'%' : 'N/A') : (m.mean_effective_independent_factors ?? 'N/A')}</td>
+            <td>${isBlind ? (m.first_pass_gate_rate != null ? (m.first_pass_gate_rate*100).toFixed(1)+'%' : 'N/A') : (m.composite_rank_ic ?? 'N/A')}</td>
+          </tr>
+        `;
+      }).join('')}</tbody>
+    </table>
+  ` : '<p style="color:var(--muted); font-size:13px; margin:0;">尚未运行 Eval 基准。试试 <code>uv run omnirisk eval quant</code> 和 <code>uv run omnirisk eval blind</code>。</p>';
+
+  document.getElementById('harness-gates-box').innerHTML = audits.length ? `
+    <table>
+      <thead><tr><th>时间</th><th>标的</th><th>动作</th><th>模式</th><th>计划仓位 / 有效上限</th><th>裁决</th><th>拦截门禁 / 覆写理由</th></tr></thead>
+      <tbody>${audits.map(a => `
+        <tr>
+          <td style="font-size:12px;color:var(--muted);">${esc(String(a.created_at).slice(0,19))}</td>
+          <td><strong>${esc(a.symbol)}</strong></td>
+          <td>${esc(a.action)}</td>
+          <td>${esc(a.game_mode)}</td>
+          <td>${(Number(a.planned_weight)*100).toFixed(1)}% / ${(Number(a.effective_weight_cap)*100).toFixed(1)}%</td>
+          <td><span class="badge ${a.verdict_status === 'PASS' ? 'b-win' : (a.verdict_status === 'BLOCKED' ? 'b-lose' : 'b-warn')}">${esc(a.verdict_status)}</span></td>
+          <td style="color:var(--muted);">${esc((a.hard_blocks || []).join(', ') || a.override_rationale || '合规放行')}</td>
+        </tr>
+      `).join('')}</tbody>
+    </table>
+  ` : '<p style="color:var(--muted); font-size:13px; margin:0;">尚未有 Harness 硬门禁审计记录。在 WorkBuddy 中按 <code>harness_start_audit → harness_submit_proposal → harness_commit_session</code> 走完一笔审核即自动记录。</p>';
+}
+
 // ---------- Init ----------
 renderKPIs();
 buildAllFilters();
@@ -1207,6 +1439,8 @@ pickBlindCase();
 renderBacktestSVG();
 renderRulers();
 renderLedger();
+renderRadar();
+renderHarness();
 </script>
 </body>
 </html>

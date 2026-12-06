@@ -75,8 +75,17 @@ def compute_causal_regime(
     )
 
 
-def compute_psi(expected: np.ndarray, actual: np.ndarray, n_bins: int = 5) -> float:
-    """Compute Population Stability Index using bin edges derived ONLY from expected baseline."""
+def compute_psi(
+    expected: np.ndarray,
+    actual: np.ndarray,
+    n_bins: int = 5,
+    laplace_alpha: float = 0.5,
+) -> float:
+    """Compute Population Stability Index using bin edges from expected baseline with Jeffreys smoothing.
+
+    Jeffreys smoothing (`alpha=0.5`) prevents small-sample empty bins (e.g. N=20-30 days) from
+    exploding PSI via hard `1e-4` clipping while still flagging genuine distributional shifts.
+    """
     exp = expected[~np.isnan(expected)]
     act = actual[~np.isnan(actual)]
     if len(exp) < 30 or len(act) < 10:
@@ -93,12 +102,10 @@ def compute_psi(expected: np.ndarray, actual: np.ndarray, n_bins: int = 5) -> fl
 
     exp_counts, _ = np.histogram(exp, bins=edges)
     act_counts, _ = np.histogram(act, bins=edges)
+    k = len(exp_counts)
 
-    eps = 1e-4
-    exp_pct = np.clip(exp_counts / max(1, len(exp)), eps, None)
-    act_pct = np.clip(act_counts / max(1, len(act)), eps, None)
-    exp_pct /= np.sum(exp_pct)
-    act_pct /= np.sum(act_pct)
+    exp_pct = (exp_counts + laplace_alpha) / (len(exp) + k * laplace_alpha)
+    act_pct = (act_counts + laplace_alpha) / (len(act) + k * laplace_alpha)
 
     return float(np.sum((act_pct - exp_pct) * np.log(act_pct / exp_pct)))
 
@@ -106,7 +113,7 @@ def compute_psi(expected: np.ndarray, actual: np.ndarray, n_bins: int = 5) -> fl
 def compute_causal_psi_series(
     close: pd.Series,
     baseline_window: int = 200,
-    recent_window: int = 20,
+    recent_window: int = 30,
     n_bins: int = 5,
 ) -> pd.DataFrame:
     """Strictly causal rolling PSI series on daily returns (baseline=[t-B-R, t-R), recent=[t-R, t])."""

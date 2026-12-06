@@ -301,6 +301,10 @@ class CaseGraphIndex:
                     score *= 0.45
 
             if score > 0:
+                # Personal failure memory gets top recall priority so the user's OWN mistakes surface first
+                if case.investor == "personal_self":
+                    score += 6.0
+                    reasons.append("personal_failure_priority")
                 scored.append((score, reasons, case))
 
         scored.sort(key=lambda item: (-item[0], item[2].case_id))

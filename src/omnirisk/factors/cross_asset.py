@@ -13,16 +13,16 @@ from omnirisk.factors.registry import FactorContext, register_factor
     category="cross_asset",
     directionality=1,
     min_bars=30,
-    description_zh="剥离大盘 Beta 后的纯残差动量（滚动 OLS 剥离基准涨跌，一眼区分大盘跟风股与独立进攻真龙头）",
+    description_zh="剥离大盘 Beta 后的纯残差动量（滚动 OLS 剥离基准涨跌；若标的即基准或高度共线则自动退化为波动率标准化自身动量）",
 )
 def factor_residual_momentum(ctx: FactorContext) -> pd.Series:
     close = ctx.bars["close"].astype(float)
     r_i = np.log(close / close.shift(1))
+    self_vol = r_i.rolling(20, min_periods=10).std(ddof=0).clip(lower=1e-6)
+    self_mom = r_i.rolling(10, min_periods=5).sum() / (self_vol * np.sqrt(10.0))
 
     if ctx.benchmark_bars is None or ctx.benchmark_bars.empty:
-        # Fallback to volatility-scaled idiosyncratic momentum if benchmark unavailable
-        vol = r_i.rolling(20, min_periods=10).std(ddof=0).clip(lower=1e-6)
-        return r_i.rolling(10, min_periods=5).sum() / (vol * np.sqrt(10.0))
+        return self_mom
 
     b_close = ctx.benchmark_bars["close"].astype(float).reindex(ctx.bars.index, method="ffill")
     r_b = np.log(b_close / b_close.shift(1))
@@ -34,8 +34,14 @@ def factor_residual_momentum(ctx: FactorContext) -> pd.Series:
     alpha = (r_i.rolling(40, min_periods=15).mean() - beta * r_b.rolling(40, min_periods=15).mean()).fillna(0.0)
 
     resid = r_i - (alpha + beta * r_b.fillna(0.0))
-    resid_vol = resid.rolling(20, min_periods=10).std(ddof=0).clip(lower=1e-6)
-    return resid.rolling(10, min_periods=5).sum() / (resid_vol * np.sqrt(10.0))
+    resid_vol = resid.rolling(20, min_periods=10).std(ddof=0)
+    resid_mom = resid.rolling(10, min_periods=5).sum() / (resid_vol.clip(lower=1e-6) * np.sqrt(10.0))
+
+    # Row-by-row strictly causal self-regression / near-collinearity guard:
+    # Prevents magnifying 1e-16 floating-point residual noise into +5.0 sigma when asset == benchmark (e.g. BTCUSDT / 510300).
+    roll_corr = r_i.rolling(40, min_periods=15).corr(r_b).abs().fillna(0.0)
+    collinear = (roll_corr > 0.985) | (resid_vol < 0.08 * self_vol)
+    return self_mom.where(collinear, resid_mom)
 
 
 @register_factor(

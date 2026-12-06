@@ -48,10 +48,13 @@
 }
 ```
 
-### 已注册的 14 个确定性 MCP 工具一览
+### 已注册的 17 个确定性 MCP 工具一览
 
 | 分类 | 工具名 | 用途 |
 | :--- | :--- | :--- |
+| **Harness 状态机与硬门禁** | `harness_start_audit` | 一键编译全量 `DecisionContext`（左脑 + 14 因子 + 持仓敞口 + 事件窗口 + 个人错题 + 104 笔图谱）并开启会话 |
+| | `harness_submit_proposal` | 对决策草案执行 7 道代码级硬门禁（超仓/暴露/证伪/一手信源/PSI红灯/事件/合规词），写入门禁审计日志 |
+| | `harness_commit_session` | 门禁放行（或显式签字带理由覆写）后冻结 T0 决策契约进 `ledger.db` 并导出 Markdown |
 | **游戏模式标尺** | `get_game_mode_rubric` | 获取 `deep_value` / `growth_momentum` / `trend_swing` / `tail_option` 专属审计规则、防错尺警示与红队必答清单 |
 | **104 笔大师与 A 股图谱** | `query_case_graph` | 按 `game_mode` / 标签 / 失败模式 / 工具 / 关键词做 2 跳同模式正反照妖镜检索 |
 | | `audit_case_graph_gaps` | 审计全库争议口径与待补宏观一手缺口 |

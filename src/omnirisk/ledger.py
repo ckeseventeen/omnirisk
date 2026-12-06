@@ -163,6 +163,13 @@ class DecisionLedger:
             f"- **标的**：`{rec.asset_urn}` | **动作**：`{rec.action.value}`{mode_str}",
             f"- **入场参考价**：`{rec.entry_price}` | **计划仓位**：`{rec.planned_weight:.1%}`",
             f"- **主观胜率**：`{rec.subjective_prob:.0%}` | **忽略红队警告**：`{rec.redteam_overridden}`",
+            *(
+                [
+                    f"- **覆写门禁**：`{', '.join(rec.violated_gates)}` | **覆写理由**：{rec.override_rationale or '未填'}"
+                ]
+                if rec.violated_gates or rec.override_rationale
+                else []
+            ),
             "",
             "## 核心逻辑与预期差",
             f"- **市场已定价共识**：{rec.market_priced_in}",

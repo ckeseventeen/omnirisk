@@ -251,6 +251,8 @@ class DecisionRecord(BaseModel):
     referenced_case_ids: list[str] = Field(default_factory=list)
     redteam_warnings: list[str] = Field(default_factory=list)
     redteam_overridden: bool = False
+    violated_gates: list[str] = Field(default_factory=list)
+    override_rationale: str | None = None
     control_snapshot: dict[str, Any] = Field(default_factory=dict)
 
     @field_validator("asset_urn")

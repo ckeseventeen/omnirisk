@@ -23,7 +23,7 @@ from omnirisk.feeds.us_feed import USPublicFeed
 from omnirisk.monitor.calendar import check_event_risk_flags, is_market_open
 from omnirisk.monitor.notifier import dispatch_alert_webhooks
 from omnirisk.monitor.synthesis import synthesize_signal_packet
-from omnirisk.monitor.telemetry import settle_pending_signals
+from omnirisk.monitor.telemetry import compute_factor_ic_report, settle_pending_signals
 from omnirisk.store.feature_store import DuckDBFeatureStore
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
@@ -149,6 +149,16 @@ def run_scan_once(
     now_utc = datetime.now(timezone.utc)
 
     try:
+        # Adaptive IC decay loop: auto-damp factors marked DECAYED with >= 20 settled samples
+        ic_decay_weights: dict[str, float] = {}
+        try:
+            ic_snap = compute_factor_ic_report(store, horizon_bars=5, min_samples=20)
+            for f_item in ic_snap.get("factors", []):
+                if f_item.get("status") == "DECAYED" and int(f_item.get("n_samples", 0)) >= 20:
+                    ic_decay_weights[str(f_item["factor_name"])] = 0.25
+        except Exception:
+            pass
+
         for item in cfg.get("watchlist", []):
             sym = str(item["symbol"])
             feed_sym = str(item.get("feed_symbol") or sym)
@@ -235,6 +245,7 @@ def run_scan_once(
                 stop_loss_pct=stop_pct,
                 composite_threshold=comp_thr,
                 meta_prob_threshold=meta_thr,
+                factor_decay_weights=ic_decay_weights,
             )
             packet["name"] = item.get("name", sym)
 

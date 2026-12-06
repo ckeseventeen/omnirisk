@@ -1,4 +1,4 @@
-"""Data-agnostic MCP server exposing OmniRisk's 14 deterministic control, factor, monitor, game-mode, graph & replay tools."""
+"""Data-agnostic MCP server exposing OmniRisk's 17 deterministic Harness, control, factor, monitor, graph & replay tools."""
 
 from __future__ import annotations
 
@@ -27,6 +27,13 @@ from omnirisk.control.regime_psi import (
 )
 from omnirisk.factors.registry import FactorContext
 from omnirisk.graph import CaseGraphIndex, load_cases
+from omnirisk.harness.memory import distill_personal_failure_case
+from omnirisk.harness.policy_gate import DecisionDraft, EvidenceItem
+from omnirisk.harness.workflow import (
+    commit_harness_session,
+    start_harness_audit,
+    submit_harness_proposal,
+)
 from omnirisk.ledger import DecisionLedger
 from omnirisk.monitor.runner import compute_daily_battlefield_context, run_scan_once
 from omnirisk.monitor.synthesis import synthesize_signal_packet
@@ -37,7 +44,7 @@ from omnirisk.replay import (
     evaluate_decision_with_future_data,
     reveal_blind_case,
 )
-from omnirisk.schema import DecisionAction, DecisionRecord, GameMode
+from omnirisk.schema import DecisionAction, DecisionRecord, EvidenceTier, GameMode
 from omnirisk.store.feature_store import DuckDBFeatureStore
 from omnirisk.web import generate_workbench_html
 
@@ -431,9 +438,11 @@ def replay_decision_with_future_ohlc(
     logic_was_sound: bool,
     thesis_outcome_bool: bool | None = None,
     notes: str = "",
+    auto_distill_mistake: bool = True,
     ledger_db_path: str | None = None,
+    cases_dir_override: str | None = None,
 ) -> str:
-    """Settle a frozen T0 decision against realized future OHLC bars, recording MFE/MAE, 2x2 quadrant & Brier Score."""
+    """Settle a frozen T0 decision against realized future OHLC bars, recording MFE/MAE, 2x2 quadrant, Brier Score & auto-distilling mistakes."""
     db_file = Path(ledger_db_path).expanduser().resolve() if ledger_db_path else DEFAULT_STATE_DIR / "ledger.db"
     ledger = DecisionLedger(db_file)
     try:
@@ -461,11 +470,18 @@ def replay_decision_with_future_ohlc(
             notes=notes,
         )
         summary = compute_calibration_summary(ledger.list_reviews())
+        distilled_path = None
+        if auto_distill_mistake:
+            cdir = Path(cases_dir_override).expanduser().resolve() if cases_dir_override else DEFAULT_CASES_DIR
+            dp = distill_personal_failure_case(rec, ev, notes=notes, cases_dir=cdir)
+            if dp is not None:
+                distilled_path = str(dp)
         return json.dumps(
             {
                 "review_id": review_id,
                 "evaluation": {**ev, "quadrant": ev["quadrant"].value},
                 "calibration_summary": summary,
+                "distilled_personal_case": distilled_path,
             },
             ensure_ascii=False,
             indent=2,
@@ -644,6 +660,119 @@ def run_watchlist_monitor_scan(
         ensure_ascii=False,
         indent=2,
     )
+
+
+@mcp.tool()
+def harness_start_audit(
+    symbol: str,
+    market: str,
+    game_mode: str = "growth_momentum",
+    bars: list[dict[str, Any]] | None = None,
+    benchmark_bars: list[dict[str, Any]] | None = None,
+    tags: list[str] | None = None,
+    keyword: str | None = None,
+    stop_loss_pct: float = -0.15,
+    harness_db_path: str | None = None,
+    ledger_db_path: str | None = None,
+    feature_db_path: str | None = None,
+) -> str:
+    """Harness Stage 1->2: Compile unified DecisionContext (left-brain + 14 factors + portfolio exposure + personal mistakes + 104-case graph) and start tracked session."""
+    df = _bars_to_ohlc_df(bars) if bars else None
+    bench_df = _bars_to_ohlc_df(benchmark_bars) if benchmark_bars else None
+    res = start_harness_audit(
+        symbol=symbol,
+        market=market,
+        game_mode=game_mode,
+        bars=df,
+        benchmark_bars=bench_df,
+        tags=tags,
+        keyword=keyword,
+        stop_loss_pct=stop_loss_pct,
+        cases_dir=DEFAULT_CASES_DIR,
+        harness_db_path=harness_db_path,
+        ledger_db_path=ledger_db_path,
+        feature_db_path=feature_db_path,
+    )
+    return json.dumps(res, ensure_ascii=False, indent=2)
+
+
+@mcp.tool()
+def harness_submit_proposal(
+    session_id: str,
+    symbol: str,
+    asset_urn: str,
+    market: str,
+    action: str,
+    game_mode: str,
+    entry_price: float,
+    planned_weight: float,
+    thesis: str,
+    market_priced_in: str,
+    falsification_conditions: list[str],
+    subjective_prob: float,
+    evidence_claims: list[dict[str, Any]] | None = None,
+    stop_loss_pct: float | None = None,
+    referenced_case_ids: list[str] | None = None,
+    redteam_rebuttal: str = "",
+    override_ack: bool = False,
+    override_rationale: str | None = None,
+    harness_db_path: str | None = None,
+) -> str:
+    """Harness Stage 3->4: Evaluate a proposed decision against all 7 deterministic Hard Policy Gates (returns PASS/WARN/BLOCKED/OVERRIDDEN)."""
+    claims = [
+        EvidenceItem(
+            statement=str(c.get("statement", "")),
+            tier=EvidenceTier(str(c.get("tier", "unverified")).lower()),
+            source=c.get("source"),
+        )
+        for c in (evidence_claims or [])
+    ]
+    draft = DecisionDraft(
+        symbol=symbol,
+        asset_urn=asset_urn,
+        market=market.upper(),
+        action=DecisionAction(action.upper()),
+        game_mode=GameMode(game_mode.strip().lower()),
+        entry_price=entry_price,
+        planned_weight=planned_weight,
+        thesis=thesis,
+        market_priced_in=market_priced_in,
+        falsification_conditions=falsification_conditions,
+        subjective_prob=subjective_prob,
+        stop_loss_pct=stop_loss_pct,
+        evidence_claims=claims,
+        referenced_case_ids=referenced_case_ids or [],
+        redteam_rebuttal=redteam_rebuttal,
+        override_ack=override_ack,
+        override_rationale=override_rationale,
+    )
+    res = submit_harness_proposal(
+        session_id=session_id,
+        draft=draft,
+        harness_db_path=harness_db_path,
+    )
+    return json.dumps(res, ensure_ascii=False, indent=2)
+
+
+@mcp.tool()
+def harness_commit_session(
+    session_id: str,
+    decision_id: str | None = None,
+    override_ack: bool = False,
+    override_rationale: str | None = None,
+    harness_db_path: str | None = None,
+    ledger_db_path: str | None = None,
+) -> str:
+    """Harness Stage 4->5: Freeze a gate-approved (or explicitly overridden) Harness session into immutable ledger.db."""
+    res = commit_harness_session(
+        session_id=session_id,
+        decision_id=decision_id,
+        override_ack=override_ack,
+        override_rationale=override_rationale,
+        harness_db_path=harness_db_path,
+        ledger_db_path=ledger_db_path,
+    )
+    return json.dumps(res, ensure_ascii=False, indent=2)
 
 
 def run_mcp_stdio() -> None:

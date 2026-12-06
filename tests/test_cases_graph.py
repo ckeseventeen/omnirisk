@@ -118,7 +118,9 @@ def test_generate_chinese_html_workbench(tmp_path: Path) -> None:
     out = generate_workbench_html(CASES_DIR, tmp_path / "workbench.html")
     assert out.exists()
     html = out.read_text(encoding="utf-8")
-    assert "OmniRisk 决策控制工作台" in html
+    assert "个人金融 Harness 控制台" in html
+    assert "tab-radar" in html
+    assert "tab-harness" in html
     assert "taleb_2020_covid_crash" in html
     assert "ashare_2023_2024_innolight_ai_optical" in html
     assert "druckenmiller_2000_dotcom_fomo_loss" in html

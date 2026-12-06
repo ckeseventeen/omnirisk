@@ -86,10 +86,12 @@ def compute_composite_series(
     regime: str,
     game_mode: str,
     redundancy_weights: dict[str, float] | None = None,
+    factor_decay_weights: dict[str, float] | None = None,
 ) -> pd.Series:
-    """Synthesize directional composite factor score series conditioned on regime, game_mode & orthogonality."""
+    """Synthesize directional composite factor score series conditioned on regime, game_mode, orthogonality & live IC decay."""
     cat_w = CATEGORY_WEIGHTS.get((_normalize_regime_key(regime), game_mode.lower()), DEFAULT_CATEGORY_WEIGHTS)
     red_w = redundancy_weights or {}
+    dec_w = factor_decay_weights or {}
 
     weighted_sum = pd.Series(0.0, index=z_df.index)
     total_abs_w = pd.Series(0.0, index=z_df.index)
@@ -98,7 +100,11 @@ def compute_composite_series(
         if spec.directionality == 0 or spec.name not in z_df.columns:
             continue
         s = z_df[spec.name]
-        w = cat_w.get(spec.category, 0.25) * float(red_w.get(spec.name, 1.0))
+        w = (
+            cat_w.get(spec.category, 0.25)
+            * float(red_w.get(spec.name, 1.0))
+            * float(dec_w.get(spec.name, 1.0))
+        )
         valid = s.notna()
         weighted_sum = weighted_sum + (s.fillna(0.0) * float(spec.directionality) * w)
         total_abs_w = total_abs_w + valid.astype(float) * w
@@ -254,6 +260,7 @@ def synthesize_signal_packet(
     stop_loss_pct: float = -0.15,
     composite_threshold: float = 1.25,
     meta_prob_threshold: float = 0.56,
+    factor_decay_weights: dict[str, float] | None = None,
 ) -> dict[str, Any]:
     """Run full 14-factor panel -> orthogonality check -> regime synthesis -> meta-filter -> decision packet."""
     raw_df, z_df, specs = evaluate_factor_panel(ctx)
@@ -269,6 +276,7 @@ def synthesize_signal_packet(
         regime=regime,
         game_mode=game_mode,
         redundancy_weights=ortho["redundancy_weights"],  # type: ignore[arg-type]
+        factor_decay_weights=factor_decay_weights,
     )
     meta = compute_walkforward_meta_filter(
         bars=ctx.bars,
